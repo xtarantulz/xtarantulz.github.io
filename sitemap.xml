@@ -1,40 +1,14 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://xtarantulz.github.io/</loc>
-    </url>
-
-    <url>
-        <loc>https://xtarantulz.github.io/works/001/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/002/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/003/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/004/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/005/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/006/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/007/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/008/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/009/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/010/</loc>
-    </url>
-
+    <url><loc>https://xtarantulz.github.io/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/001/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/002/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/003/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/004/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/005/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/006/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/007/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/008/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/009/</loc></url>
+    <url><loc>https://xtarantulz.github.io/works/010/</loc></url>
 </urlset>
