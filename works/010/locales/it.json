@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "Il tuo browser non supporta HTML5 Canvas."
+  },
+  "controls": {
+    "mobile": "Comandi mobili",
+    "title": "Comandi",
+    "move": "Muovi",
+    "shoot": "Spara",
+    "fire": "Fuoco",
+    "pause": "Avvia / Pausa",
+    "exit": "Esci"
+  },
+  "direction": {
+    "up": "Su",
+    "down": "Giù",
+    "left": "Sinistra",
+    "right": "Destra"
+  },
+  "sound": {
+    "enabled": "Audio: ATTIVO",
+    "disabled": "Audio: DISATTIVO",
+    "toggle": "Attiva o disattiva l'audio"
+  },
+  "stats": {
+    "level": "Livello",
+    "player": "Vite",
+    "enemies": "Nemici",
+    "score": "Punteggio",
+    "maxScore": "Miglior punteggio",
+    "maxLevel": "Livello massimo"
+  },
+  "buttons": {
+    "start": "Inizia partita",
+    "exit": "Esci dal gioco",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "touchPause": "PAUSA",
+    "touchResume": "RIPRENDI",
+    "touchStart": "INIZIA"
+  },
+  "exit": {
+    "title": "USCIRE DAL GIOCO?",
+    "message": "Sei sicuro di voler uscire dal gioco?",
+    "confirm": "SÌ, ESCI",
+    "cancel": "CONTINUA"
+  },
+  "bonuses": {
+    "life": "+1 VITA",
+    "freeze": "CONGELA",
+    "bomb": "BOMBA!",
+    "shovel": "BASE: CORAZZA 60s",
+    "star": "GRADO DEL CARRO ARMATO AUMENTATO"
+  },
+  "stage": {
+    "level": "LIVELLO",
+    "enemyStats": "CARATTERISTICHE DEI NEMICI",
+    "speed": "VELOCITÀ",
+    "fire": "FREQUENZA DI FUOCO",
+    "enemyTypes": "TIPI DI NEMICI",
+    "basic": "BASE",
+    "fast": "VELOCE",
+    "power": "POTENTE",
+    "armored": "CORAZZATO"
+  },
+  "game": {
+    "pressStart": "PREMI START",
+    "pause": "IN PAUSA"
+  },
+  "gameOver": {
+    "victory": "VITTORIA!",
+    "finished": "FINE DEL GIOCO",
+    "allEnemies": "TUTTI I NEMICI DISTRUTTI",
+    "headquartersDestroyed": "QUARTIER GENERALE DISTRUTTO",
+    "allLivesLost": "TUTTE LE VITE PERSE",
+    "restart": "PREMI START PER GIOCARE DI NUOVO"
+  }
+}

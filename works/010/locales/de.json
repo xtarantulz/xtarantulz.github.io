@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "Ihr Browser unterstützt HTML5 Canvas nicht."
+  },
+  "controls": {
+    "mobile": "Mobile Steuerung",
+    "title": "Steuerung",
+    "move": "Bewegen",
+    "shoot": "Schießen",
+    "fire": "Feuer",
+    "pause": "Start / Pause",
+    "exit": "Beenden"
+  },
+  "direction": {
+    "up": "Oben",
+    "down": "Unten",
+    "left": "Links",
+    "right": "Rechts"
+  },
+  "sound": {
+    "enabled": "Ton: EIN",
+    "disabled": "Ton: AUS",
+    "toggle": "Ton umschalten"
+  },
+  "stats": {
+    "level": "Level",
+    "player": "Leben",
+    "enemies": "Gegner",
+    "score": "Punkte",
+    "maxScore": "Bestpunktzahl",
+    "maxLevel": "Höchstes Level"
+  },
+  "buttons": {
+    "start": "Spiel starten",
+    "exit": "Spiel beenden",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "touchPause": "PAUSE",
+    "touchResume": "WEITER",
+    "touchStart": "START"
+  },
+  "exit": {
+    "title": "SPIEL BEENDEN?",
+    "message": "Möchtest du das Spiel wirklich beenden?",
+    "confirm": "JA, BEENDEN",
+    "cancel": "WEITERSPIELEN"
+  },
+  "bonuses": {
+    "life": "+1 LEBEN",
+    "freeze": "EINFRIEREN",
+    "bomb": "BOMBE!",
+    "shovel": "BASIS: STAHL 60s",
+    "star": "PANZER-RANG AUFGESTIEGEN"
+  },
+  "stage": {
+    "level": "LEVEL",
+    "enemyStats": "GEGNER-EIGENSCHAFTEN",
+    "speed": "GESCHWINDIGKEIT",
+    "fire": "FEUERRATE",
+    "enemyTypes": "GEGNERTYPEN",
+    "basic": "STANDARD",
+    "fast": "SCHNELL",
+    "power": "STARK",
+    "armored": "GEPANZERT"
+  },
+  "game": {
+    "pressStart": "START DRÜCKEN",
+    "pause": "PAUSE"
+  },
+  "gameOver": {
+    "victory": "SIEG!",
+    "finished": "SPIEL VORBEI",
+    "allEnemies": "ALLE GEGNER BESIEGT",
+    "headquartersDestroyed": "HAUPTQUARTIER ZERSTÖRT",
+    "allLivesLost": "ALLE LEBEN VERLOREN",
+    "restart": "START DRÜCKEN, UM ERNEUT ZU SPIELEN"
+  }
+}

@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "Votre navigateur ne prend pas en charge HTML5 Canvas."
+  },
+  "controls": {
+    "mobile": "Commandes mobiles",
+    "title": "Commandes",
+    "move": "Déplacer",
+    "shoot": "Tirer",
+    "fire": "Feu",
+    "pause": "Démarrer / Pause",
+    "exit": "Quitter"
+  },
+  "direction": {
+    "up": "Haut",
+    "down": "Bas",
+    "left": "Gauche",
+    "right": "Droite"
+  },
+  "sound": {
+    "enabled": "Son : ACTIVÉ",
+    "disabled": "Son : DÉSACTIVÉ",
+    "toggle": "Activer ou désactiver le son"
+  },
+  "stats": {
+    "level": "Niveau",
+    "player": "Vies",
+    "enemies": "Ennemis",
+    "score": "Score",
+    "maxScore": "Meilleur score",
+    "maxLevel": "Meilleur niveau"
+  },
+  "buttons": {
+    "start": "Commencer",
+    "exit": "Quitter le jeu",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "touchPause": "PAUSE",
+    "touchResume": "REPRENDRE",
+    "touchStart": "JOUER"
+  },
+  "exit": {
+    "title": "QUITTER LE JEU ?",
+    "message": "Voulez-vous vraiment quitter le jeu ?",
+    "confirm": "OUI, QUITTER",
+    "cancel": "CONTINUER"
+  },
+  "bonuses": {
+    "life": "+1 VIE",
+    "freeze": "GEL",
+    "bomb": "BOMBE !",
+    "shovel": "BASE : BLINDAGE 60s",
+    "star": "NIVEAU DU CHAR AUGMENTÉ"
+  },
+  "stage": {
+    "level": "NIVEAU",
+    "enemyStats": "CARACTÉRISTIQUES DES ENNEMIS",
+    "speed": "VITESSE",
+    "fire": "CADENCE DE TIR",
+    "enemyTypes": "TYPES D'ENNEMIS",
+    "basic": "STANDARD",
+    "fast": "RAPIDE",
+    "power": "PUISSANT",
+    "armored": "BLINDÉ"
+  },
+  "game": {
+    "pressStart": "APPUYEZ SUR START",
+    "pause": "EN PAUSE"
+  },
+  "gameOver": {
+    "victory": "VICTOIRE !",
+    "finished": "FIN DE PARTIE",
+    "allEnemies": "TOUS LES ENNEMIS SONT DÉTRUITS",
+    "headquartersDestroyed": "QUARTIER GÉNÉRAL DÉTRUIT",
+    "allLivesLost": "TOUTES LES VIES SONT PERDUES",
+    "restart": "APPUYEZ SUR START POUR REJOUER"
+  }
+}

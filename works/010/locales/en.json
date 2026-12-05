@@ -1,0 +1,78 @@
+{
+  "canvas": {
+    "unsupported": "Your browser does not support HTML5 Canvas."
+  },
+  "controls": {
+    "mobile": "Mobile controls",
+    "title": "Controls",
+    "move": "Move",
+    "shoot": "Shoot",
+    "fire": "Fire",
+    "pause": "Start / Pause",
+    "exit": "Exit"
+  },
+  "direction": {
+    "up": "Up",
+    "down": "Down",
+    "left": "Left",
+    "right": "Right"
+  },
+  "sound": {
+    "enabled": "Sound: ON",
+    "disabled": "Sound: OFF",
+    "toggle": "Toggle sound"
+  },
+  "stats": {
+    "level": "Level",
+    "player": "Lives",
+    "enemies": "Enemies",
+    "score": "Score",
+    "maxScore": "Best score",
+    "maxLevel": "Best level"
+  },
+  "buttons": {
+    "start": "Start game",
+    "exit": "Exit game",
+    "pause": "Pause",
+    "resume": "Resume",
+    "touchPause": "PAUSE",
+    "touchResume": "RESUME",
+    "touchStart": "START"
+  },
+  "exit": {
+    "title": "EXIT GAME?",
+    "message": "Are you sure you want to quit the game?",
+    "confirm": "YES, EXIT",
+    "cancel": "CONTINUE"
+  },
+  "bonuses": {
+    "life": "+1 LIFE",
+    "freeze": "FREEZE",
+    "bomb": "BOMB!",
+    "shovel": "BASE: STEEL 60s",
+    "star": "TANK RANK UP"
+  },
+  "stage": {
+    "level": "LEVEL",
+    "enemyStats": "ENEMY CHARACTERISTICS",
+    "speed": "SPEED",
+    "fire": "FIRE RATE",
+    "enemyTypes": "ENEMY TYPES",
+    "basic": "BASIC",
+    "fast": "FAST",
+    "power": "POWER",
+    "armored": "ARMORED"
+  },
+  "game": {
+    "pressStart": "PRESS START",
+    "pause": "PAUSED"
+  },
+  "gameOver": {
+    "victory": "VICTORY!",
+    "finished": "GAME OVER",
+    "allEnemies": "ALL ENEMIES DESTROYED",
+    "headquartersDestroyed": "HEADQUARTERS DESTROYED",
+    "allLivesLost": "ALL LIVES LOST",
+    "restart": "PRESS START TO PLAY AGAIN"
+  }
+}

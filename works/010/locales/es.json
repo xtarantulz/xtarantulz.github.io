@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "Tu navegador no admite HTML5 Canvas."
+  },
+  "controls": {
+    "mobile": "Controles móviles",
+    "title": "Controles",
+    "move": "Mover",
+    "shoot": "Disparar",
+    "fire": "Fuego",
+    "pause": "Iniciar / Pausa",
+    "exit": "Salir"
+  },
+  "direction": {
+    "up": "Arriba",
+    "down": "Abajo",
+    "left": "Izquierda",
+    "right": "Derecha"
+  },
+  "sound": {
+    "enabled": "Sonido: ACTIVADO",
+    "disabled": "Sonido: DESACTIVADO",
+    "toggle": "Activar o desactivar sonido"
+  },
+  "stats": {
+    "level": "Nivel",
+    "player": "Vidas",
+    "enemies": "Enemigos",
+    "score": "Puntuación",
+    "maxScore": "Mejor puntuación",
+    "maxLevel": "Nivel máximo"
+  },
+  "buttons": {
+    "start": "Iniciar juego",
+    "exit": "Salir del juego",
+    "pause": "Pausa",
+    "resume": "Continuar",
+    "touchPause": "PAUSA",
+    "touchResume": "CONTINUAR",
+    "touchStart": "INICIAR"
+  },
+  "exit": {
+    "title": "¿SALIR DEL JUEGO?",
+    "message": "¿Seguro que quieres salir del juego?",
+    "confirm": "SÍ, SALIR",
+    "cancel": "CONTINUAR"
+  },
+  "bonuses": {
+    "life": "+1 VIDA",
+    "freeze": "CONGELAR",
+    "bomb": "¡BOMBA!",
+    "shovel": "BASE: BLINDAJE 60s",
+    "star": "RANGO DEL TANQUE MEJORADO"
+  },
+  "stage": {
+    "level": "NIVEL",
+    "enemyStats": "CARACTERÍSTICAS DE LOS ENEMIGOS",
+    "speed": "VELOCIDAD",
+    "fire": "CADENCIA DE DISPARO",
+    "enemyTypes": "TIPOS DE ENEMIGOS",
+    "basic": "BÁSICO",
+    "fast": "RÁPIDO",
+    "power": "POTENTE",
+    "armored": "BLINDADO"
+  },
+  "game": {
+    "pressStart": "PULSA START",
+    "pause": "EN PAUSA"
+  },
+  "gameOver": {
+    "victory": "¡VICTORIA!",
+    "finished": "FIN DEL JUEGO",
+    "allEnemies": "TODOS LOS ENEMIGOS DESTRUIDOS",
+    "headquartersDestroyed": "CUARTEL GENERAL DESTRUIDO",
+    "allLivesLost": "TODAS LAS VIDAS PERDIDAS",
+    "restart": "PULSA START PARA VOLVER A JUGAR"
+  }
+}

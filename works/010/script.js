@@ -1,10 +1,12 @@
+
 import { initGame } from './modules/game.js';
+import { initI18n } from './modules/i18n.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
   const gameRoot = document.getElementById('game-root');
 
   if (!gameRoot) {
-    console.error('Не знайдено контейнер гри.');
+    console.error('Game root not found.');
     return;
   }
 
@@ -13,10 +15,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     const response = await fetch('./blocks/game.html');
 
     if (!response.ok) {
-      throw new Error('Не вдалося завантажити blocks/game.html');
+      throw new Error('Failed to load blocks/game.html');
     }
 
     gameRoot.outerHTML = await response.text();
+
+    // Инициализация локализации
+    await initI18n();
 
     // Поиск элементов игры
     const canvas = document.getElementById('game');
@@ -24,7 +29,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const exitButton = document.getElementById('exit-button');
 
     if (!canvas || !startButton) {
-      console.error('Не вдалося знайти елементи гри.');
+      console.error('Game elements not found.');
       return;
     }
 
@@ -41,13 +46,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.addEventListener('resize', syncViewportHeight);
     document.addEventListener('fullscreenchange', syncViewportHeight);
 
-    // Выход из игры
-    if (exitButton) {
-      exitButton.addEventListener('click', () => {
-        window.close();
-      });
-    }
-
     // Инициализация игры
     initGame({
       canvas,
@@ -55,6 +53,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
 
   } catch (error) {
-    console.error('Ошибка загрузки игры:', error);
+    console.error('Game initialization error:', error);
   }
 });

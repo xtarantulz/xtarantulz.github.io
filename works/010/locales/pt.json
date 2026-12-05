@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "O seu navegador não suporta HTML5 Canvas."
+  },
+  "controls": {
+    "mobile": "Controles móveis",
+    "title": "Controles",
+    "move": "Mover",
+    "shoot": "Atirar",
+    "fire": "Fogo",
+    "pause": "Iniciar / Pausar",
+    "exit": "Sair"
+  },
+  "direction": {
+    "up": "Cima",
+    "down": "Baixo",
+    "left": "Esquerda",
+    "right": "Direita"
+  },
+  "sound": {
+    "enabled": "Som: LIGADO",
+    "disabled": "Som: DESLIGADO",
+    "toggle": "Ativar ou desativar som"
+  },
+  "stats": {
+    "level": "Nível",
+    "player": "Vidas",
+    "enemies": "Inimigos",
+    "score": "Pontuação",
+    "maxScore": "Melhor pontuação",
+    "maxLevel": "Maior nível"
+  },
+  "buttons": {
+    "start": "Iniciar jogo",
+    "exit": "Sair do jogo",
+    "pause": "Pausar",
+    "resume": "Continuar",
+    "touchPause": "PAUSA",
+    "touchResume": "CONTINUAR",
+    "touchStart": "INICIAR"
+  },
+  "exit": {
+    "title": "SAIR DO JOGO?",
+    "message": "Tem certeza de que deseja sair do jogo?",
+    "confirm": "SIM, SAIR",
+    "cancel": "CONTINUAR"
+  },
+  "bonuses": {
+    "life": "+1 VIDA",
+    "freeze": "CONGELAR",
+    "bomb": "BOMBA!",
+    "shovel": "BASE: BLINDAGEM 60s",
+    "star": "SUBIDA DE NÍVEL DO TANQUE"
+  },
+  "stage": {
+    "level": "NÍVEL",
+    "enemyStats": "CARACTERÍSTICAS DOS INIMIGOS",
+    "speed": "VELOCIDADE",
+    "fire": "CADÊNCIA DE TIRO",
+    "enemyTypes": "TIPOS DE INIMIGOS",
+    "basic": "BÁSICO",
+    "fast": "RÁPIDO",
+    "power": "FORTE",
+    "armored": "BLINDADO"
+  },
+  "game": {
+    "pressStart": "PRESSIONE START",
+    "pause": "EM PAUSA"
+  },
+  "gameOver": {
+    "victory": "VITÓRIA!",
+    "finished": "FIM DE JOGO",
+    "allEnemies": "TODOS OS INIMIGOS DESTRUÍDOS",
+    "headquartersDestroyed": "QUARTEL-GENERAL DESTRUÍDO",
+    "allLivesLost": "TODAS AS VIDAS PERDIDAS",
+    "restart": "PRESSIONE START PARA JOGAR NOVAMENTE"
+  }
+}

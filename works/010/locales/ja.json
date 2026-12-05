@@ -1,0 +1,79 @@
+
+{
+  "canvas": {
+    "unsupported": "お使いのブラウザはHTML5 Canvasに対応していません。"
+  },
+  "controls": {
+    "mobile": "モバイル操作",
+    "title": "操作方法",
+    "move": "移動",
+    "shoot": "射撃",
+    "fire": "発射",
+    "pause": "スタート / 一時停止",
+    "exit": "終了"
+  },
+  "direction": {
+    "up": "上",
+    "down": "下",
+    "left": "左",
+    "right": "右"
+  },
+  "sound": {
+    "enabled": "サウンド：オン",
+    "disabled": "サウンド：オフ",
+    "toggle": "サウンド切り替え"
+  },
+  "stats": {
+    "level": "レベル",
+    "player": "残機",
+    "enemies": "敵",
+    "score": "スコア",
+    "maxScore": "最高スコア",
+    "maxLevel": "最高レベル"
+  },
+  "buttons": {
+    "start": "ゲーム開始",
+    "exit": "ゲーム終了",
+    "pause": "一時停止",
+    "resume": "再開",
+    "touchPause": "一時停止",
+    "touchResume": "再開",
+    "touchStart": "スタート"
+  },
+  "exit": {
+    "title": "ゲームを終了しますか？",
+    "message": "本当にゲームを終了しますか？",
+    "confirm": "はい、終了",
+    "cancel": "続ける"
+  },
+  "bonuses": {
+    "life": "+1 機",
+    "freeze": "敵を凍結",
+    "bomb": "爆弾！",
+    "shovel": "基地：装甲強化 60秒",
+    "star": "戦車ランクアップ"
+  },
+  "stage": {
+    "level": "レベル",
+    "enemyStats": "敵の性能",
+    "speed": "速度",
+    "fire": "発射速度",
+    "enemyTypes": "敵の種類",
+    "basic": "通常型",
+    "fast": "高速型",
+    "power": "強力型",
+    "armored": "装甲型"
+  },
+  "game": {
+    "pressStart": "スタートを押してください",
+    "pause": "一時停止中"
+  },
+  "gameOver": {
+    "victory": "勝利！",
+    "finished": "ゲームオーバー",
+    "allEnemies": "すべての敵を撃破",
+    "headquartersDestroyed": "司令部が破壊されました",
+    "allLivesLost": "残機がなくなりました",
+    "restart": "もう一度プレイするにはスタートを押してください"
+  }
+}
