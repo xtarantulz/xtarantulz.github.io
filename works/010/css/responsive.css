@@ -1,3 +1,4 @@
+
 /* 1. Компактний ПК (коли вікно браузера звужене, наприклад, відкритий DevTools) */
 @media (max-width: 960px) {
     .game__container {
@@ -18,7 +19,7 @@
     }
 }
 
-/* 2. Універсальна гумова сітка для ВСІХ планшетів і смартфонів (без прив'язки до ширини екрана) */
+/* 2. Універсальна гумова сітка для ВСІХ планшетів і смартфонів */
 .game:has(.mobile-gamepad:not([hidden])) {
     align-items: flex-start;
     padding: clamp(10px, 2.5vw, 18px) clamp(8px, 2.5vw, 16px);
@@ -79,6 +80,13 @@
     gap: 8px;
 }
 
+/* Рекорди у два стовпці на тач-пристроях */
+.game__container:has(.mobile-gamepad:not([hidden])) .game__records {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
 .game__container:has(.mobile-gamepad:not([hidden])) .game__info-item {
     padding: 11px 12px;
 }
@@ -135,6 +143,13 @@
     .game__info {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    /* Рекорди у два стовпці на вузьких екранах */
+    .game__records {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
     }
 

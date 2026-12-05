@@ -59,12 +59,35 @@
     min-width: 0;
 }
 
-/* Статистика гри (іде першою зверху) */
+/* Статистика гри */
 .game__info {
     order: 1;
     display: flex;
     flex-direction: column;
     gap: 6px;
+}
+
+/* Рекорди гравця */
+.game__records {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 10px;
+    border-top: 1px solid #303030;
+}
+
+.game__records .game__info-item {
+    background: #101010;
+    border-color: #3a2a1d;
+}
+
+.game__records .game__info-item span {
+    color: #c18a5b;
+}
+
+.game__records .game__info-item strong {
+    color: #ffad55;
 }
 
 .game__info-item {
@@ -90,9 +113,9 @@
     font-size: 13px;
 }
 
-/* Логотип гри (іде другим після статистики) */
+/* Логотип гри */
 .game__logo {
-    order: 2;
+    order: 3;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -126,7 +149,7 @@
 
 /* Блок керування на ПК */
 .game__controls {
-    order: 3;
+    order: 4;
     padding: 11px 12px;
     background: #101010;
     border: 1px solid var(--border);
@@ -201,7 +224,7 @@
 
 /* Кнопка старту / паузи */
 .game__start {
-    order: 4;
+    order: 5;
     width: 100%;
     min-height: 48px;
     margin-top: auto;
