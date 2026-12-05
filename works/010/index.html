@@ -3,21 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#000000">
-    <meta name="description" content="Класична гра Танчики у стилі Battle City для Dendy.">
 
-    <title>Танчики | Canvas</title>
+    <meta name="theme-color" content="#080808">
+    <meta name="author" content="xCanvaz">
+    <meta name="description" content="Pixel Tanks 8bit - безкоштовна браузерна 8-бітна гра про танкові битви. Керуй власним танком, знищуй ворогів та проходь рівні на комп'ютері або смартфоні.">
+    <meta name="keywords" content="Pixel Tanks 8bit, піксельні танки, танчики онлайн, 8-бітна гра, браузерна гра, танкова аркада, ретро гра, xCanvaz">
+    <meta name="robots" content="index, follow">
+
+    <title>Pixel Tanks 8bit - Танкова аркада онлайн | xCanvaz</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="xCanvaz">
+    <meta property="og:title" content="Pixel Tanks 8bit - Танкова аркада онлайн">
+    <meta property="og:description" content="Безкоштовна 8-бітна танкова гра у браузері. Керуй власним танком, знищуй ворогів та проходь рівні на комп'ютері або смартфоні.">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Pixel Tanks 8bit - Танкова аркада онлайн">
+    <meta name="twitter:description" content="Поринь у світ 8-бітних танкових битв! Грай безпосередньо у браузері на комп'ютері або смартфоні.">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoGame",
+            "name": "Pixel Tanks 8bit",
+            "description": "Безкоштовна браузерна 8-бітна гра про танкові битви. Керуй власним танком, знищуй ворогів та проходь рівні на комп'ютері або смартфоні.",
+            "genre": ["Аркада", "Танкова гра"],
+            "gamePlatform": "Web browser",
+            "applicationCategory": "Game",
+            "inLanguage": "uk",
+            "author": {
+                "@type": "Organization",
+                "name": "xCanvaz"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "xCanvaz"
+            }
+        }
+    </script>
 
     <link rel="stylesheet" href="../../assets/css/layout.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <div id="siteHeader"></div>
+
 <main class="game">
     <div class="game__container">
         <div class="game__screen">
-            <canvas id="game" width="416" height="416"></canvas>
+            <canvas id="game" width="416" height="416">
+                Ваш браузер не підтримує HTML5 Canvas.
+            </canvas>
         </div>
 
         <!-- Мобільний геймпад -->
@@ -43,10 +84,10 @@
 
         <aside class="game__sidebar">
             <div class="game__logo">
-                <span>BATTLE</span>
-                <span>CITY</span>
-                <span class="game__by">by</span>
-                <span class="game__author">xTaRaNTuLz</span>
+                <span>PIXEL</span>
+                <span>TANKS</span>
+                <span class="game__by">8BIT</span>
+                <span class="game__author">xCanvaz</span>
             </div>
 
             <div class="game__info">
@@ -73,17 +114,21 @@
 
             <div class="game__controls">
                 <h2>Керування</h2>
+
                 <div class="game__controls-move">
                     <div class="game__keys-stack">
                         <span class="game__keys-row">
                             <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>
                         </span>
+
                         <span class="game__keys-row">
                             <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
                         </span>
                     </div>
+
                     <span class="game__controls-label">Рух</span>
                 </div>
+
                 <p><kbd>Space</kbd> Постріл</p>
                 <p><kbd>Enter</kbd> Старт / Пауза</p>
             </div>

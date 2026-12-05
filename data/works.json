@@ -1,9 +1,9 @@
 [
   {
     "id": "010",
-    "title": "Танчики",
+    "title": "Pixel Tanks 8bit",
     "categoryId": "games",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "Battle City", "Dendy"],
+    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "8-bit", "Pixel Art", "Arcade"],
     "addedAt": "2026-11-27",
     "url": "works/010/"
   },
