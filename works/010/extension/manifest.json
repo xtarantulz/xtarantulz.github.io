@@ -1,3 +1,4 @@
+
 {
   "manifest_version": 3,
   "name": "Pixel Tanks 8bit",
@@ -11,16 +12,6 @@
   "background": {
     "service_worker": "background.js"
   },
-  "content_scripts": [
-    {
-      "matches": [
-        "http://xcanvaz.local/works/010/*"
-      ],
-      "js": [
-        "content.js"
-      ]
-    }
-  ],
   "action": {
     "default_title": "Play Pixel Tanks 8bit"
   }
