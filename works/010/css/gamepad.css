@@ -122,7 +122,9 @@
     align-items: center;
     justify-content: center;
     align-self: flex-end;
+    gap: 24px;
     padding-bottom: 4px;
+    transform: translateY(-20px);
 }
 
 .gamepad-pill {
@@ -144,6 +146,20 @@
             border-color 0.15s ease,
             color 0.15s ease,
             transform 0.08s ease;
+}
+
+/* Кнопка звуку */
+#touch-sound-button {
+    background: #17232b;
+    border-color: #466071;
+    color: #a9d8f0;
+    box-shadow: 0 3px 0 #0a0a0a;
+}
+
+#touch-sound-button:active {
+    background: #294354;
+    color: #ffffff;
+    transform: translateY(2px);
 }
 
 .gamepad-pill.is-start {

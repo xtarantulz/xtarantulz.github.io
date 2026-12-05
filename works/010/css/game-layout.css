@@ -1,3 +1,4 @@
+
 .game {
     width: 100%;
     min-height: calc(100vh - 140px);
@@ -234,4 +235,18 @@
 .game__start:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 3px;
+}
+
+/* Окрема кнопка звуку */
+#sound-button {
+    background: #263b49;
+    border: 1px solid #49677a;
+    color: #c5e6f7;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+#sound-button:hover {
+    background: #34566b;
+    border-color: #6b9bb8;
+    box-shadow: 0 0 16px rgba(91, 157, 194, 0.2);
 }
