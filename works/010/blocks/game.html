@@ -1,3 +1,4 @@
+
 <main class="game">
     <div class="game__container">
         <div class="game__screen">
@@ -79,13 +80,13 @@
 
                 <div class="game__controls-move">
                     <div class="game__keys-stack">
-            <span class="game__keys-row">
-                <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>
-            </span>
+                        <span class="game__keys-row">
+                            <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>
+                        </span>
 
                         <span class="game__keys-row">
-                <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
-            </span>
+                            <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
+                        </span>
                     </div>
 
                     <span class="game__controls-label">Рух</span>
@@ -93,6 +94,7 @@
 
                 <p><kbd>Enter</kbd> / <kbd>Ctrl</kbd> Постріл</p>
                 <p><kbd>Space</kbd> Старт / Пауза</p>
+                <p><kbd>Esc</kbd> Вихід</p>
             </div>
 
             <button class="game__start" id="sound-button" type="button">
@@ -103,10 +105,28 @@
                 Почати гру
             </button>
 
-            <!-- Кнопка для выхода / полного экрана -->
             <button class="game__start" id="exit-button" type="button" style="background-color: #262626; color: #ffffff;">
                 Вийти з гри
             </button>
         </aside>
+    </div>
+
+    <!-- Підтвердження виходу -->
+    <div class="exit-dialog" id="exit-dialog" hidden>
+        <div class="exit-dialog__window" role="dialog" aria-modal="true" aria-labelledby="exit-dialog-title">
+            <h2 id="exit-dialog-title">ВИЙТИ З ГРИ?</h2>
+
+            <p>Ви впевнені, що хочете завершити гру?</p>
+
+            <div class="exit-dialog__actions">
+                <button class="exit-dialog__button exit-dialog__button--confirm" id="exit-confirm" type="button">
+                    ТАК, ВИЙТИ
+                </button>
+
+                <button class="exit-dialog__button exit-dialog__button--cancel" id="exit-cancel" type="button">
+                    ПРОДОВЖИТИ
+                </button>
+            </div>
+        </div>
     </div>
 </main>
