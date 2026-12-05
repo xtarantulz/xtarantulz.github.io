@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080808">
+
+    <title>Pixel Tanks 8bit</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/game-layout.css">
+    <link rel="stylesheet" href="../css/gamepad.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<main class="game">
+    <div class="game__container">
+
+        <div class="game__screen">
+            <canvas id="game" width="416" height="416">
+                Ваш браузер не підтримує HTML5 Canvas.
+            </canvas>
+        </div>
+
+        <!-- Мобільний геймпад -->
+        <div class="mobile-gamepad" id="mobile-gamepad" aria-label="Мобільне керування">
+            <div class="dpad" id="touch-dpad">
+                <button class="dpad__btn dpad__btn--up" data-dir="up" type="button" aria-label="Вгору">▲</button>
+                <button class="dpad__btn dpad__btn--left" data-dir="left" type="button" aria-label="Вліво">◀</button>
+                <div class="dpad__center"></div>
+                <button class="dpad__btn dpad__btn--right" data-dir="right" type="button" aria-label="Вправо">▶</button>
+                <button class="dpad__btn dpad__btn--down" data-dir="down" type="button" aria-label="Вниз">▼</button>
+            </div>
+
+            <div class="gamepad-center">
+                <button class="gamepad-pill" id="touch-sound-button" type="button" aria-label="Увімкнути або вимкнути звук">
+                    Звук: Вкл
+                </button>
+
+                <button class="gamepad-pill is-start" id="touch-pause" type="button">
+                    START
+                </button>
+            </div>
+
+            <div class="gamepad-actions">
+                <button class="fire-btn" id="touch-fire" type="button" aria-label="Постріл">
+                    <span>FIRE</span>
+                </button>
+            </div>
+        </div>
+
+        <aside class="game__sidebar">
+
+            <div class="game__logo">
+                <span>PIXEL</span>
+                <span>TANKS</span>
+                <span class="game__by">8BIT</span>
+                <span class="game__author">xCanvaz</span>
+            </div>
+
+            <div class="game__info">
+                <div class="game__info-item">
+                    <span>Рівень</span>
+                    <strong id="level">01</strong>
+                </div>
+
+                <div class="game__info-item">
+                    <span>Гравець</span>
+                    <strong id="lives">03</strong>
+                </div>
+
+                <div class="game__info-item">
+                    <span>Вороги</span>
+                    <strong id="enemies">20</strong>
+                </div>
+
+                <div class="game__info-item">
+                    <span>Рахунок</span>
+                    <strong id="score">00000</strong>
+                </div>
+            </div>
+
+            <!-- Рекорди гравця -->
+            <div class="game__records">
+                <div class="game__info-item">
+                    <span>Макс. рахунок</span>
+                    <strong id="max-score">00000</strong>
+                </div>
+
+                <div class="game__info-item">
+                    <span>Макс. рівень</span>
+                    <strong id="max-level">01</strong>
+                </div>
+            </div>
+
+            <div class="game__controls">
+                <h2>Керування</h2>
+
+                <div class="game__controls-move">
+                    <div class="game__keys-stack">
+                        <span class="game__keys-row">
+                            <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>
+                        </span>
+
+                        <span class="game__keys-row">
+                            <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
+                        </span>
+                    </div>
+
+                    <span class="game__controls-label">Рух</span>
+                </div>
+
+                <p><kbd>Space</kbd> Постріл</p>
+                <p><kbd>Enter</kbd> Старт / Пауза</p>
+            </div>
+
+            <button class="game__start" id="sound-button" type="button">
+                Звук: Вкл
+            </button>
+
+            <button class="game__start" id="start-button" type="button">
+                Почати гру
+            </button>
+
+            <!-- Кнопка виходу -->
+            <button class="game__start" id="exit-button" type="button" style="background-color: #262626; color: #ffffff;">
+                Вийти з гри
+            </button>
+
+        </aside>
+    </div>
+</main>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
