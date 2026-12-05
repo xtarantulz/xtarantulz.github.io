@@ -1,14 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url><loc>https://xtarantulz.github.io/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/001/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/002/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/003/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/004/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/005/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/006/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/007/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/008/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/009/</loc></url>
-    <url><loc>https://xtarantulz.github.io/works/010/</loc></url>
+
+    <!-- xCanvaz -->
+    <url>
+        <loc>https://xtarantulz.github.io/</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+
+    <!-- xCanvaz Works -->
+    <url>
+        <loc>https://xtarantulz.github.io/works/001/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/002/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/003/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/004/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/005/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/006/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/007/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/008/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/009/</loc>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/010/</loc>
+    </url>
+
+    <!-- Interactive Resume -->
+    <url>
+        <loc>https://xtarantulz.github.io/resume/</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+
+    <!-- Resume -->
+    <url>
+        <loc>https://xtarantulz.github.io/resume/pdf/ua.html</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/pdf/en.html</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+
+    <!-- Portfolio -->
+    <url>
+        <loc>https://xtarantulz.github.io/resume/portfolio/ua.html</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/portfolio/ru.html</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/portfolio/en.html</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+
 </urlset>
