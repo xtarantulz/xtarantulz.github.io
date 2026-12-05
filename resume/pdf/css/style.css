@@ -1,0 +1,716 @@
+/* --- 1. СБРОС И БАЗОВЫЕ НАСТРОЙКИ --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #eef2f5;
+    color: #0f172a;
+    line-height: 1.5;
+    padding: 20px 0;
+    font-size: 13.5px;
+}
+
+.resume-container {
+    width: 100%;           /* Занимает всю ширину */
+    max-width: 210mm;      /* Но не шире листа А4 */
+    min-height: 100vh;     /* Высота экрана */
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px 40px;
+    box-sizing: border-box; /* Важно: учитывает отступы внутри ширины */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- 2. ХЕДЕР И КОНТАКТЫ --- */
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.header-info {
+    flex: 1;
+    min-width: 0;
+}
+.title {
+    margin: 0 0 14px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.title a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.title a:hover {
+    color: #ff7b02;
+    text-decoration: underline;
+}
+
+.location,
+.education-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #475569;
+}
+
+.location {
+    justify-content: center;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.location i,
+.education-line > i {
+    flex: 0 0 16px;
+    margin-top: 2px;
+    color: #ff7b02;
+    text-align: center;
+}
+
+.education-line {
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.education-line > span {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-line strong {
+    color: #1e293b;
+}
+
+.education-line .school {
+    color: #64748b;
+}
+
+.education-line:nth-child(2) {
+    margin-left: auto;
+}
+
+/* Контакты */
+
+.contacts-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 15px;
+    width: 100%;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+    text-decoration: none;
+}
+
+.contact-link a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.contact-link a:hover {
+    color: #ff7b02;
+    text-decoration: underline;
+}
+
+.contact-link i {
+    flex: 0 0 16px;
+    color: #ff7b02;
+    text-align: center;
+}
+
+.contact-link strong {
+    flex-shrink: 0;
+    color: #1e293b;
+}
+
+/* Второй элемент справа */
+.contact-link:nth-child(2) {
+    margin-left: auto;
+}
+
+.contact-link span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Дополнительные ссылки */
+.header-extra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    padding: 10px 0;
+    margin-bottom: 10px;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+    margin-top: 10px;
+}
+
+.header-extra a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.header-extra i {
+    color: #ff7b02;
+}
+
+.header-extra a:hover {
+    color: #ea580c;
+    text-decoration: underline;
+}
+
+/* Фото */
+.photo-container {
+    flex: 0 0 140px;
+}
+
+.photo {
+    display: block;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff7b02;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Мобильная версия */
+@media screen and (max-width: 780px) {
+    .header {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .header-info {
+        width: 100%;
+    }
+
+    .name,
+    .title {
+        text-align: center;
+    }
+
+    .contacts-bar {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .contact-link {
+        flex: 0 0 auto;
+    }
+
+    .header-extra {
+        justify-content: center;
+    }
+
+    .header-extra {
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .contact-link strong {
+        display: none;
+    }
+}
+
+/* Печать */
+
+@media print {
+    .contacts-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .contact-link {
+        color: #1e293b !important;
+    }
+}
+
+/* --- 4. ОБЩИЕ СЕКЦИИ И ЗАГОЛОВКИ --- */
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e3a8a;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #ff7b02;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.about-box strong,
+.objective-box strong {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.about-box p {
+    margin-bottom: 10px;
+}
+
+/* --- 5. ОПЫТ РАБОТЫ --- */
+.job-item {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px dashed #e5e7eb;
+}
+
+.job-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2px;
+}
+
+.job-role {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.job-date {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6b7280;
+    white-space: nowrap;
+}
+
+.company-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #3b82f6;
+    margin-bottom: 10px;
+}
+
+.company-link {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.company-link:hover {
+    text-decoration: underline;
+}
+
+.job-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.job-tech .tag {
+    font-size: 12px;
+    padding: 2px 8px;
+}
+
+.job-description {
+    margin-top: 8px;
+    padding-left: 18px;
+    list-style-type: disc;
+}
+
+.job-description li {
+    color: #374151;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.job-description strong {
+    color: #111827;
+}
+
+.job-responsibilities {
+    color: #374151;
+    line-height: 1.45;
+}
+
+.job-desc {
+    color: #334155;
+    font-size: 12px;
+}
+
+/* --- 6. ПРОЕКТЫ И ПОРТФОЛИО --- */
+.projects-list {
+    margin-top: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-item {
+    background-color: #f9fafb;
+    border-left: 3px solid #3b82f6;
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+}
+
+.project-title {
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 3px;
+}
+
+.project-link {
+    color: #ff7b02;
+    text-decoration: none;
+}
+
+a.project-link:hover {
+    text-decoration: underline;
+}
+span.project-link {
+    color: #b35601; /* Более темный и тусклый аналог #ff7b02 */
+}
+
+.project-desc {
+    font-size: 12px;
+    color: #4b5563;
+    line-height: 1.45;
+    margin-bottom: 4px;
+}
+
+.portfolio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.portfolio-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.portfolio-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.portfolio-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d4ed8;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.portfolio-link:hover {
+    text-decoration: underline;
+    color: #1e40af;
+}
+
+.portfolio-desc {
+    font-size: 12px;
+    color: #334155;
+    margin: 0;
+    line-height: 1.35;
+}
+
+/* --- 7. НАВЫКИ И ТЕГИ --- */
+.skill-category {
+    margin-bottom: 14px;
+}
+
+.skill-group-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #3b82f6;
+    margin-bottom: 6px;
+    margin-top: 10px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag,
+.hobby-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0f172a;
+    background-color: #e2e8f0;
+    padding: 3px 9px;
+    border-radius: 4px;
+    border: 1px solid #cbd5e1;
+    display: inline-block;
+}
+
+.hobby-tag {
+    font-size: 11.5px;
+    padding: 4px 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.hobbies-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* --- 8. ОБРАЗОВАНИЕ И КУРСЫ --- */
+.education-degree {
+    font-weight: 700;
+    color: #111111;
+}
+
+.education-school {
+    font-weight: 600;
+    color: #3b82f6;
+    margin-top: 3px;
+}
+
+.course-item {
+    margin-top: 10px;
+}
+
+.course-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.course-provider {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* --- 9. МОВИ --- */
+.languages-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 28px;
+    margin-top: 12px;
+}
+
+.language-item {
+    display: flex;
+    align-items: center; /* Центрируем бейдж строго по оси названия языка */
+    gap: 12px;
+}
+
+.language-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Базовый стиль бейджа */
+.language-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; /* Расстояние между точкой и текстом внутри бейджа */
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+}
+
+/* Точка-маркер внутри бейджа */
+.language-badge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* 1. Родной язык — Спокойный зеленый */
+.language-badge.native {
+    background-color: #f0fdf4;
+    color: #166534;
+    border-color: #dcfce7;
+}
+.language-badge.native::before {
+    background-color: #22c55e;
+}
+
+/* 2. Иностранный рабочий язык — Контрастный синий (акцент на B1) */
+.language-badge.intermediate {
+    background-color: #f0f9ff;
+    color: #0369a1;
+    border-color: #e0f2fe;
+}
+.language-badge.intermediate::before {
+    background-color: #0ea5e9;
+}
+
+/* 3. Свободный — Приглушенный зеленый или нейтральный */
+.language-badge.fluent {
+    background-color: #f8fafc;
+    color: #475569;
+    border-color: #e2e8f0;
+}
+.language-badge.fluent::before {
+    background-color: #94a3b8;
+}
+
+/* --- 10. ФУТЕР --- */
+.resume-footer {
+    margin-top: 30px;
+    padding-top: 15px;
+    width: 100%;
+}
+
+.footer-line {
+    height: 1px;
+    background-color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #475569;
+}
+
+.footer-dots {
+    color: #cbd5e1;
+}
+
+/* --- 11. СТИЛИ ДЛЯ ПЕЧАТИ И PDF --- */
+@page {
+    size: A4 portrait;
+    margin: 8mm 10mm;
+}
+
+@media print {
+    *,
+    *::before,
+    *::after {
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    body {
+        background: none !important; /* Убираем фон страницы, чтобы не тратить чернила */
+        color: #0f172a !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 12.5px !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .resume-container {
+        width: 100% !important;
+        max-width: none !important; /* Убираем ограничение А4, чтобы контент распределялся по всей площади */
+        padding: 0 !important;      /* Если принтер сам добавит поля */
+        margin: 0 !important;
+        box-shadow: none !important;
+    }
+
+    a,
+    a:visited {
+        text-decoration: none !important;
+        color: #1d4ed8 !important;
+    }
+
+    a[href]::after {
+        content: "" !important;
+    }
+
+    /* РАЗРЫВ СТРАНИЦЫ: срабатывает ТОЛЬКО там, где в HTML добавлен класс .page-break */
+    .page-break {
+        break-before: page !important;
+        page-break-before: always !important;
+    }
+
+    .resume-footer {
+        margin-top: 20px !important;
+        padding-top: 10px !important;
+    }
+}
+
+@media screen and (max-width: 780px) {
+    .resume-container {
+        padding: 15px 10px; /* Уменьшаем внутренние отступы контейнера */
+    }
+
+    /* Если у тебя шапка сделана через flex/grid, заставляем элементы выстроиться в колонку */
+    .header,
+    .top-section {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .location{
+        display: block;
+    }
+
+    /* Превращаем двухколоночные секции в одну колонку */
+    .about-grid,
+    .section-row,
+    .grid-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Картинку в шапке на мобилке можно сделать чуть компактнее и по центру */
+    .resume-container img,
+    .header img {
+        margin: 0 auto;
+        max-width: 150px;
+    }
+}
+.job-responsibilities ul {
+    list-style: disc; /* Возвращает стандартные точки */
+    padding-left: 20px; /* Добавляет отступ слева, чтобы точки не прижимались к краю */
+}
+
+.tag-old {
+    background: #fee2e2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}

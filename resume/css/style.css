@@ -1,0 +1,873 @@
+/* Реєструємо кольори як змінні для анімації */
+@property --color1 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: #041429;
+}
+@property --color2 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: #000c00;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+
+    /* Градієнт використовує змінні */
+    background: linear-gradient(180deg, var(--color1), var(--color2), #002200, var(--color1));
+    background-size: 100% 100%; /* Код не рухається і не дублюється! */
+
+    animation: breatheGradient 8s ease infinite alternate;
+}
+
+/* Кольори плавно перетікають один в один на місці */
+@keyframes breatheGradient {
+    0% {
+        --color1: #041429;
+        --color2: #000c00;
+    }
+    100% {
+        --color1: #002200;
+        --color2: #041429;
+    }
+}
+
+.container {
+    max-width: 900px;
+    margin: 15px auto;
+    background: rgba(4, 20, 41, 0.8);
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    color: #1a1a1a;
+}
+
+h1, h3 {
+    color: #ff7b02;
+}
+
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+p, li {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #1a73e8;
+    color: #fff;
+    padding: 3px 8px;
+    margin: 3px;
+    border-radius: 6px;
+    font-size: 13px;
+
+    cursor: help;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.skills span:hover {
+    background: #1558b0;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+ul.experience {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.experience > li {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+ul.experience > li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+ul.experience li strong {
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+ul.experience li em {
+    font-style: italic;
+    color: #1a73e8;
+    display: block;
+    margin-bottom: 8px;
+}
+
+ul.experience li ul,
+ul.experience li ol {
+    margin: 8px 0 8px 20px;
+    padding: 0;
+}
+
+ul.experience li ul li,
+ul.experience li ol li {
+    margin-bottom: 5px;
+    clear: both;
+}
+
+ul.experience li a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+ul.experience li a:hover {
+    text-decoration: underline;
+}
+
+ul.experience li strong + br {
+    margin-bottom: 5px;
+    content: "";
+}
+
+
+/* Шапка з слайдером */
+.header-top {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+/* Слайдер */
+.slider {
+    position: relative;
+    width: 350px;
+    height: 225px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: #000;
+}
+
+/* Картинки */
+.slider img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    object-fit: cover;
+    object-position: top;
+}
+
+.slider img.active {
+    display: block;
+}
+
+/* Кнопки */
+.slider button.prev,
+.slider button.next {
+    position: absolute;
+    bottom: -25px;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.slider button.prev {
+    left: 0;
+}
+
+.slider button.next {
+    right: 0;
+}
+
+.slider button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.header-info {
+    flex: 1;
+}
+
+.header-info h1 {
+    margin: 0 0 10px 0;
+}
+
+.header-info .contact {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.about-me-container {
+    margin-top: 20px;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.block h2 {
+    position: relative;
+    cursor: pointer;
+    background: #f0f0f0;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.block h2.active {
+    margin: 0;
+    border-radius: 6px 6px 0 0;
+}
+
+.block h2::after {
+    content: "▼";
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.3s;
+    font-size: 14px;
+}
+
+.block .content {
+    display: none;
+}
+
+.block .content strong {
+    color: #ff7b02;
+}
+
+.block .content.show + h2::after,
+.block h2.active::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.block h2:hover {
+    background: #e0e0e0;
+}
+
+/* Блок с прозрачным фоном */
+.block .content {
+    display: none;
+    padding: 10px 15px 15px 15px;
+
+    border-left: 2px solid rgba(255, 255, 255, 0.1);
+    border-right: 2px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+
+    margin-bottom: 15px;
+    color: #fff;
+
+    border-radius: 0 0 8px 8px;
+}
+
+.resume-header {
+    text-align: center;
+    padding: 20px 15px 5px 15px;
+    margin-bottom: 30px;
+    background: rgba(0, 123, 255, 0.2);
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.resume-header h1 {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.resume-header .contact {
+    font-size: 14px;
+    line-height: 1.5;
+    border-top: 2px solid white;
+    padding-top: 10px;
+}
+
+.resume-header .contact a {
+    color: #fff;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.resume-header .contact a:hover {
+    color: #ff7b02;
+    text-decoration: none;
+}
+
+/* Позиция под именем */
+.resume-header .position {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffdd57;
+    margin: 5px 0 10px 0;
+    padding-bottom: 20px;
+}
+
+
+.tabs-container {
+    margin-top: 25px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tab {
+    padding: 10px 25px;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-weight: 600;
+    color: black;
+    transition: all 0.3s;
+    width: 100px;
+}
+
+.tab:hover {
+    background: #ff7b02;
+    color: black;
+}
+
+.tab.active {
+    background: #ff7b02;
+    color: black;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.resume-footer {
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: 30px;
+    background: rgba(0, 123, 255, 0.15);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    font-size: 14px;
+}
+
+.resume-footer strong {
+    color: #ff7b02;
+}
+
+
+.portfolio-slider-wrapper {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.portfolio-list {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 100%;
+    gap: 0;
+}
+
+.portfolio-item-new {
+    flex: 0 0 100%;
+    box-sizing: border-box;
+    display: flex;
+    gap: 30px;
+}
+
+.portfolio-list .slider {
+    width: 100%;
+    max-width: 420px;
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 5px solid #ff7b02;
+}
+
+
+.portfolio-list .slider img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.portfolio-list .slider img.active {
+    display: block;
+}
+
+.portfolio-info {
+    max-width: 450px;
+}
+
+.portfolio-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.portfolio-info p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background: #0351b0;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #023a80;
+}
+
+.portfolio-prev,
+.portfolio-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ff7b02;
+    border: 2px solid #ff7b02;
+    padding: 10px 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    font-size: 18px;
+    background-color: #1a1a1a;
+}
+
+.portfolio-prev:hover,
+.portfolio-next:hover {
+    background-color: transparent;
+    color: #ff7b02;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.portfolio-prev {
+    left: 10px;
+}
+
+.portfolio-next {
+    right: 10px;
+}
+
+/* 📱 Адаптив */
+@media (max-width: 768px) {
+    .portfolio-item-new {
+        flex-direction: column;
+    }
+
+    .portfolio-info {
+        max-width: 100%;
+    }
+
+    .portfolio-prev, .portfolio-next {
+        padding: 6px 10px;
+    }
+}
+
+.btn.disabled-link {
+    display: inline-block;
+    background-color: #ccc;
+    color: #666;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: not-allowed;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn.disabled-link:hover {
+    background-color: #bbb;
+    color: #444;
+}
+
+.portfolio-info .year {
+    display: block;
+    font-size: 14px;
+    color: #888;
+    margin-top: 4px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+
+.portfolio-note {
+    background-color: #f9f9f9;
+    border-left: 4px solid #0073e6;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+}
+
+.portfolio-note h3 {
+    margin-top: 0;
+    color: #0073e6;
+    font-size: 20px;
+}
+
+.portfolio-note p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.portfolio-note ul {
+    margin: 10px 0 10px 20px;
+    padding: 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.portfolio-note ul li {
+    margin-bottom: 6px;
+}
+
+.portfolio-note {
+    background-color: #f4f1ee;
+    border-left: 4px solid #c66d1e;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.portfolio-note h3 {
+    margin-top: 0;
+    color: #c66d1e;
+    font-size: 20px;
+}
+
+.portfolio-note p,
+.portfolio-note ul li {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.portfolio-note ul {
+    margin: 10px 0 10px 20px;
+    padding: 0;
+    color: #555;
+    font-size: 14px;
+}
+
+
+.portfolio-note-visible {
+    background-color: #e6f0fa;
+    border-left: 4px solid #1a73e8;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+.portfolio-note-visible h3 {
+    margin-top: 0;
+    color: #1a73e8;
+    font-size: 20px;
+}
+
+.portfolio-note-visible p,
+.portfolio-note-visible ul li {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.portfolio-note-visible ul {
+    margin: 10px 0 10px 20px;
+    padding: 0;
+    color: #555;
+    font-size: 14px;
+}
+
+
+.experience li {
+    margin-bottom: 20px;
+}
+
+.experience .job-block {
+    margin-top: 10px;
+}
+
+.experience .job-block strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.experience .job-block p {
+    margin: 0;
+}
+
+.experience .job-block ul,
+.experience .job-block ol {
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+#content-area {
+    min-height: 100px;
+}
+
+.btn {
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 5px;
+    background: radial-gradient(
+            circle,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, .7) 40%,
+            rgba(255, 255, 255, 0) 100%
+    );
+
+    filter: blur(1px);
+    z-index: 10;
+    pointer-events: none;
+    offset-path: inset(0 round 6px);
+    offset-distance: 0;
+    animation: runBorderButton 2s linear infinite;
+    opacity: 0;
+}
+
+@keyframes runBorderButton {
+    to {
+        offset-distance: 100%;
+    }
+}
+
+.btn:hover::before {
+    opacity: 1;
+}
+
+.tab {
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.tab::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 5px;
+
+    background: radial-gradient(
+            circle,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, .8) 35%,
+            rgba(255, 255, 255, 0) 100%
+    );
+
+    filter: blur(1px);
+    z-index: 10;
+    pointer-events: none;
+    offset-path: inset(0 round 8px);
+    offset-distance: 0;
+    opacity: 0;
+    animation: runBorderButton 2s linear infinite;
+}
+
+.tab:not(.active):hover::before {
+    opacity: 1;
+}
+
+
+.download-section {
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.download-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn.pdf {
+    background: #e53935;
+    color: #fff;
+}
+
+.btn.docx {
+    background: #1565c0;
+    color: #fff;
+}
+
+.location {
+    margin-top: 5px;
+    border-bottom: 2px solid;
+    padding-bottom: 5px;
+}
+
+#scrambleCanvas{
+    padding-left: 15px;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+
+ul.experience .job-block b{
+    color: #44ff44;
+    font-weight: normal;
+    font-size: 16px
+}
+
+ul.experience .job-block b a{
+    color: #44ff44;
+    text-decoration: underline;
+}
+
+ul.experience .job-block b a:hover{
+    text-decoration: none;
+}
+
+.portfolio-btn-row a{
+    color: white !important;
+    text-decoration: none !important;
+    float: right;
+    margin-bottom: 20px;
+}
+
+.resume-footer p{
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+@property --a {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.header-top .slider {
+    box-sizing: border-box;
+    border: solid 5px transparent;
+    border-radius: 10px;
+    background:
+            repeating-conic-gradient(
+                    from var(--a),
+                    transparent 0% 50%,
+                    rgba(255, 123, 2, 0.5) 85%,
+                    transparent 100%
+            ) border-box;
+
+    filter: drop-shadow(0 0 15px rgba(0, 0, 255, 0.6));
+    animation: rotateBorder 3.5s linear infinite;
+}
+
+@keyframes rotateBorder {
+    to {
+        --a: 1turn;
+    }
+}
+
+.container {
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Кнопки портфолио и Frontend Works в одну строку */
+.btn-portfolio-special {
+    background: #ff7b02 !important;
+    color: #fff !important;
+    font-weight: 700;
+    border: none;
+}
+
+.btn-portfolio-special:hover {
+    background: #e06d00 !important;
+}
+
+.btn-frontend-special {
+    background: #00a896 !important;
+    color: #fff !important;
+    font-weight: 700;
+    border: none;
+}
+
+.btn-frontend-special:hover {
+    background: #008577 !important;
+}
+
+.btn-portfolio-special i,
+.btn-frontend-special i {
+    margin-right: 6px;
+}
+
+#shootCanvas {
+    opacity: 0;
+    transition: opacity 5s ease-in-out;
+}
+
+#shootCanvas.visible {
+    opacity: 1;
+}
+

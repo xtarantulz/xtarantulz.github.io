@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+
+    <title>Резюме Батраков Володимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js</title>
+    <meta name="description" content="Резюме Володимира Батракова (xtarantulz). Понад 10 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.">
+    <meta name="keywords" content="xtarantulz, Володимир Батраков, Senior Full-Stack, PHP Developer, Yii2, Laravel, Node.js, WebRTC, Socket.IO, Docker, REST API, Stripe, LiqPay, PayPal">
+
+    <!-- Open Graph / Facebook / LinkedIn / Telegram -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://xtarantulz.github.io/resume/">
+    <meta property="og:title" content="Резюме Батраков Володимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js">
+    <meta property="og:description" content="Резюме Володимира Батракова (xtarantulz). Понад 10 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.">
+    <meta property="og:image" content="https://xtarantulz.github.io/resume/img/photo/0.jpg">
+
+    <!-- Twitter / X -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://xtarantulz.github.io/resume/">
+    <meta property="twitter:title" content="Резюме Батраков Володимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js">
+    <meta property="twitter:description" content="Резюме Володимира Батракова (xtarantulz). Понад 10 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.">
+    <meta property="twitter:image" content="https://xtarantulz.github.io/resume/img/photo/0.jpg">
+
+    <link rel="stylesheet" href="libs/font-awesome/css/all.min.css">
+
+    <script src="libs/jquery/js/jquery-3.7.0.min.js"></script>
+
+    <link rel="stylesheet" href="libs/tippy/css/tippy.css"/>
+    <script src="libs/tippy/js/popper.min.js"></script>
+    <script src="libs/tippy/js/tippy-bundle.umd.min.js"></script>
+
+    <link rel="stylesheet" href="libs/fancybox/css/fancybox.css"/>
+    <script src="libs/fancybox/js/fancybox.umd.js"></script>
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/mobile.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Canvas для частиц под сайтом -->
+<canvas id="shootCanvas" style="
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 0;
+"></canvas>
+
+<div class="container">
+    <div class="resume-header">
+        <div class="header-top">
+            <!-- Слайдер -->
+            <div class="slider">
+                <a href="img/photo/2.jpg" data-fancybox="portfolio" data-caption="Фото 2">
+                    <img src="img/photo/2.jpg" alt="Фото 2">
+                </a>
+
+                <a href="img/photo/0.jpg" data-fancybox="portfolio" data-caption="Фото 0">
+                    <img src="img/photo/0.jpg" alt="Фото 0">
+                </a>
+
+                <a href="img/photo/1.jpg" data-fancybox="portfolio" data-caption="Фото 1">
+                    <img src="img/photo/1.jpg" alt="Фото 1">
+                </a>
+
+                <a href="img/photo/3.jpg" data-fancybox="portfolio" data-caption="Фото 3">
+                    <img src="img/photo/3.jpg" alt="Фото 3">
+                </a>
+
+                <a href="img/photo/6.jpg" data-fancybox="portfolio" data-caption="Фото 6">
+                    <img src="img/photo/6.jpg"  alt="Фото 6">
+                </a>
+
+                <a href="img/photo/8.jpg" data-fancybox="portfolio" data-caption="Фото 8">
+                    <img src="img/photo/8.jpg" alt="Фото 8">
+                </a>
+
+                <a href="img/photo/9.jpg" data-fancybox="portfolio" data-caption="Фото 9">
+                    <img src="img/photo/9.jpg" alt="Фото 9">
+                </a>
+
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+
+            <!-- Ім'я та контакти -->
+            <div class="header-info">
+                <h1>Volodymyr Batrakov</h1>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Zhytomyr, Ukraine&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<i
+                        class="fa-solid fa-laptop-house"></i> Remote</p>
+                <canvas id="scrambleCanvas" style="width:100%; height:50px; display: block;"></canvas>
+                <p class="contact">
+                    <a target="_blank" href="mailto:xxtarantulzz@gmail.com">Email</a> |
+                    <a target="_blank" href="https://t.me/xtarantulz">Telegram</a> |
+                    <a target="_blank" href="https://www.linkedin.com/in/xtarantulz/">LinkedIn</a>
+                </p>
+
+                <div class="tabs-container">
+                    <div class="tabs">
+                        <div class="tab active" data-lang="uk">Українська</div>
+                        <div class="tab" data-lang="ru">Русский</div>
+                        <div class="tab" data-lang="en">English</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="content-area"></div>
+</div>
+
+<footer class="resume-footer">
+    <p>&copy; 2026 Volodymyr Batrakov. Resume updated in 2026.</p>
+    <p>Job search status: <strong>Active</strong></p>
+</footer>
+
+<script src="js/background.js"></script>
+<script src="js/main.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/accordion.js"></script>
+<script src="js/portfolio-slider.js"></script>
+<script src="js/canvas.js"></script>
+</body>
+</html>
