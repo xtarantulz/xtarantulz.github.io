@@ -1,4 +1,3 @@
-
 @import url('https://googleapis.com');
 @import url('game-layout.css');
 @import url('gamepad.css');
@@ -13,6 +12,7 @@
     --muted: #888888;
     --accent: #ff7b02;
     --screen: #000000;
+    --app-height: 100dvh;
 }
 
 * {
@@ -27,8 +27,9 @@ body {
 }
 
 body {
-    min-height: 100dvh;
-    overflow-x: hidden;
+    min-height: var(--app-height, 100dvh);
+    overflow-x: auto;
+    overflow-y: auto;
     background: radial-gradient(circle at 50% 45%, #1b1b1b 0%, #0d0d0d 45%, #050505 100%);
     color: var(--text);
     font-family: Arial, sans-serif;
@@ -45,4 +46,75 @@ button {
     -webkit-user-select: none;
     user-select: none;
     -webkit-touch-callout: none;
+}
+
+/* =========================================
+   Режим розширення / прев'ю (?preview=1)
+   ========================================= */
+
+/* На звичайному сайті ховаємо кнопку "Вийти з гри" */
+html:not(.preview-mode) .game__exit {
+    display: none !important;
+}
+
+/* Безпечне центрування та прокрутка при будь-якому розмірі вікна */
+.preview-mode .game {
+    display: flex;
+    align-items: stretch;
+    min-height: var(--app-height, 100dvh);
+    padding: 10px;
+}
+
+.preview-mode .game__container {
+    margin: auto;
+}
+
+/* Миттєво підлаштовуємо розмір поля під реальну висоту вікна при виході з F11 */
+.preview-mode #game {
+    width: clamp(320px, calc(var(--app-height, 100dvh) - 48px), 780px);
+}
+
+/* Робимо сайдбар трохи компактнішим, щоб влізли всі 3 кнопки */
+.preview-mode .game__sidebar {
+    gap: 8px;
+}
+
+.preview-mode .game__info-item {
+    padding: 7px 10px;
+}
+
+.preview-mode .game__logo {
+    padding: 9px 8px;
+    font-size: 16px;
+}
+
+.preview-mode .game__controls {
+    padding: 8px 10px;
+}
+
+/* Зменшуємо висоту кнопок і прибираємо зайвий auto-відступ між ними */
+.preview-mode .game__start {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+/* Притискаємо блок кнопок до низу сайдбару */
+.preview-mode #sound-button {
+    margin-top: auto;
+}
+
+/* Стилізація кнопки виходу в палітрі гри */
+.game__exit {
+    background-color: var(--panel-light);
+    color: var(--text);
+    border: 1px solid var(--border);
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.game__exit:hover {
+    background-color: #2a1515;
+    border-color: #ff4d4d;
+    color: #ffffff;
 }

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -49,6 +48,19 @@
 
     <link rel="stylesheet" href="../../assets/css/layout.css">
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Мгновенно скрываем хедер и футер, если игра запущена как расширение -->
+    <script>
+        if (window.location.protocol.includes('extension')) {
+            document.documentElement.classList.add('is-extension');
+        }
+    </script>
+    <style>
+        .is-extension #siteHeader,
+        .is-extension #siteFooter {
+            display: none !important;
+        }
+    </style>
 </head>
 <body>
 
@@ -157,6 +169,11 @@
 
             <button class="game__start" id="start-button" type="button">
                 Почати гру
+            </button>
+
+            <!-- Кнопка для выхода / полного экрана -->
+            <button class="game__start" id="exit-button" type="button" style="background-color: #262626; color: #ffffff;">
+                Вийти з гри
             </button>
         </aside>
     </div>
