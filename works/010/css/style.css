@@ -140,8 +140,8 @@ html:not(.preview-mode) .game__exit {
 
 .exit-dialog__window {
     width: 100%;
-    max-width: 360px;
-    padding: 28px 22px;
+    max-width: 520px;
+    padding: 36px 30px;
     border: 2px solid var(--accent);
     background: #0c0c10;
     box-shadow: 0 0 25px rgba(255, 123, 2, 0.2);
@@ -150,33 +150,34 @@ html:not(.preview-mode) .game__exit {
 }
 
 .exit-dialog__window h2 {
-    margin: 0 0 24px;
+    margin: 0 0 30px;
     color: var(--accent);
-    font-size: 16px;
+    font-size: 22px;
     line-height: 1.7;
 }
 
 .exit-dialog__window p {
-    margin: 0 0 26px;
+    margin: 0 0 32px;
     color: var(--text);
-    font-size: 9px;
+    font-size: 14px;
     line-height: 2;
 }
 
 .exit-dialog__actions {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 14px;
 }
 
 .exit-dialog__button {
-    min-height: 44px;
-    padding: 12px;
+    min-height: 58px;
+    padding: 16px;
     border: 1px solid var(--accent);
     background: transparent;
     color: var(--text);
     font-family: inherit;
-    font-size: 9px;
+    font-size: 13px;
+    line-height: 1.8;
     cursor: pointer;
     transition: filter 0.15s ease, background-color 0.15s ease;
 }
@@ -188,4 +189,25 @@ html:not(.preview-mode) .game__exit {
 
 .exit-dialog__button:hover {
     filter: brightness(1.2);
+}
+
+/* Компактний діалог на вузьких екранах */
+@media (max-width: 480px) {
+    .exit-dialog__window {
+        max-width: 100%;
+        padding: 28px 18px;
+    }
+
+    .exit-dialog__window h2 {
+        font-size: 17px;
+    }
+
+    .exit-dialog__window p {
+        font-size: 11px;
+    }
+
+    .exit-dialog__button {
+        font-size: 10px;
+        min-height: 52px;
+    }
 }
