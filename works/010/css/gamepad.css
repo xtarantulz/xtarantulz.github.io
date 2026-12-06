@@ -1,5 +1,5 @@
 /* =========================================================
-   БАЗОВІ СТИЛІ МОБІЛЬНОГО РЕТРО-ГЕЙМПАДА
+   БАЗОВІ СТИЛІ МОБІЛЬНОГО РЕТРО-ГЕЙМПАДА (ДЖОЙСТИК)
    ========================================================= */
 .mobile-gamepad {
     display: none;
@@ -38,84 +38,128 @@
     outline: none;
 }
 
-/* Подовжена хрестовина з широкими пелюстками */
+/* Кругла база віртуального джойстика */
 .dpad {
     position: relative;
-    width: 174px;
-    height: 174px;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
     display: grid;
-    grid-template-columns: 1.1fr 1.15fr 1.1fr;
-    grid-template-rows: 1.1fr 1.15fr 1.1fr;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
     flex-shrink: 0;
+    background: radial-gradient(circle at 50% 50%, #141414 0%, #222222 72%, #2c2c2c 100%);
+    border: 2px solid #3c3c3c;
+    box-shadow:
+            inset 0 6px 14px rgba(0, 0, 0, 0.75),
+            0 3px 0 #0a0a0a;
+    touch-action: none;
 }
 
+/* Індикатори напрямків по краях бази */
 .dpad__btn {
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 0;
-    background: linear-gradient(180deg, #343434 0%, #202020 100%);
-    border: 1px solid #4a4a4a;
-    color: #b0b0b0;
-    font-size: 18px;
-    cursor: pointer;
-    box-shadow: 0 3px 0 #0a0a0a;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: #5c5c5c;
+    font-size: 13px;
+    pointer-events: none;
     transition:
-            background 0.08s ease,
             color 0.08s ease,
+            text-shadow 0.08s ease,
             transform 0.08s ease;
 }
 
 .dpad__btn--up {
     grid-column: 2;
     grid-row: 1;
-    border-radius: 8px 8px 0 0;
-    border-bottom: 0;
+    align-items: flex-start;
+    padding-top: 10px;
 }
 
 .dpad__btn--left {
     grid-column: 1;
     grid-row: 2;
-    border-radius: 8px 0 0 8px;
-    border-right: 0;
-}
-
-.dpad__center {
-    grid-column: 2;
-    grid-row: 2;
-    background: #232323;
-    position: relative;
-}
-
-.dpad__center::after {
-    content: '';
-    position: absolute;
-    inset: 11px;
-    border-radius: 50%;
-    background: radial-gradient(circle, #181818 0%, #2b2b2b 100%);
-    border: 1px solid #383838;
+    justify-content: flex-start;
+    padding-left: 10px;
 }
 
 .dpad__btn--right {
     grid-column: 3;
     grid-row: 2;
-    border-radius: 0 8px 8px 0;
-    border-left: 0;
+    justify-content: flex-end;
+    padding-right: 10px;
 }
 
 .dpad__btn--down {
     grid-column: 2;
     grid-row: 3;
-    border-radius: 0 0 8px 8px;
-    border-top: 0;
+    align-items: flex-end;
+    padding-bottom: 10px;
+}
+
+.dpad__center {
+    display: none;
 }
 
 .dpad__btn.is-pressed {
-    background: var(--accent);
-    border-color: #ff9f43;
-    color: #111111;
-    box-shadow: 0 0 16px rgba(255, 123, 2, 0.5);
-    transform: scale(0.96);
+    background: transparent;
+    box-shadow: none;
+    color: var(--accent);
+    text-shadow: 0 0 10px rgba(255, 123, 2, 0.8);
+    transform: scale(1.15);
+}
+
+/* Рухома шляпка (стік) джойстика */
+.joystick__stick {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44%;
+    height: 44%;
+    margin-top: -22%;
+    margin-left: -22%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #4d4d4d 0%, #2a2a2a 60%, #191919 100%);
+    border: 2px solid #5a5a5a;
+    box-shadow:
+            0 6px 12px rgba(0, 0, 0, 0.75),
+            inset 0 2px 3px rgba(255, 255, 255, 0.22);
+    pointer-events: none;
+    will-change: transform;
+    transition:
+            transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+            border-color 0.1s ease,
+            box-shadow 0.1s ease;
+}
+
+/* Внутрішнє кільце на шляпці стіка */
+.joystick__stick::after {
+    content: '';
+    position: absolute;
+    inset: 18%;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: radial-gradient(circle, #222222 0%, #333333 100%);
+}
+
+/* Миттєвий відгук під час руху пальцем без затримки */
+.dpad.is-active .joystick__stick {
+    transition:
+            border-color 0.1s ease,
+            box-shadow 0.1s ease;
+}
+
+.joystick__stick.is-active {
+    border-color: var(--accent);
+    box-shadow:
+            0 6px 14px rgba(0, 0, 0, 0.8),
+            0 0 16px rgba(255, 123, 2, 0.45),
+            inset 0 2px 4px rgba(255, 155, 60, 0.35);
 }
 
 .gamepad-center {
