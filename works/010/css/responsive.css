@@ -186,7 +186,6 @@
             minmax(160px, 1fr)
             auto
             minmax(160px, 1fr);
-        /* 1: верх, 2: центр (стік і FIRE), 3: низ (стріляти), 4: низ (старт/пауза), 5-6: статистика */
         grid-template-rows: auto 1fr auto auto auto auto;
         gap: clamp(6px, 1.1dvh, 12px) clamp(12px, 2.2vw, 26px);
         align-items: center;
@@ -204,7 +203,7 @@
 
     .game__container:has(.mobile-gamepad:not([hidden])) #game {
         display: block;
-        width: clamp(230px, 72dvh, 660px);
+        width: clamp(210px, 65dvh, 660px);
         height: auto;
         max-width: calc(100vw - 380px);
         aspect-ratio: 1;
@@ -216,11 +215,13 @@
         display: contents;
     }
 
-    /* ЗЛІВА: 1-й ряд — кнопка ЗВУК зверху */
+    /* ЗЛІВА: 1-й ряд — кнопка ЗВУК трохи піднята над стіком тільки в landscape */
     .game__container:has(.mobile-gamepad:not([hidden])) #touch-sound-button {
-        grid-column: 1;
-        grid-row: 1;
-        align-self: end;
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        align-self: end !important;
+        margin: 0 !important;
+        transform: translateY(-8px) !important;
         min-width: clamp(96px, 14vw, 136px);
         padding: clamp(6px, 1.1dvh, 10px) clamp(10px, 1.3vw, 14px);
         font-size: clamp(8px, min(1.05vw, 1.7dvh), 11px);
@@ -231,15 +232,17 @@
         grid-column: 1;
         grid-row: 2;
         align-self: center;
-        width: clamp(138px, min(18.5vw, 42dvh), 198px);
-        height: clamp(138px, min(18.5vw, 42dvh), 198px);
+        width: clamp(104px, min(17vw, 31dvh), 198px);
+        height: clamp(104px, min(17vw, 31dvh), 198px);
     }
 
-    /* ЗЛІВА: 3-4 рядки — Крупніша кнопка START по центру знизу */
+    /* ЗЛІВА: 3-4 рядки — Кнопка START трохи опущена під стіком тільки в landscape */
     .game__container:has(.mobile-gamepad:not([hidden])) #touch-pause {
-        grid-column: 1;
-        grid-row: 3 / 5;
-        align-self: center;
+        grid-column: 1 !important;
+        grid-row: 3 / 5 !important;
+        align-self: center !important;
+        margin: 0 !important;
+        transform: translateY(8px) !important;
         min-width: clamp(124px, 17vw, 176px);
         padding: clamp(10px, 1.6dvh, 15px) clamp(16px, 2vw, 24px);
         font-size: clamp(10px, min(1.3vw, 2.1dvh), 13px);
@@ -277,9 +280,10 @@
 
     /* СПРАВА: 1-й ряд (над FIRE) — блок клавіш руху WASD / стрілки */
     .game__container:has(.mobile-gamepad:not([hidden])) .game__controls-move {
-        grid-column: 3;
-        grid-row: 1;
-        align-self: end;
+        grid-column: 3 !important;
+        grid-row: 1 !important;
+        align-self: start !important;
+        margin: 0 !important;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -331,13 +335,11 @@
         white-space: nowrap;
         pointer-events: none;
     }
-
     .game__container:has(.mobile-gamepad:not([hidden])) .game__controls kbd {
         padding: 2px 5px;
         font-size: inherit;
     }
-
-/* Статистика та рекорди — знизу рівно на всю ширину */
+    /* Статистика та рекорди — знизу рівно на всю ширину */
     .game__container:has(.mobile-gamepad:not([hidden])) .game__info {
         grid-column: 1 / -1;
         grid-row: 5;
