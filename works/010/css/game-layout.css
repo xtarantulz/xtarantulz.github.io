@@ -1,6 +1,8 @@
+
 .game {
     width: 100%;
     min-height: calc(100vh - 140px);
+    min-height: calc(100dvh - 140px);
     display: flex;
     align-items: center;
     justify-content: center;

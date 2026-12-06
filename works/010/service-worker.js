@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'pixel-tanks-v6';
+const CACHE_NAME = 'pixel-tanks-v7';
 
 const APP_SHELL = [
     './',
