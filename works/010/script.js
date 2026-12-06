@@ -1,6 +1,16 @@
 import { initGame } from './modules/game.js';
 import { initI18n } from './modules/i18n.js';
 
+// PWA Service Worker
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+        .catch(error => {
+          console.error('Service Worker registration failed:', error);
+        });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', async () => {
   const gameRoot = document.getElementById('game-root');
 
@@ -48,13 +58,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Принудительный поворот в альбомный режим на мобильных и планшетах
     const lockLandscapeOnMobile = async () => {
-      const isTouchDevice = window.matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window;
+      const isTouchDevice =
+          window.matchMedia('(pointer: coarse)').matches ||
+          'ontouchstart' in window;
+
       if (!isTouchDevice) return;
 
       try {
-        if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+        if (
+            !document.fullscreenElement &&
+            document.documentElement.requestFullscreen
+        ) {
           await document.documentElement.requestFullscreen();
         }
+
         if (screen.orientation && screen.orientation.lock) {
           await screen.orientation.lock('landscape');
         }
@@ -64,9 +81,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     };
 
     // Срабатывает при первом касании экрана или нажатии СТАРТ на геймпаде
-    document.addEventListener('pointerdown', lockLandscapeOnMobile, { once: true });
+    document.addEventListener('pointerdown', lockLandscapeOnMobile, {
+      once: true
+    });
+
     if (touchPauseButton) {
-      touchPauseButton.addEventListener('click', lockLandscapeOnMobile, { once: true });
+      touchPauseButton.addEventListener('click', lockLandscapeOnMobile, {
+        once: true
+      });
     }
 
     // Инициализация игры
