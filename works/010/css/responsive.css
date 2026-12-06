@@ -219,15 +219,15 @@
         grid-column: 1;
         grid-row: 1;
         align-self: end;
-        margin-top: clamp(8px, 1.8dvh, 18px);
+        margin-top: clamp(6px, 1.5dvh, 18px);
     }
 
-    /* Хрестовина (D-pad) — по центру зліва */
+    /* Хрестовина — плавно підлаштовується під ширину та висоту екрана */
     .game__container:has(.mobile-gamepad:not([hidden])) .dpad {
         grid-column: 1;
         grid-row: 2;
-        width: clamp(100px, 22dvh, 168px);
-        height: clamp(100px, 22dvh, 168px);
+        width: clamp(104px, min(17vw, 30dvh), 185px);
+        height: clamp(104px, min(17vw, 30dvh), 185px);
     }
 
     /* Кнопка START — знизу під хрестовиною з відступом від статистики */
@@ -235,13 +235,14 @@
         grid-column: 1;
         grid-row: 3;
         align-self: start;
-        margin-bottom: clamp(8px, 1.8dvh, 18px);
+        margin-bottom: clamp(6px, 1.5dvh, 18px);
     }
 
+    /* Плавне масштабування кнопок Звук і Старт */
     .game__container:has(.mobile-gamepad:not([hidden])) .gamepad-pill {
-        min-width: clamp(88px, 14vw, 124px);
-        padding: clamp(8px, 1.4dvh, 12px) 10px;
-        font-size: clamp(9px, 1.5dvh, 12px);
+        min-width: clamp(82px, min(14vw, 22dvh), 124px);
+        padding: clamp(7px, 1.3dvh, 12px) clamp(8px, 1.2vw, 12px);
+        font-size: clamp(9px, min(1.3vw, 1.6dvh), 12px);
     }
 
     /* Кнопка FIRE — справа по центру */
@@ -255,9 +256,9 @@
     }
 
     .game__container:has(.mobile-gamepad:not([hidden])) .fire-btn {
-        width: clamp(74px, 18dvh, 120px);
-        height: clamp(74px, 18dvh, 120px);
-        font-size: clamp(11px, 2dvh, 15px);
+        width: clamp(74px, min(13vw, 20dvh), 120px);
+        height: clamp(74px, min(13vw, 20dvh), 120px);
+        font-size: clamp(11px, min(1.8vw, 2.2dvh), 15px);
     }
 
     /* Компактна статистика знизу на всю ширину */
@@ -285,20 +286,5 @@
     .game__container:has(.mobile-gamepad:not([hidden])) .game__info-item {
         padding: clamp(7px, 1.2dvh, 10px) 10px;
         font-size: clamp(10px, 1.5dvh, 13px);
-    }
-
-    .game__container:has(.mobile-gamepad:not([hidden])) .game__info-item strong {
-        font-size: clamp(11px, 1.6dvh, 14px);
-    }
-
-    .game__container:has(.mobile-gamepad:not([hidden])) .game__records {
-        padding-top: 0;
-        border-top: 0;
-    }
-
-    /* Ховаємо десктопні підказки */
-    .game__container:has(.mobile-gamepad:not([hidden])) .game__controls,
-    .game__container:has(.mobile-gamepad:not([hidden])) .game__start {
-        display: none;
     }
 }
