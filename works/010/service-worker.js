@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'pixel-tanks-v1';
+const CACHE_NAME = 'pixel-tanks-v2';
 
 const APP_SHELL = [
     './',
@@ -54,6 +54,8 @@ const APP_SHELL = [
 
     // PWA
     './pwa/manifest.json',
+    './pwa/pwa.js',
+    './pwa/pwa.css',
     './pwa/icons/icon192.png',
     './pwa/icons/icon512.png'
 ];
@@ -73,7 +75,10 @@ self.addEventListener('activate', event => {
         caches.keys()
             .then(keys => Promise.all(
                 keys
-                    .filter(key => key.startsWith('pixel-tanks-') && key !== CACHE_NAME)
+                    .filter(key =>
+                        key.startsWith('pixel-tanks-') &&
+                        key !== CACHE_NAME
+                    )
                     .map(key => caches.delete(key))
             ))
             .then(() => self.clients.claim())
@@ -89,17 +94,18 @@ self.addEventListener('fetch', event => {
     }
 
     const url = new URL(request.url);
+    const appScope = new URL(self.registration.scope);
 
     // Only handle requests from this application
-    if (url.origin !== self.location.origin) {
+    if (
+        url.origin !== self.location.origin ||
+        !url.pathname.startsWith(appScope.pathname)
+    ) {
         return;
     }
 
-    // Ignore external infrastructure and extension
-    if (
-        url.pathname.includes('/assets/') ||
-        url.pathname.includes('/extension/')
-    ) {
+    // Ignore Chrome extension
+    if (url.pathname.includes('/extension/')) {
         return;
     }
 
@@ -110,15 +116,33 @@ self.addEventListener('fetch', event => {
                 .then(response => {
                     if (response.ok) {
                         const copy = response.clone();
+                        const indexUrl = new URL(
+                            './index.html',
+                            self.registration.scope
+                        ).href;
 
                         caches.open(CACHE_NAME)
-                            .then(cache => cache.put('./index.html', copy));
+                            .then(cache => cache.put(indexUrl, copy));
                     }
 
                     return response;
                 })
                 .catch(async () => {
-                    return await caches.match('./index.html');
+                    const indexUrl = new URL(
+                        './index.html',
+                        self.registration.scope
+                    ).href;
+
+                    const cached = await caches.match(indexUrl);
+
+                    if (cached) {
+                        return cached;
+                    }
+
+                    return new Response('Offline', {
+                        status: 503,
+                        statusText: 'Service Unavailable'
+                    });
                 })
         );
 
