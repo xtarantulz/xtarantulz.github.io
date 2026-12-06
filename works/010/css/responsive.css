@@ -52,8 +52,8 @@
 }
 
 .game__container:has(.mobile-gamepad:not([hidden])) .dpad {
-    width: clamp(118px, 34vw, 156px);
-    height: clamp(118px, 34vw, 156px);
+    width: clamp(132px, 38vw, 176px);
+    height: clamp(132px, 38vw, 176px);
 }
 
 .game__container:has(.mobile-gamepad:not([hidden])) .fire-btn {
@@ -182,7 +182,7 @@
         width: 100%;
         max-width: 1200px;
         grid-template-columns:
-            minmax(130px, 1fr)
+            minmax(140px, 1fr)
             auto
             minmax(100px, 1fr);
         grid-template-rows: auto 1fr auto auto;
@@ -204,7 +204,7 @@
         display: block;
         width: clamp(230px, 72dvh, 660px);
         height: auto;
-        max-width: calc(100vw - 290px);
+        max-width: calc(100vw - 300px);
         aspect-ratio: 1;
     }
 
@@ -222,12 +222,12 @@
         margin-top: clamp(2px, 1dvh, 18px);
     }
 
-    /* Хрестовина — крупніша на низьких широких екранах (як у Sony Xperia) */
+    /* Подовжена хрестовина з широкими пелюстками */
     .game__container:has(.mobile-gamepad:not([hidden])) .dpad {
         grid-column: 1;
         grid-row: 2;
-        width: clamp(132px, min(18vw, 40dvh), 185px);
-        height: clamp(132px, min(18vw, 40dvh), 185px);
+        width: clamp(142px, min(19vw, 44dvh), 205px);
+        height: clamp(142px, min(19vw, 44dvh), 205px);
     }
 
     /* Кнопка START — знизу під хрестовиною */
