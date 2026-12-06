@@ -175,21 +175,21 @@
         min-height: 0;
         align-items: center;
         justify-content: center;
-        padding: clamp(10px, 2dvh, 20px);
+        padding: clamp(6px, 1.5dvh, 20px);
     }
 
     .game__container:has(.mobile-gamepad:not([hidden])) {
         width: 100%;
         max-width: 1200px;
         grid-template-columns:
-            minmax(110px, 1fr)
+            minmax(130px, 1fr)
             auto
-            minmax(96px, 1fr);
+            minmax(100px, 1fr);
         grid-template-rows: auto 1fr auto auto;
-        gap: clamp(10px, 2dvh, 18px) clamp(12px, 2.2vw, 26px);
+        gap: clamp(6px, 1.4dvh, 18px) clamp(10px, 2vw, 26px);
         align-items: center;
         justify-items: center;
-        padding: clamp(12px, 2.2dvh, 20px);
+        padding: clamp(8px, 1.8dvh, 20px);
     }
 
     /* Canvas — по центру на всю висоту трьох верхніх рядків */
@@ -202,9 +202,9 @@
 
     .game__container:has(.mobile-gamepad:not([hidden])) #game {
         display: block;
-        width: clamp(240px, 72dvh, 660px);
+        width: clamp(230px, 72dvh, 660px);
         height: auto;
-        max-width: calc(100vw - 260px);
+        max-width: calc(100vw - 290px);
         aspect-ratio: 1;
     }
 
@@ -214,35 +214,35 @@
         display: contents;
     }
 
-    /* Кнопка ЗВУК — зверху над хрестовиною з відступом від верхньої межі */
+    /* Кнопка ЗВУК — зверху над хрестовиною */
     .game__container:has(.mobile-gamepad:not([hidden])) #touch-sound-button {
         grid-column: 1;
         grid-row: 1;
         align-self: end;
-        margin-top: clamp(6px, 1.5dvh, 18px);
+        margin-top: clamp(2px, 1dvh, 18px);
     }
 
-    /* Хрестовина — плавно підлаштовується під ширину та висоту екрана */
+    /* Хрестовина — крупніша на низьких широких екранах (як у Sony Xperia) */
     .game__container:has(.mobile-gamepad:not([hidden])) .dpad {
         grid-column: 1;
         grid-row: 2;
-        width: clamp(104px, min(17vw, 30dvh), 185px);
-        height: clamp(104px, min(17vw, 30dvh), 185px);
+        width: clamp(132px, min(18vw, 40dvh), 185px);
+        height: clamp(132px, min(18vw, 40dvh), 185px);
     }
 
-    /* Кнопка START — знизу під хрестовиною з відступом від статистики */
+    /* Кнопка START — знизу під хрестовиною */
     .game__container:has(.mobile-gamepad:not([hidden])) #touch-pause {
         grid-column: 1;
         grid-row: 3;
         align-self: start;
-        margin-bottom: clamp(6px, 1.5dvh, 18px);
+        margin-bottom: clamp(2px, 1dvh, 18px);
     }
 
     /* Плавне масштабування кнопок Звук і Старт */
     .game__container:has(.mobile-gamepad:not([hidden])) .gamepad-pill {
-        min-width: clamp(82px, min(14vw, 22dvh), 124px);
-        padding: clamp(7px, 1.3dvh, 12px) clamp(8px, 1.2vw, 12px);
-        font-size: clamp(9px, min(1.3vw, 1.6dvh), 12px);
+        min-width: clamp(82px, min(14vw, 24dvh), 124px);
+        padding: clamp(6px, 1.1dvh, 12px) clamp(8px, 1.2vw, 12px);
+        font-size: clamp(9px, min(1.3vw, 2.2dvh), 12px);
     }
 
     /* Кнопка FIRE — справа по центру */
@@ -256,9 +256,9 @@
     }
 
     .game__container:has(.mobile-gamepad:not([hidden])) .fire-btn {
-        width: clamp(74px, min(13vw, 20dvh), 120px);
-        height: clamp(74px, min(13vw, 20dvh), 120px);
-        font-size: clamp(11px, min(1.8vw, 2.2dvh), 15px);
+        width: clamp(86px, min(14vw, 26dvh), 120px);
+        height: clamp(86px, min(14vw, 26dvh), 120px);
+        font-size: clamp(11px, min(1.8vw, 2.8dvh), 15px);
     }
 
     /* Компактна статистика знизу на всю ширину */
@@ -284,7 +284,7 @@
     }
 
     .game__container:has(.mobile-gamepad:not([hidden])) .game__info-item {
-        padding: clamp(7px, 1.2dvh, 10px) 10px;
-        font-size: clamp(10px, 1.5dvh, 13px);
+        padding: clamp(6px, 1.1dvh, 10px) 10px;
+        font-size: clamp(10px, 1.8dvh, 13px);
     }
 }
