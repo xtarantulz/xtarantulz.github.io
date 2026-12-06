@@ -1,7 +1,7 @@
 @import url('https://googleapis.com');
 @import url('game-layout.css');
 @import url('gamepad.css');
-@import url('responsive.css');
+@import url('../extension/css/responsive.css');
 
 :root {
     --bg: #080808;
