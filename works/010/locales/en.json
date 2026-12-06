@@ -1,3 +1,4 @@
+
 {
   "canvas": {
     "unsupported": "Your browser does not support HTML5 Canvas."
@@ -61,7 +62,38 @@
     "basic": "BASIC",
     "fast": "FAST",
     "power": "POWER",
-    "armored": "ARMORED"
+    "armored": "ARMORED",
+    "bossStage": "BOSS STAGE",
+    "specialStages": {
+      "firstAssault": {
+        "title": "FIRST ASSAULT",
+        "subtitle": "More fast enemies"
+      },
+      "heavyArmor": {
+        "title": "HEAVY ARMOR",
+        "subtitle": "Armored enemies incoming"
+      },
+      "maximumPressure": {
+        "title": "MAXIMUM PRESSURE",
+        "subtitle": "Prepare for intense combat"
+      },
+      "fastBreakthrough": {
+        "title": "FAST BREAKTHROUGH",
+        "subtitle": "Fast and power enemies incoming"
+      },
+      "steelWall": {
+        "title": "STEEL WALL",
+        "subtitle": "Heavy armored formation"
+      },
+      "eliteForce": {
+        "title": "ELITE FORCE",
+        "subtitle": "Elite enemies detected"
+      },
+      "finalChallenge": {
+        "title": "FINAL CHALLENGE",
+        "subtitle": "The ultimate test"
+      }
+    }
   },
   "game": {
     "pressStart": "PRESS START",

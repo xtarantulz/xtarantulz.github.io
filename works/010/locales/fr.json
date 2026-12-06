@@ -21,7 +21,7 @@
   "sound": {
     "enabled": "Son : ACTIVÉ",
     "disabled": "Son : DÉSACTIVÉ",
-    "toggle": "Activer ou désactiver le son"
+    "toggle": "Activer / désactiver le son"
   },
   "stats": {
     "level": "Niveau",
@@ -38,7 +38,7 @@
     "resume": "Reprendre",
     "touchPause": "PAUSE",
     "touchResume": "REPRENDRE",
-    "touchStart": "JOUER"
+    "touchStart": "DÉMARRER"
   },
   "exit": {
     "title": "QUITTER LE JEU ?",
@@ -50,8 +50,8 @@
     "life": "+1 VIE",
     "freeze": "GEL",
     "bomb": "BOMBE !",
-    "shovel": "BASE : BLINDAGE 60s",
-    "star": "NIVEAU DU CHAR AUGMENTÉ"
+    "shovel": "BASE : ACIER 60s",
+    "star": "RANG DU CHAR AMÉLIORÉ"
   },
   "stage": {
     "level": "NIVEAU",
@@ -62,7 +62,38 @@
     "basic": "STANDARD",
     "fast": "RAPIDE",
     "power": "PUISSANT",
-    "armored": "BLINDÉ"
+    "armored": "BLINDÉ",
+    "bossStage": "NIVEAU BOSS",
+    "specialStages": {
+      "firstAssault": {
+        "title": "PREMIER ASSAUT",
+        "subtitle": "Plus d'ennemis rapides"
+      },
+      "heavyArmor": {
+        "title": "BLINDAGE LOURD",
+        "subtitle": "Des ennemis blindés approchent"
+      },
+      "maximumPressure": {
+        "title": "PRESSION MAXIMALE",
+        "subtitle": "Préparez-vous à un combat intense"
+      },
+      "fastBreakthrough": {
+        "title": "PERCÉE RAPIDE",
+        "subtitle": "Des ennemis rapides et puissants"
+      },
+      "steelWall": {
+        "title": "MUR D'ACIER",
+        "subtitle": "Formation lourdement blindée"
+      },
+      "eliteForce": {
+        "title": "FORCE D'ÉLITE",
+        "subtitle": "Ennemis d'élite détectés"
+      },
+      "finalChallenge": {
+        "title": "DÉFI FINAL",
+        "subtitle": "L'épreuve ultime"
+      }
+    }
   },
   "game": {
     "pressStart": "APPUYEZ SUR START",
@@ -71,9 +102,9 @@
   "gameOver": {
     "victory": "VICTOIRE !",
     "finished": "FIN DE PARTIE",
-    "allEnemies": "TOUS LES ENNEMIS SONT DÉTRUITS",
+    "allEnemies": "TOUS LES ENNEMIS ÉLIMINÉS",
     "headquartersDestroyed": "QUARTIER GÉNÉRAL DÉTRUIT",
-    "allLivesLost": "TOUTES LES VIES SONT PERDUES",
+    "allLivesLost": "TOUTES LES VIES PERDUES",
     "restart": "APPUYEZ SUR START POUR REJOUER"
   }
 }

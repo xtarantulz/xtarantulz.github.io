@@ -21,7 +21,7 @@
   "sound": {
     "enabled": "Som: LIGADO",
     "disabled": "Som: DESLIGADO",
-    "toggle": "Ativar ou desativar som"
+    "toggle": "Alternar som"
   },
   "stats": {
     "level": "Nível",
@@ -29,7 +29,7 @@
     "enemies": "Inimigos",
     "score": "Pontuação",
     "maxScore": "Melhor pontuação",
-    "maxLevel": "Maior nível"
+    "maxLevel": "Melhor nível"
   },
   "buttons": {
     "start": "Iniciar jogo",
@@ -50,8 +50,8 @@
     "life": "+1 VIDA",
     "freeze": "CONGELAR",
     "bomb": "BOMBA!",
-    "shovel": "BASE: BLINDAGEM 60s",
-    "star": "SUBIDA DE NÍVEL DO TANQUE"
+    "shovel": "BASE: AÇO 60s",
+    "star": "SUBIR DE RANK DO TANQUE"
   },
   "stage": {
     "level": "NÍVEL",
@@ -61,8 +61,39 @@
     "enemyTypes": "TIPOS DE INIMIGOS",
     "basic": "BÁSICO",
     "fast": "RÁPIDO",
-    "power": "FORTE",
-    "armored": "BLINDADO"
+    "power": "PODEROSO",
+    "armored": "BLINDADO",
+    "bossStage": "NÍVEL CHEFE",
+    "specialStages": {
+      "firstAssault": {
+        "title": "PRIMEIRO ASSALTO",
+        "subtitle": "Mais inimigos rápidos"
+      },
+      "heavyArmor": {
+        "title": "BLINDAGEM PESADA",
+        "subtitle": "Inimigos blindados a caminho"
+      },
+      "maximumPressure": {
+        "title": "PRESSÃO MÁXIMA",
+        "subtitle": "Prepare-se para um combate intenso"
+      },
+      "fastBreakthrough": {
+        "title": "AVANÇO RÁPIDO",
+        "subtitle": "Inimigos rápidos e poderosos"
+      },
+      "steelWall": {
+        "title": "PAREDE DE AÇO",
+        "subtitle": "Formação fortemente blindada"
+      },
+      "eliteForce": {
+        "title": "FORÇA DE ELITE",
+        "subtitle": "Inimigos de elite detetados"
+      },
+      "finalChallenge": {
+        "title": "DESAFIO FINAL",
+        "subtitle": "O teste definitivo"
+      }
+    }
   },
   "game": {
     "pressStart": "PRESSIONE START",

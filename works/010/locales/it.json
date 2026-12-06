@@ -4,8 +4,8 @@
     "unsupported": "Il tuo browser non supporta HTML5 Canvas."
   },
   "controls": {
-    "mobile": "Comandi mobili",
-    "title": "Comandi",
+    "mobile": "Controlli mobili",
+    "title": "Controlli",
     "move": "Muovi",
     "shoot": "Spara",
     "fire": "Fuoco",
@@ -21,7 +21,7 @@
   "sound": {
     "enabled": "Audio: ATTIVO",
     "disabled": "Audio: DISATTIVO",
-    "toggle": "Attiva o disattiva l'audio"
+    "toggle": "Attiva / disattiva audio"
   },
   "stats": {
     "level": "Livello",
@@ -29,7 +29,7 @@
     "enemies": "Nemici",
     "score": "Punteggio",
     "maxScore": "Miglior punteggio",
-    "maxLevel": "Livello massimo"
+    "maxLevel": "Livello migliore"
   },
   "buttons": {
     "start": "Inizia partita",
@@ -38,7 +38,7 @@
     "resume": "Riprendi",
     "touchPause": "PAUSA",
     "touchResume": "RIPRENDI",
-    "touchStart": "INIZIA"
+    "touchStart": "START"
   },
   "exit": {
     "title": "USCIRE DAL GIOCO?",
@@ -50,8 +50,8 @@
     "life": "+1 VITA",
     "freeze": "CONGELA",
     "bomb": "BOMBA!",
-    "shovel": "BASE: CORAZZA 60s",
-    "star": "GRADO DEL CARRO ARMATO AUMENTATO"
+    "shovel": "BASE: ACCIAIO 60s",
+    "star": "AUMENTA IL GRADO DEL CARR0"
   },
   "stage": {
     "level": "LIVELLO",
@@ -62,7 +62,38 @@
     "basic": "BASE",
     "fast": "VELOCE",
     "power": "POTENTE",
-    "armored": "CORAZZATO"
+    "armored": "CORAZZATO",
+    "bossStage": "LIVELLO BOSS",
+    "specialStages": {
+      "firstAssault": {
+        "title": "PRIMO ASSALTO",
+        "subtitle": "Più nemici veloci"
+      },
+      "heavyArmor": {
+        "title": "CORAZZA PESANTE",
+        "subtitle": "Nemici corazzati in arrivo"
+      },
+      "maximumPressure": {
+        "title": "PRESSIONE MASSIMA",
+        "subtitle": "Preparati a un combattimento intenso"
+      },
+      "fastBreakthrough": {
+        "title": "SFONDAMENTO RAPIDO",
+        "subtitle": "Nemici veloci e potenti"
+      },
+      "steelWall": {
+        "title": "MURO D'ACCIAIO",
+        "subtitle": "Formazione pesantemente corazzata"
+      },
+      "eliteForce": {
+        "title": "FORZA D'ÉLITE",
+        "subtitle": "Nemici d'élite individuati"
+      },
+      "finalChallenge": {
+        "title": "SFIDA FINALE",
+        "subtitle": "La prova definitiva"
+      }
+    }
   },
   "game": {
     "pressStart": "PREMI START",
@@ -70,7 +101,7 @@
   },
   "gameOver": {
     "victory": "VITTORIA!",
-    "finished": "FINE DEL GIOCO",
+    "finished": "FINE PARTITA",
     "allEnemies": "TUTTI I NEMICI DISTRUTTI",
     "headquartersDestroyed": "QUARTIER GENERALE DISTRUTTO",
     "allLivesLost": "TUTTE LE VITE PERSE",

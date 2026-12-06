@@ -1,7 +1,7 @@
 
 {
   "canvas": {
-    "unsupported": "Tu navegador no admite HTML5 Canvas."
+    "unsupported": "Tu navegador no es compatible con HTML5 Canvas."
   },
   "controls": {
     "mobile": "Controles móviles",
@@ -9,7 +9,7 @@
     "move": "Mover",
     "shoot": "Disparar",
     "fire": "Fuego",
-    "pause": "Iniciar / Pausa",
+    "pause": "Iniciar / Pausar",
     "exit": "Salir"
   },
   "direction": {
@@ -21,7 +21,7 @@
   "sound": {
     "enabled": "Sonido: ACTIVADO",
     "disabled": "Sonido: DESACTIVADO",
-    "toggle": "Activar o desactivar sonido"
+    "toggle": "Cambiar sonido"
   },
   "stats": {
     "level": "Nivel",
@@ -29,7 +29,7 @@
     "enemies": "Enemigos",
     "score": "Puntuación",
     "maxScore": "Mejor puntuación",
-    "maxLevel": "Nivel máximo"
+    "maxLevel": "Mejor nivel"
   },
   "buttons": {
     "start": "Iniciar juego",
@@ -50,8 +50,8 @@
     "life": "+1 VIDA",
     "freeze": "CONGELAR",
     "bomb": "¡BOMBA!",
-    "shovel": "BASE: BLINDAJE 60s",
-    "star": "RANGO DEL TANQUE MEJORADO"
+    "shovel": "BASE: ACERO 60s",
+    "star": "MEJORAR RANGO DEL TANQUE"
   },
   "stage": {
     "level": "NIVEL",
@@ -62,7 +62,38 @@
     "basic": "BÁSICO",
     "fast": "RÁPIDO",
     "power": "POTENTE",
-    "armored": "BLINDADO"
+    "armored": "BLINDADO",
+    "bossStage": "NIVEL JEFE",
+    "specialStages": {
+      "firstAssault": {
+        "title": "PRIMER ASALTO",
+        "subtitle": "Más enemigos rápidos"
+      },
+      "heavyArmor": {
+        "title": "BLINDAJE PESADO",
+        "subtitle": "Se acercan enemigos blindados"
+      },
+      "maximumPressure": {
+        "title": "PRESIÓN MÁXIMA",
+        "subtitle": "Prepárate para un combate intenso"
+      },
+      "fastBreakthrough": {
+        "title": "AVANCE RÁPIDO",
+        "subtitle": "Enemigos rápidos y poderosos"
+      },
+      "steelWall": {
+        "title": "MURO DE ACERO",
+        "subtitle": "Formación fuertemente blindada"
+      },
+      "eliteForce": {
+        "title": "FUERZA ÉLITE",
+        "subtitle": "Enemigos de élite detectados"
+      },
+      "finalChallenge": {
+        "title": "DESAFÍO FINAL",
+        "subtitle": "La prueba definitiva"
+      }
+    }
   },
   "game": {
     "pressStart": "PULSA START",
@@ -71,7 +102,7 @@
   "gameOver": {
     "victory": "¡VICTORIA!",
     "finished": "FIN DEL JUEGO",
-    "allEnemies": "TODOS LOS ENEMIGOS DESTRUIDOS",
+    "allEnemies": "TODOS LOS ENEMIGOS ELIMINADOS",
     "headquartersDestroyed": "CUARTEL GENERAL DESTRUIDO",
     "allLivesLost": "TODAS LAS VIDAS PERDIDAS",
     "restart": "PULSA START PARA VOLVER A JUGAR"

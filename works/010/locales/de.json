@@ -1,14 +1,14 @@
 
 {
   "canvas": {
-    "unsupported": "Ihr Browser unterstützt HTML5 Canvas nicht."
+    "unsupported": "Dein Browser unterstützt HTML5 Canvas nicht."
   },
   "controls": {
     "mobile": "Mobile Steuerung",
     "title": "Steuerung",
     "move": "Bewegen",
     "shoot": "Schießen",
-    "fire": "Feuer",
+    "fire": "Feuern",
     "pause": "Start / Pause",
     "exit": "Beenden"
   },
@@ -33,7 +33,7 @@
   },
   "buttons": {
     "start": "Spiel starten",
-    "exit": "Spiel beenden",
+    "exit": "Spiel verlassen",
     "pause": "Pause",
     "resume": "Fortsetzen",
     "touchPause": "PAUSE",
@@ -41,9 +41,9 @@
     "touchStart": "START"
   },
   "exit": {
-    "title": "SPIEL BEENDEN?",
-    "message": "Möchtest du das Spiel wirklich beenden?",
-    "confirm": "JA, BEENDEN",
+    "title": "SPIEL VERLASSEN?",
+    "message": "Möchtest du das Spiel wirklich verlassen?",
+    "confirm": "JA, VERLASSEN",
     "cancel": "WEITERSPIELEN"
   },
   "bonuses": {
@@ -51,7 +51,7 @@
     "freeze": "EINFRIEREN",
     "bomb": "BOMBE!",
     "shovel": "BASIS: STAHL 60s",
-    "star": "PANZER-RANG AUFGESTIEGEN"
+    "star": "PANZERRANG ERHÖHT"
   },
   "stage": {
     "level": "LEVEL",
@@ -62,7 +62,38 @@
     "basic": "STANDARD",
     "fast": "SCHNELL",
     "power": "STARK",
-    "armored": "GEPANZERT"
+    "armored": "GEPANZERT",
+    "bossStage": "BOSSLEVEL",
+    "specialStages": {
+      "firstAssault": {
+        "title": "ERSTER ANGRIFF",
+        "subtitle": "Mehr schnelle Gegner"
+      },
+      "heavyArmor": {
+        "title": "SCHWERE PANZERUNG",
+        "subtitle": "Gepanzerte Gegner im Anmarsch"
+      },
+      "maximumPressure": {
+        "title": "MAXIMALER DRUCK",
+        "subtitle": "Mach dich auf einen harten Kampf gefasst"
+      },
+      "fastBreakthrough": {
+        "title": "SCHNELLER DURCHBRUCH",
+        "subtitle": "Schnelle und starke Gegner"
+      },
+      "steelWall": {
+        "title": "STAHLWAND",
+        "subtitle": "Schwere Panzerformation"
+      },
+      "eliteForce": {
+        "title": "ELITETRUPPE",
+        "subtitle": "Elitegegner entdeckt"
+      },
+      "finalChallenge": {
+        "title": "LETZTE HERAUSFORDERUNG",
+        "subtitle": "Die ultimative Prüfung"
+      }
+    }
   },
   "game": {
     "pressStart": "START DRÜCKEN",

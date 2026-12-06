@@ -21,14 +21,14 @@
   "sound": {
     "enabled": "サウンド：オン",
     "disabled": "サウンド：オフ",
-    "toggle": "サウンド切り替え"
+    "toggle": "サウンド切替"
   },
   "stats": {
     "level": "レベル",
     "player": "残機",
     "enemies": "敵",
     "score": "スコア",
-    "maxScore": "最高スコア",
+    "maxScore": "ハイスコア",
     "maxLevel": "最高レベル"
   },
   "buttons": {
@@ -36,9 +36,9 @@
     "exit": "ゲーム終了",
     "pause": "一時停止",
     "resume": "再開",
-    "touchPause": "一時停止",
-    "touchResume": "再開",
-    "touchStart": "スタート"
+    "touchPause": "PAUSE",
+    "touchResume": "RESUME",
+    "touchStart": "START"
   },
   "exit": {
     "title": "ゲームを終了しますか？",
@@ -47,33 +47,64 @@
     "cancel": "続ける"
   },
   "bonuses": {
-    "life": "+1 機",
-    "freeze": "敵を凍結",
-    "bomb": "爆弾！",
-    "shovel": "基地：装甲強化 60秒",
+    "life": "+1 ライフ",
+    "freeze": "フリーズ",
+    "bomb": "ボム！",
+    "shovel": "基地：鋼鉄 60秒",
     "star": "戦車ランクアップ"
   },
   "stage": {
     "level": "レベル",
-    "enemyStats": "敵の性能",
+    "enemyStats": "敵の能力",
     "speed": "速度",
-    "fire": "発射速度",
+    "fire": "射撃速度",
     "enemyTypes": "敵の種類",
-    "basic": "通常型",
-    "fast": "高速型",
-    "power": "強力型",
-    "armored": "装甲型"
+    "basic": "通常",
+    "fast": "高速",
+    "power": "強力",
+    "armored": "装甲",
+    "bossStage": "ボスステージ",
+    "specialStages": {
+      "firstAssault": {
+        "title": "最初の猛攻",
+        "subtitle": "素早い敵が増加"
+      },
+      "heavyArmor": {
+        "title": "重装甲",
+        "subtitle": "装甲の厚い敵が接近中"
+      },
+      "maximumPressure": {
+        "title": "最大の脅威",
+        "subtitle": "激しい戦闘に備えよ"
+      },
+      "fastBreakthrough": {
+        "title": "高速突破",
+        "subtitle": "素早く強力な敵が出現"
+      },
+      "steelWall": {
+        "title": "鋼鉄の壁",
+        "subtitle": "重装甲の敵部隊"
+      },
+      "eliteForce": {
+        "title": "エリート部隊",
+        "subtitle": "精鋭の敵を確認"
+      },
+      "finalChallenge": {
+        "title": "最終決戦",
+        "subtitle": "究極の試練"
+      }
+    }
   },
   "game": {
-    "pressStart": "スタートを押してください",
+    "pressStart": "スタートを押す",
     "pause": "一時停止中"
   },
   "gameOver": {
     "victory": "勝利！",
     "finished": "ゲームオーバー",
     "allEnemies": "すべての敵を撃破",
-    "headquartersDestroyed": "司令部が破壊されました",
+    "headquartersDestroyed": "司令部が破壊された",
     "allLivesLost": "残機がなくなりました",
-    "restart": "もう一度プレイするにはスタートを押してください"
+    "restart": "スタートを押して再プレイ"
   }
 }

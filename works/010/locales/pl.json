@@ -7,7 +7,7 @@
     "mobile": "Sterowanie mobilne",
     "title": "Sterowanie",
     "move": "Ruch",
-    "shoot": "Strzelaj",
+    "shoot": "Strzał",
     "fire": "Ogień",
     "pause": "Start / Pauza",
     "exit": "Wyjście"
@@ -21,7 +21,7 @@
   "sound": {
     "enabled": "Dźwięk: WŁ.",
     "disabled": "Dźwięk: WYŁ.",
-    "toggle": "Włącz lub wyłącz dźwięk"
+    "toggle": "Przełącz dźwięk"
   },
   "stats": {
     "level": "Poziom",
@@ -42,7 +42,7 @@
   },
   "exit": {
     "title": "WYJŚĆ Z GRY?",
-    "message": "Czy na pewno chcesz opuścić grę?",
+    "message": "Czy na pewno chcesz wyjść z gry?",
     "confirm": "TAK, WYJDŹ",
     "cancel": "KONTYNUUJ"
   },
@@ -50,7 +50,7 @@
     "life": "+1 ŻYCIE",
     "freeze": "ZAMROŻENIE",
     "bomb": "BOMBA!",
-    "shovel": "BAZA: PANCERZ 60s",
+    "shovel": "BAZA: STAL 60s",
     "star": "AWANS RANGI CZOŁGU"
   },
   "stage": {
@@ -62,7 +62,38 @@
     "basic": "PODSTAWOWY",
     "fast": "SZYBKI",
     "power": "SILNY",
-    "armored": "OPANCERZONY"
+    "armored": "OPANCERZONY",
+    "bossStage": "POZIOM BOSS",
+    "specialStages": {
+      "firstAssault": {
+        "title": "PIERWSZY SZTURM",
+        "subtitle": "Więcej szybkich wrogów"
+      },
+      "heavyArmor": {
+        "title": "CIĘŻKI PANCERZ",
+        "subtitle": "Nadciągają opancerzeni wrogowie"
+      },
+      "maximumPressure": {
+        "title": "MAKSYMALNA PRESJA",
+        "subtitle": "Przygotuj się na intensywną walkę"
+      },
+      "fastBreakthrough": {
+        "title": "SZYBKIE PRZEŁAMANIE",
+        "subtitle": "Szybcy i silni wrogowie"
+      },
+      "steelWall": {
+        "title": "STALOWA ŚCIANA",
+        "subtitle": "Ciężko opancerzona formacja"
+      },
+      "eliteForce": {
+        "title": "ELITARNE SIŁY",
+        "subtitle": "Wykryto elitarnych wrogów"
+      },
+      "finalChallenge": {
+        "title": "OSTATECZNE WYZWANIE",
+        "subtitle": "Najtrudniejsza próba"
+      }
+    }
   },
   "game": {
     "pressStart": "NACIŚNIJ START",
@@ -71,7 +102,7 @@
   "gameOver": {
     "victory": "ZWYCIĘSTWO!",
     "finished": "KONIEC GRY",
-    "allEnemies": "WSZYSCY WROGOWIE ZNISZCZENI",
+    "allEnemies": "WSZYSCY WROGOWIE POKONANI",
     "headquartersDestroyed": "BAZA ZNISZCZONA",
     "allLivesLost": "WSZYSTKIE ŻYCIA STRACONE",
     "restart": "NACIŚNIJ START, ABY ZAGRAĆ PONOWNIE"
