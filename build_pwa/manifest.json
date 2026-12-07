@@ -16,13 +16,13 @@
   ],
   "icons": [
     {
-      "src": "/works/010/pwa/icons/icon192.png",
+      "src": "/build_pwa/assets/icons/icon192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/works/010/pwa/icons/icon512.png",
+      "src": "/build_pwa/assets/icons/icon512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
