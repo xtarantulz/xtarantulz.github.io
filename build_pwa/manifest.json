@@ -1,4 +1,5 @@
 {
+  "id": "/build_pwa/",
   "name": "Pixel Tanks 8bit",
   "short_name": "Pixel Tanks",
   "description": "Classic 8-bit arcade tank battle in the browser.",
