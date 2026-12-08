@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="uk">
 <head>
@@ -6,11 +7,10 @@
     <meta name="theme-color" content="#030303">
     <meta name="author" content="xCanvaz">
 
-    <meta name="description" content="Pixel Tanks 8bit - піксельна танкова аркада з випадковою генерацією рівнів, динамічними боями, бонусами та ретроатмосферою. Грайте безпосередньо у браузері або встановіть гру як застосунок.">
+    <meta name="description" content="Pixel Tanks 8bit - піксельна танкова аркада з випадковою генерацією рівнів, динамічними боями, бонусами та ретроатмосферою. Грайте безпосередньо у браузері.">
     <meta name="keywords" content="Pixel Tanks 8bit, піксельна гра, танкова аркада, браузерна гра, ретро гра, HTML5 Canvas, xCanvaz">
     <meta name="robots" content="index, follow">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:site_name" content="xCanvaz">
@@ -20,7 +20,6 @@
     <meta property="og:image" content="./pwa/icons/icon192.png">
     <meta property="og:image:alt" content="Pixel Tanks 8bit - піксельна танкова аркада від xCanvaz">
 
-    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Pixel Tanks 8bit - Піксельна танкова аркада">
     <meta name="twitter:description" content="Керуйте танком, долайте ворогів та відкривайте нові рівні у піксельній аркаді Pixel Tanks 8bit.">
@@ -28,21 +27,40 @@
 
     <title>Pixel Tanks 8bit - Піксельна танкова аркада | xCanvaz</title>
 
-    <!-- PWA -->
     <link rel="manifest" href="./pwa/manifest.json">
     <link rel="icon" type="image/png" sizes="192x192" href="./pwa/icons/icon192.png">
     <link rel="apple-touch-icon" href="./pwa/icons/icon512.png">
 
-    <!-- Styles -->    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../../assets/css/layout.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/game-layout.css">
     <link rel="stylesheet" href="css/gamepad.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="pwa/pwa.css">
 </head>
+
 <body>
 
 <div id="siteHeader"></div>
+
+<div class="extension-promo">
+    <a
+            class="extension-install"
+            href="https://chromewebstore.google.com/detail/pixel-tanks-8bit/kffhijhpfnekebilkkfnehjbjmeoljab"
+            target="_blank"
+            rel="noopener noreferrer"
+    >
+        <span class="extension-install-icon">✦</span>
+        ВСТАНОВИТИ РОЗШИРЕННЯ
+        <span>↗</span>
+    </a>
+</div>
 
 <div id="game-root"></div>
 

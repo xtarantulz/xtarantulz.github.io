@@ -211,3 +211,70 @@ html:not(.preview-mode) .game__exit {
         min-height: 52px;
     }
 }
+
+
+.extension-promo {
+    display: flex;
+    justify-content: center;
+    padding: 18px 16px;
+}
+
+.extension-install {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 20px;
+    border: 1px solid rgba(255, 123, 2, 0.45);
+    border-radius: 8px;
+    background: rgba(255, 123, 2, 0.09);
+    color: #ff9638;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    transition: 0.25s ease;
+    animation: extension-glow 3s ease-in-out infinite;
+}
+
+.extension-install:hover {
+    transform: translateY(-2px);
+    border-color: #ff7b02;
+    background: #ff7b02;
+    color: #17121f;
+}
+
+.extension-install-icon {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+.extension-install:hover .extension-install-icon {
+    transform: rotate(-12deg) scale(1.15);
+}
+
+@keyframes extension-glow {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(255, 123, 2, 0);
+    }
+    50% {
+        box-shadow: 0 0 13px rgba(255, 123, 2, 0.16);
+    }
+}
+
+@media (max-width: 480px) {
+    .extension-install {
+        width: 100%;
+        max-width: 320px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .extension-install {
+        animation: none;
+        transition: none;
+    }
+}
