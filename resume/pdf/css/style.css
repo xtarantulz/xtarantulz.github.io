@@ -715,6 +715,11 @@ span.project-link {
     border-color: #fecaca;
 }
 
+.pdf-loading {
+    color: #64748b;
+    font-style: italic;
+}
+
 /* AI Screenshot Link */
 
 .ai-screenshot-link {
