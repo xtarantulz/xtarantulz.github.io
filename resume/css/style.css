@@ -870,4 +870,24 @@ ul.experience .job-block b a:hover{
 #shootCanvas.visible {
     opacity: 1;
 }
+.ai-screenshot-link {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 7px 14px;
+    border: 1px solid rgba(26, 115, 232, 0.5);
+    border-radius: 6px;
+    background: rgba(26, 115, 232, 0.15);
+    color: #64a5ff !important;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
 
+.ai-screenshot-link:hover {
+    background: rgba(26, 115, 232, 0.3);
+    border-color: #1a73e8;
+    color: #fff !important;
+    box-shadow: 0 0 12px rgba(26, 115, 232, 0.35);
+    transform: translateY(-2px);
+}

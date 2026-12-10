@@ -714,3 +714,32 @@ span.project-link {
     color: #b91c1c;
     border-color: #fecaca;
 }
+
+/* AI Screenshot Link */
+
+.ai-screenshot-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border: 1px solid #bfdbfe;
+    border-radius: 5px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.ai-screenshot-link i {
+    color: #ff7b02;
+}
+
+.ai-screenshot-link:hover {
+    background: #dbeafe;
+    border-color: #93c5fd;
+    color: #1e40af;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
