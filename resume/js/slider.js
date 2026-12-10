@@ -4,7 +4,8 @@ function initSlider() {
     sliderIntervals.forEach(id => clearInterval(id));
     sliderIntervals.clear();
 
-    $('.slider').each(function () {
+    // Only the header photo slider — not portfolio project sliders
+    $('.resume-header .slider').each(function () {
         const slider = $(this);
         const slides = slider.find('img');
         if (slides.length === 0) return;

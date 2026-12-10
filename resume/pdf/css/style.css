@@ -720,6 +720,19 @@ span.project-link {
     font-style: italic;
 }
 
+@media print {
+    html:not(.pdf-content-ready) .resume-container {
+        display: none !important;
+    }
+
+    html:not(.pdf-content-ready) body::before {
+        content: "Resume content is still loading. Please wait and try print again.";
+        display: block;
+        padding: 40px;
+        font-size: 16px;
+    }
+}
+
 /* AI Screenshot Link */
 
 .ai-screenshot-link {

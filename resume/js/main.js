@@ -1,13 +1,46 @@
 $(document).ready(function() {
-    initSlider();
+    let loadGeneration = 0;
+    let tippyInstances = [];
+
+    const htmlLangByTab = {
+        uk: 'uk',
+        ru: 'ru',
+        en: 'en'
+    };
+
+    const screenshotHashes = {
+        'portfolio-igaming-1': { group: 'portfolio-igaming', index: 0 },
+        'portfolio-rank-1': { group: 'portfolio-rank', index: 0 },
+        'portfolio-istok-1': { group: 'portfolio-istok', index: 0 },
+        'portfolio1-1': { group: 'portfolio1', index: 0 },
+        'portfolio2-1': { group: 'portfolio2', index: 0 },
+        'tuberanker-1': { group: 'tuberanker', index: 0 },
+        'portfolio3-1': { group: 'portfolio3', index: 0 },
+        'locumPlanet-2': { group: 'locumPlanet', index: 1 },
+        'portfolio4-1': { group: 'portfolio4', index: 0 },
+        'portfolio4-3': { group: 'portfolio4', index: 2 },
+        'portfolio5': { group: 'portfolio5', index: 0 },
+        'portfolio6': { group: 'portfolio6', index: 0 }
+    };
+
+    function destroyTooltips() {
+        tippyInstances.forEach((instance) => {
+            try {
+                instance.destroy();
+            } catch (e) {}
+        });
+        tippyInstances = [];
+    }
 
     function initTooltips() {
-        document.querySelectorAll('.download-buttons a[title], .skills span[title]').forEach(el => {
+        destroyTooltips();
+
+        document.querySelectorAll('.download-buttons a[title], .skills span[title]').forEach((el) => {
             el.dataset.tooltip = el.getAttribute('title');
             el.removeAttribute('title');
         });
 
-        tippy('.download-buttons a, .skills span', {
+        tippyInstances = tippy('.download-buttons a, .skills span', {
             content(reference) {
                 return reference.dataset.tooltip;
             },
@@ -15,12 +48,53 @@ $(document).ready(function() {
             theme: 'dark',
             delay: [0, 0],
             duration: [500, 0],
+        }) || [];
+
+        if (!Array.isArray(tippyInstances)) {
+            tippyInstances = [tippyInstances];
+        }
+    }
+
+    function bindFancybox() {
+        if (typeof Fancybox === 'undefined') {
+            return;
+        }
+
+        Fancybox.unbind('[data-fancybox]');
+        Fancybox.bind('[data-fancybox]', {});
+    }
+
+    function openScreenshotGallery(hashId) {
+        const target = screenshotHashes[hashId];
+        if (!target) {
+            return false;
+        }
+
+        const nodes = document.querySelectorAll('[data-fancybox="' + target.group + '"]');
+        if (!nodes.length) {
+            return false;
+        }
+
+        const index = Math.max(0, Math.min(target.index, nodes.length - 1));
+        nodes[index].click();
+        return true;
+    }
+
+    function setDocumentLang(lang) {
+        document.documentElement.lang = htmlLangByTab[lang] || 'uk';
+    }
+
+    function preparePortfolioBlock($block) {
+        $block.hide();
+        $block.find('img').attr({
+            loading: 'lazy',
+            decoding: 'async'
         });
     }
 
-    // Функция загрузки блоков
     async function loadBlocks(lang) {
-        let files = [
+        const generation = ++loadGeneration;
+        const files = [
             'download.html',
             'about.html',
             'skills.html',
@@ -35,45 +109,79 @@ $(document).ready(function() {
             transition: 'opacity 0.25s ease'
         });
 
-        $area.empty();
+        try {
+            const chunks = await Promise.all(
+                files.map((file) => $.get(`blocks/${lang}/${file}`))
+            );
 
-        for (let file of files) {
-            let html = await $.get(`blocks/${lang}/${file}`);
-
-            let $block = $('<div class="block"></div>');
-
-            // Якщо це портфоліо — робимо його невидимим, але контент усередині є
-            if (file === 'portfolio.html') {
-                $block.hide(); // або $block.css('display', 'none');
+            if (generation !== loadGeneration) {
+                return;
             }
 
-            $block.html(html);
-            $area.append($block);
-        }
+            destroyTooltips();
+            $area.empty();
 
-        initAll();
+            chunks.forEach((html, index) => {
+                const file = files[index];
+                const $block = $('<div class="block"></div>');
+                $block.html(html);
 
-        requestAnimationFrame(() => {
+                if (file === 'portfolio.html') {
+                    preparePortfolioBlock($block);
+                }
+
+                if (file === 'about.html') {
+                    $block.find('h2').addClass('active');
+                    $block.find('.content').show();
+                }
+
+                $area.append($block);
+            });
+
+            setDocumentLang(lang);
+            initAll();
+
+            requestAnimationFrame(() => {
+                if (generation === loadGeneration) {
+                    $area.css('opacity', 1);
+                }
+            });
+        } catch (error) {
+            if (generation !== loadGeneration) {
+                return;
+            }
+
+            console.error('Resume blocks load failed:', error);
+            $area.html('<div class="block"><p>Не вдалося завантажити контент резюме.</p></div>');
             $area.css('opacity', 1);
-        });
+        }
     }
 
     function initAll() {
         initSlider();
         initAccordion();
-        initPortfolioSlider();
         initTooltips();
+        bindFancybox();
     }
 
-    // старт
+    $(document).on('click', '.experience a[href^="#"]', function (event) {
+        const hashId = (this.getAttribute('href') || '').replace(/^#/, '');
+        if (!screenshotHashes[hashId]) {
+            return;
+        }
+
+        event.preventDefault();
+        openScreenshotGallery(hashId);
+    });
+
+    initSlider();
+    bindFancybox();
     loadBlocks('uk');
 
-    // Переключение табов
-    $('.tab').click(function() {
+    $('.tab').on('click', function () {
         $('.tab').removeClass('active');
         $(this).addClass('active');
-        let lang = $(this).data('lang');
-        loadBlocks(lang);
+        loadBlocks($(this).data('lang'));
     });
 
     startShootEffect();

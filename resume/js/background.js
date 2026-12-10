@@ -1,24 +1,27 @@
 function startShootEffect() {
     const canvas = document.getElementById('shootCanvas');
+    if (!canvas) {
+        return;
+    }
+
     const ctx = canvas.getContext('2d');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    const colors = ['#ff7b02', 'lime', 'white', '#800026', '#337ab7'];
+    const particles = [];
+
+    const PARTICLE_DENSITY = isMobile ? 32000 : 18000;
+    const LINK_DISTANCE = isMobile ? 90 : 120;
+    const DRAW_LINKS = !isMobile && !reducedMotion;
+
+    let rafId = 0;
+    let running = false;
+    let resizeTimer = 0;
 
     function resizeCanvas() {
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
     }
-
-    resizeCanvas();
-
-    requestAnimationFrame(() => {
-        canvas.classList.add('visible');
-    });
-
-    const colors = ['#ff7b02', 'lime', 'white', '#800026', '#337ab7'];
-    const particles = [];
-
-    // Количество частиц зависит от размера экрана
-    const PARTICLE_DENSITY = 15000;
-    let particleCount = Math.floor((canvas.width * canvas.height) / PARTICLE_DENSITY);
 
     class Particle {
         constructor() {
@@ -46,36 +49,41 @@ function startShootEffect() {
             this.decay = Math.random() * 0.0005 + 0.0002;
         }
 
-        draw(ctx) {
-            ctx.globalAlpha = this.alpha;
-            ctx.beginPath();
-            ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-            ctx.fillStyle = this.color;
-            ctx.fill();
-            ctx.globalAlpha = 1;
+        draw(context) {
+            context.globalAlpha = this.alpha;
+            context.beginPath();
+            context.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+            context.fillStyle = this.color;
+            context.fill();
+            context.globalAlpha = 1;
         }
     }
 
     function initParticles() {
-        particles.length = 0;
-        particleCount = Math.floor((canvas.width * canvas.height) / PARTICLE_DENSITY);
+        const count = Math.max(
+            12,
+            Math.floor((canvas.width * canvas.height) / PARTICLE_DENSITY)
+        );
 
-        for (let i = 0; i < particleCount; i++) {
+        particles.length = 0;
+        for (let i = 0; i < count; i++) {
             particles.push(new Particle());
         }
     }
 
-    initParticles();
-
     function drawLines() {
+        if (!DRAW_LINKS) {
+            return;
+        }
+
         for (let i = 0; i < particles.length; i++) {
             for (let j = i + 1; j < particles.length; j++) {
                 const dx = particles[i].x - particles[j].x;
                 const dy = particles[i].y - particles[j].y;
                 const dist = Math.sqrt(dx * dx + dy * dy);
 
-                if (dist < 120) {
-                    ctx.strokeStyle = `rgba(144,238,144,${1 - dist / 120})`;
+                if (dist < LINK_DISTANCE) {
+                    ctx.strokeStyle = `rgba(144,238,144,${1 - dist / LINK_DISTANCE})`;
                     ctx.lineWidth = 1;
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
@@ -86,23 +94,68 @@ function startShootEffect() {
         }
     }
 
-    function animate() {
+    function renderStaticFrame() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => p.draw(ctx));
+        drawLines();
+    }
 
-        particles.forEach(p => {
+    function animate() {
+        if (!running) {
+            return;
+        }
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
             p.update();
             p.draw(ctx);
         });
-
         drawLines();
-
-        requestAnimationFrame(animate);
+        rafId = requestAnimationFrame(animate);
     }
 
-    animate();
+    function start() {
+        if (running || reducedMotion) {
+            return;
+        }
+        running = true;
+        rafId = requestAnimationFrame(animate);
+    }
+
+    function stop() {
+        running = false;
+        if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = 0;
+        }
+    }
+
+    resizeCanvas();
+    initParticles();
+    canvas.classList.add('visible');
+
+    if (reducedMotion) {
+        renderStaticFrame();
+    } else {
+        start();
+    }
+
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+            stop();
+        } else if (!reducedMotion) {
+            start();
+        }
+    });
 
     window.addEventListener('resize', () => {
-        resizeCanvas();
-        initParticles();
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            resizeCanvas();
+            initParticles();
+            if (!running) {
+                renderStaticFrame();
+            }
+        }, 150);
     });
 }

@@ -360,12 +360,32 @@
         return section;
     }
 
+    function setupPrintGuard() {
+        const originalPrint = window.print.bind(window);
+
+        window.print = function () {
+            if (!document.documentElement.classList.contains('pdf-content-ready')) {
+                alert('Зачекайте: контент резюме ще завантажується.');
+                return;
+            }
+            originalPrint();
+        };
+
+        window.addEventListener('beforeprint', () => {
+            if (!document.documentElement.classList.contains('pdf-content-ready')) {
+                alert('Зачекайте: контент резюме ще завантажується.');
+            }
+        });
+    }
+
     async function init() {
         const mount = document.getElementById('pdf-dynamic');
         if (!mount) {
             return;
         }
 
+        setupPrintGuard();
+        document.documentElement.classList.remove('pdf-content-ready');
         mount.innerHTML = '<div class="section"><p class="pdf-loading">Loading resume content…</p></div>';
 
         try {
