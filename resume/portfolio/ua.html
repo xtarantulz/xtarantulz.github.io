@@ -49,7 +49,7 @@
 
 <!-- Верхня панель: Кнопка назад та перемикач мов -->
 <div class="portfolio-top-bar">
-    <a href="../" class="back-btn">&#8592; Назад до резюме</a>
+    <a href="../?lang=uk" class="back-btn">&#8592; Назад до резюме</a>
 
     <div class="lang-switcher">
         <a href="ua.html" class="lang-option active">UA</a>
@@ -64,14 +64,19 @@
 </div>
 
 <footer class="resume-footer">
-    <p>&copy; 2026 Volodymyr Batrakov. Portfolio updated in 2026.</p>
-    <p>Job search status: <strong>Active</strong></p>
+    <div class="resume-footer-inner">
+        <p>&copy; <span data-year-range>2010 – 2026</span> xTaRaNTuLz</p>
+        <p>Portfolio updated in <span data-year-now>2026</span></p>
+        <p>Job search status: <strong>Active</strong></p>
+    </div>
 </footer>
 
 <!-- Підключення скриптів -->
 <script src="../js/background.js"></script>
 <script src="../libs/jquery/js/jquery-3.7.0.min.js"></script>
 <script src="../libs/fancybox/js/fancybox.umd.js"></script>
+<script src="../js/footer-years.js"></script>
+<script src="../js/back-to-top.js"></script>
 <script src="js/portfolio.js"></script>
 </body>
 </html>

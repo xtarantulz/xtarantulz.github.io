@@ -83,6 +83,17 @@
 
     .resume-footer {
         font-size: 13px;
+    }
+
+    .resume-footer-inner {
         padding: 10px 15px;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .resume-footer-inner p:nth-child(1),
+    .resume-footer-inner p:nth-child(2),
+    .resume-footer-inner p:nth-child(3) {
+        text-align: center;
     }
 }

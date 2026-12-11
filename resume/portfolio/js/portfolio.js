@@ -13,6 +13,17 @@ document.addEventListener('DOMContentLoaded', function () {
         lang = 'en';
     }
 
+    try {
+        localStorage.setItem('resumeLang', lang);
+    } catch (error) {
+        // ignore storage errors
+    }
+
+    const backBtn = document.querySelector('.back-btn');
+    if (backBtn) {
+        backBtn.setAttribute('href', `../?lang=${lang}`);
+    }
+
     fetch(`../blocks/${lang}/portfolio.html`, { cache: 'no-store' })
         .then((response) => {
             if (!response.ok) {

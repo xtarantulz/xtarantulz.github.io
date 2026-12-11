@@ -2,11 +2,56 @@ $(document).ready(function() {
     let loadGeneration = 0;
     let tippyInstances = [];
 
+    const LANG_STORAGE_KEY = 'resumeLang';
+    const allowedLangs = ['uk', 'ru', 'en'];
+
     const htmlLangByTab = {
         uk: 'uk',
         ru: 'ru',
         en: 'en'
     };
+
+    function normalizeLang(lang) {
+        return allowedLangs.includes(lang) ? lang : 'uk';
+    }
+
+    function saveLang(lang) {
+        const nextLang = normalizeLang(lang);
+        try {
+            localStorage.setItem(LANG_STORAGE_KEY, nextLang);
+        } catch (error) {
+            // ignore storage errors
+        }
+        return nextLang;
+    }
+
+    function readStoredLang() {
+        try {
+            return normalizeLang(localStorage.getItem(LANG_STORAGE_KEY));
+        } catch (error) {
+            return 'uk';
+        }
+    }
+
+    function readInitialLang() {
+        const params = new URLSearchParams(window.location.search);
+        const fromQuery = params.get('lang');
+        if (fromQuery) {
+            return saveLang(fromQuery);
+        }
+        return readStoredLang();
+    }
+
+    function activateLangTab(lang) {
+        const $tabs = $('.tab[data-lang]');
+        $tabs.removeClass('active');
+        const $active = $tabs.filter(`[data-lang="${lang}"]`);
+        if ($active.length) {
+            $active.addClass('active');
+        } else {
+            $tabs.filter('[data-lang="uk"]').addClass('active');
+        }
+    }
 
     const screenshotHashes = {
         'portfolio-tanks-1': { group: 'portfolio-tanks', index: 1 },
@@ -111,8 +156,9 @@ $(document).ready(function() {
         });
 
         try {
+            const cacheBust = Date.now();
             const chunks = await Promise.all(
-                files.map((file) => $.get(`blocks/${lang}/${file}`))
+                files.map((file) => $.get(`blocks/${lang}/${file}`, { _: cacheBust }))
             );
 
             if (generation !== loadGeneration) {
@@ -146,6 +192,7 @@ $(document).ready(function() {
                 $area.append($block);
             });
 
+            saveLang(lang);
             setDocumentLang(lang);
             initAll();
 
@@ -184,12 +231,16 @@ $(document).ready(function() {
 
     initSlider();
     bindFancybox();
-    loadBlocks('uk');
+
+    const initialLang = readInitialLang();
+    activateLangTab(initialLang);
+    loadBlocks(initialLang);
 
     $('.tab').on('click', function () {
+        const lang = saveLang($(this).data('lang'));
         $('.tab').removeClass('active');
         $(this).addClass('active');
-        loadBlocks($(this).data('lang'));
+        loadBlocks(lang);
     });
 
     startShootEffect();

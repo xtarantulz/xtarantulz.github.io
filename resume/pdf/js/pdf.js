@@ -9,6 +9,12 @@
     const lang = LANG_BY_FILE[fileName] || 'uk';
     const blocksBase = new URL(`../blocks/${lang}/`, window.location.href);
 
+    try {
+        localStorage.setItem('resumeLang', lang);
+    } catch (error) {
+        // ignore storage errors
+    }
+
     async function fetchBlock(name) {
         const response = await fetch(new URL(name, blocksBase), { cache: 'no-store' });
         if (!response.ok) {
