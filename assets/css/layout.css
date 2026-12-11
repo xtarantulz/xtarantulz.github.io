@@ -6,7 +6,7 @@
     --surface-hover: #1a1a23;
     --border: #252530;
     --text: #f2f2f7;
-    --muted: #858594;
+    --muted: #c4c4d4;
     --accent: #ff7b02;
     --accent-hover: #ff9638;
     --snake: var(--accent-hover);
@@ -45,7 +45,7 @@
     content: '';
     position: absolute;
     inset: 0;
-    z-index: 1;
+    z-index: 0;
     border-radius: inherit;
     padding: 1.5px;
     background: conic-gradient(
@@ -184,7 +184,7 @@ body {
     padding: 0 6%;
     border-color: rgba(255, 255, 255, 0.08);
     border-style: solid;
-    background: rgba(12, 29, 46, 0.42);
+    background: rgba(12, 12, 16, 0.58);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
 }
@@ -504,7 +504,7 @@ html.is-fullscreen .site-footer {
 
 html.is-fullscreen .site-header {
     min-height: 54px;
-    background: rgba(12, 29, 46, 0.55);
+    background: rgba(12, 12, 16, 0.68);
 }
 
 html.is-fullscreen main {

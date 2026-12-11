@@ -374,11 +374,12 @@ body {
 .resume-footer {
     width: 100%;
     margin-top: 30px;
-    background: rgba(12, 29, 46, 0.42);
+    background: rgba(12, 12, 16, 0.58);
     color: #fff;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     font-size: 14px;
     position: relative;
     z-index: 1;
