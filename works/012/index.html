@@ -1,54 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0C1D2E">
-  <meta name="author" content="Volodymyr Batrakov · xCanvaz Studio">
-  <meta name="robots" content="index, follow">
-  <meta name="description" content="Пляжний волейбол на HTML5 Canvas: гелеві гравці, сітка, подача, фоли за 4 торкання. xCanvaz Studio.">
-  <meta name="keywords" content="волейбол, Gel Volley, міні-гра, Canvas, JavaScript, HTML5, xCanvaz Studio">
-  <title>Gel Volley — Canvas | xCanvaz Studio</title>
-  <link rel="canonical" href="https://xtarantulz.github.io/works/012/?lang=uk">
-  <link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/012/?lang=uk">
-  <link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/012/?lang=ru">
-  <link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/012/?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/012/?lang=uk">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="xCanvaz Studio">
-  <meta property="og:locale" content="uk_UA">
-  <meta property="og:title" content="Gel Volley — Canvas | xCanvaz Studio">
-  <meta property="og:description" content="Пляжний волейбол на HTML5 Canvas: гелеві гравці, сітка, подача, фоли за 4 торкання.">
-  <meta property="og:url" content="https://xtarantulz.github.io/works/012/?lang=uk">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gel Volley — Canvas | xCanvaz Studio">
-  <meta name="twitter:description" content="Пляжний волейбол на HTML5 Canvas: гелеві гравці, сітка, подача, фоли за 4 торкання.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0C1D2E">
+    <meta name="author" content="Volodymyr Batrakov · xCanvaz Studio">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Gel Volley">
 
-  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="../../favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/icon-32.png">
-  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-  <link rel="stylesheet" href="../../assets/css/layout.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Пляжний волейбол на HTML5 Canvas: гелеві гравці, фізика м'яча, AI, карти та локальний мультиплеєр. xCanvaz Studio.">
+    <meta name="keywords" content="волейбол, Gel Volley, міні-гра, Canvas, JavaScript, HTML5, PWA, xCanvaz Studio">
+
+    <link rel="canonical" href="https://xtarantulz.github.io/works/012/?lang=uk">
+    <link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/012/?lang=uk">
+    <link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/012/?lang=ru">
+    <link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/012/?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/012/?lang=uk">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="xCanvaz Studio">
+    <meta property="og:title" content="Gel Volley — Canvas | xCanvaz Studio">
+    <meta property="og:description" content="Пляжний волейбол: гелеві гравці, подача, 3 торкання, матч до 15.">
+    <meta property="og:url" content="https://xtarantulz.github.io/works/012/?lang=uk">
+    <meta property="og:image" content="https://xtarantulz.github.io/works/012/assets/icons/icon512.png">
+    <meta property="og:image:alt" content="Gel Volley на Canvas">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gel Volley — Canvas | xCanvaz Studio">
+    <meta name="twitter:description" content="Пляжний волейбол на HTML5 Canvas від xCanvaz Studio.">
+    <meta name="twitter:image" content="https://xtarantulz.github.io/works/012/assets/icons/icon512.png">
+
+    <title>Gel Volley — Canvas | xCanvaz Studio</title>
+
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon192.png">
+    <link rel="apple-touch-icon" href="./assets/icons/icon512.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../assets/css/layout.css">
 </head>
 <body>
 
 <div id="siteHeader"></div>
 
 <main class="volley-page" data-preview-content>
-  <section class="volley-intro" data-preview-hide>
-    <span class="section-label">CANVAS GAME #012</span>
-    <h1 data-work-i18n-html="headingHtml">Gel <span>Volley.</span></h1>
-    <p data-work-i18n="lead">
-      Пляжний волейбол з гелевими гравцями: широке поле, сітка, подача, 3 торкання й матч до 15.
-    </p>
-  </section>
-
-  <div class="volley-stage" id="volleyStage">
-    <button class="volley-map-fab" id="mapCycleBtn" type="button" title="Map (M)">🗺️</button>
-    <button class="volley-fs-fab" id="fullscreenGameFab" type="button" data-work-i18n-aria="fullscreen" aria-label="На весь екран" title="Fullscreen / Esc">⛶</button>
-    <canvas id="volleyCanvas" width="1100" height="600" aria-label="Gel Volley"></canvas>
-  </div>
+    <div class="volley-stage" id="volleyStage">
+        <button class="volley-map-fab" id="mapCycleBtn" type="button" title="Map (M)">🗺️</button>
+        <button class="volley-fs-fab" id="fullscreenGameFab" type="button" aria-label="Fullscreen" title="Fullscreen / Esc">⛶</button>
+        <canvas id="volleyCanvas" width="1100" height="600" aria-label="Gel Volley"></canvas>
+    </div>
 </main>
 
 <div id="siteFooter"></div>
@@ -56,7 +63,7 @@
 <script src="../../assets/js/layout.js"></script>
 <script src="../../assets/js/seo.js"></script>
 <script src="../../assets/js/work-page-i18n.js"></script>
-<script src="assets/js/script.js"></script>
+<script defer src="./main.js"></script>
 
 </body>
 </html>
