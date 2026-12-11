@@ -30,9 +30,11 @@
                 type="button"
                 aria-haspopup="dialog"
                 aria-controls="donateModal"
-                data-i18n="header.donate"
+                data-i18n-aria="header.donate"
+                aria-label="Підтримати студію"
         >
-            Підтримати студію
+            <span class="donate-btn-full" data-i18n="header.donate">Підтримати студію</span>
+            <span class="donate-btn-short" data-i18n="header.donateShort" aria-hidden="true">Донат</span>
         </button>
 
         <button

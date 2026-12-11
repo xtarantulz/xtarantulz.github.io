@@ -451,6 +451,10 @@ body {
     --snake: #7dffc9;
 }
 
+.donate-btn-short {
+    display: none;
+}
+
 .donate-btn:hover {
     background: rgba(38, 161, 123, 0.22);
     color: #7dffc9;
@@ -581,13 +585,25 @@ html.preview-mode [data-preview-content] {
     }
 
     .header-right {
-        gap: 8px;
+        gap: 6px;
+        align-items: center;
+    }
+
+    .lang-switcher {
+        height: 34px;
+        padding: 2px;
+        box-sizing: border-box;
     }
 
     .lang-option {
-        min-width: 30px;
-        padding: 5px 6px;
+        min-width: 28px;
+        height: 28px;
+        padding: 0 6px;
         font-size: 10px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
     }
 
     .brand-wordmark {
@@ -611,15 +627,31 @@ html.preview-mode [data-preview-content] {
     .catalog-link,
     .fullscreen-btn,
     .donate-btn {
-        padding: 8px 10px;
+        height: 34px;
+        min-height: 34px;
+        padding: 0 10px;
         font-size: 11px;
+        line-height: 1;
+        box-sizing: border-box;
     }
 
     .donate-btn {
-        max-width: 118px;
-        white-space: normal;
-        line-height: 1.2;
-        text-align: center;
+        padding: 0 10px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .donate-btn-full {
+        display: none;
+    }
+
+    .donate-btn-short {
+        display: inline;
+    }
+
+    .fullscreen-btn {
+        width: 34px;
+        padding: 0;
     }
 
     .fullscreen-label {
