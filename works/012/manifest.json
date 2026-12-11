@@ -1,9 +1,9 @@
 {
   "name": "Gel Volley",
   "short_name": "Gel Volley",
-  "description": "Пляжный 2D-волейбол на HTML5 Canvas: гелевые игроки, физика мяча, AI, карты и локальный мультиплеер.",
-  "lang": "ru",
-  "start_url": "./",
+  "description": "Beach volleyball on HTML5 Canvas by xCanvaz Studio: gel players, ball physics, AI, maps, local multiplayer.",
+  "lang": "en",
+  "start_url": "./?lang=uk",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "any",
