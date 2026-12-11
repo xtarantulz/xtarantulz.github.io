@@ -171,13 +171,35 @@ body {
     display: block;
 }
 
-.portfolio-stage img {
+.portfolio-stage img,
+.portfolio-stage video {
     width: 100%;
     height: 100%;
     object-fit: contain;
     object-position: center;
     display: block;
     background: #0b1220;
+}
+
+.portfolio-stage > a.is-video {
+    cursor: default;
+}
+
+.portfolio-thumb.is-video {
+    position: relative;
+}
+
+.portfolio-thumb.is-video::after {
+    content: "▶";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.35);
+    color: #fff;
+    font-size: 14px;
+    pointer-events: none;
 }
 
 .portfolio-thumbs {
@@ -287,8 +309,26 @@ body {
     background: rgba(255, 255, 255, 0.08);
     padding: 3px 10px;
     border-radius: 4px;
-    margin-bottom: 14px;
+    margin-bottom: 10px;
     width: fit-content;
+}
+
+.project-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.project-stack span {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff7ed;
+    background: rgba(255, 123, 2, 0.28);
+    border: 1px solid rgba(255, 123, 2, 0.55);
+    padding: 3px 8px;
+    border-radius: 4px;
 }
 
 .portfolio-info p {

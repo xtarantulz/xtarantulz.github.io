@@ -65,6 +65,36 @@ function enhancePortfolioSlider(slider) {
     thumbs.setAttribute('role', 'list');
 
     links.forEach((link, index) => {
+        const href = link.getAttribute('href') || '';
+        const isVideo = /\.(mp4|webm|ogg)(\?|$)/i.test(href)
+            || (link.getAttribute('data-type') || '').toLowerCase() === 'html5video';
+
+        if (isVideo) {
+            link.classList.add('is-video');
+            let video = link.querySelector('video');
+            if (!video) {
+                const poster = link.querySelector('img');
+                video = document.createElement('video');
+                video.src = href;
+                video.controls = true;
+                video.playsInline = true;
+                video.preload = 'metadata';
+                video.muted = true;
+                if (poster) {
+                    video.poster = poster.currentSrc || poster.getAttribute('src') || '';
+                    poster.style.display = 'none';
+                }
+                link.insertBefore(video, link.firstChild);
+            }
+
+            link.addEventListener('click', function (event) {
+                if (event.target.closest('video')) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+            });
+        }
+
         stage.appendChild(link);
 
         if (links.length < 2) {
@@ -74,9 +104,9 @@ function enhancePortfolioSlider(slider) {
         const sourceImg = link.querySelector('img');
         const thumb = document.createElement('button');
         thumb.type = 'button';
-        thumb.className = 'portfolio-thumb' + (index === 0 ? ' active' : '');
+        thumb.className = 'portfolio-thumb' + (index === 0 ? ' active' : '') + (isVideo ? ' is-video' : '');
         thumb.setAttribute('role', 'listitem');
-        thumb.setAttribute('aria-label', 'Screenshot ' + (index + 1));
+        thumb.setAttribute('aria-label', isVideo ? 'Gameplay video' : ('Screenshot ' + (index + 1)));
 
         if (sourceImg) {
             const thumbImg = document.createElement('img');
@@ -113,29 +143,63 @@ function enhancePortfolioSlider(slider) {
     let currentIndex = 0;
     const thumbButtons = Array.from(thumbs.querySelectorAll('.portfolio-thumb'));
 
-    function showImage(index) {
+    function scrollActiveThumbIntoStrip() {
+        const activeThumb = thumbButtons[currentIndex];
+        if (!activeThumb || !thumbs || links.length <= 1) {
+            return;
+        }
+
+        const left = activeThumb.offsetLeft;
+        const right = left + activeThumb.offsetWidth;
+        const viewLeft = thumbs.scrollLeft;
+        const viewRight = viewLeft + thumbs.clientWidth;
+        let nextLeft = viewLeft;
+
+        if (left < viewLeft) {
+            nextLeft = left;
+        } else if (right > viewRight) {
+            nextLeft = right - thumbs.clientWidth;
+        } else {
+            return;
+        }
+
+        thumbs.scrollTo({
+            left: Math.max(0, nextLeft),
+            behavior: 'smooth'
+        });
+    }
+
+    function showImage(index, options) {
+        const shouldScrollThumb = !options || options.scrollThumb !== false;
         currentIndex = (index + links.length) % links.length;
 
         links.forEach((link, i) => {
-            link.classList.toggle('is-active', i === currentIndex);
-            link.style.display = i === currentIndex ? 'block' : 'none';
+            const active = i === currentIndex;
+            link.classList.toggle('is-active', active);
+            link.style.display = active ? 'block' : 'none';
+
+            const video = link.querySelector('video');
+            if (!video) {
+                return;
+            }
+
+            if (active) {
+                video.play().catch(() => {});
+            } else {
+                video.pause();
+            }
         });
 
         thumbButtons.forEach((thumb, i) => {
             thumb.classList.toggle('active', i === currentIndex);
         });
 
-        const activeThumb = thumbButtons[currentIndex];
-        if (activeThumb && typeof activeThumb.scrollIntoView === 'function') {
-            activeThumb.scrollIntoView({
-                behavior: 'smooth',
-                inline: 'nearest',
-                block: 'nearest'
-            });
+        if (shouldScrollThumb) {
+            scrollActiveThumbIntoStrip();
         }
     }
 
-    showImage(0);
+    showImage(0, { scrollThumb: false });
 
     if (prevBtn && nextBtn && links.length > 1) {
         nextBtn.addEventListener('click', function (event) {

@@ -605,8 +605,25 @@ ul.experience li strong + br {
     font-size: 14px;
     color: #888;
     margin-top: 4px;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     font-weight: 500;
+}
+
+.project-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.project-stack span {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0f172a;
+    background: rgba(255, 123, 2, 0.9);
+    padding: 3px 8px;
+    border-radius: 4px;
 }
 
 

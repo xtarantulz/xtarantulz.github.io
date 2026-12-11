@@ -9,7 +9,7 @@ $(document).ready(function() {
     };
 
     const screenshotHashes = {
-        'portfolio-tanks-1': { group: 'portfolio-tanks', index: 0 },
+        'portfolio-tanks-1': { group: 'portfolio-tanks', index: 1 },
         'portfolio-igaming-1': { group: 'portfolio-igaming', index: 0 },
         'portfolio-rank-1': { group: 'portfolio-rank', index: 0 },
         'portfolio-istok-1': { group: 'portfolio-istok', index: 0 },
