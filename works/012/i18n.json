@@ -1,13 +1,21 @@
 {
   "uk": {
-    "title": "Gel Volley",
-    "description": "Пляжний волейбол на HTML5 Canvas: гелеві гравці, сітка, подача, фоли за 4 торкання.",
-    "keywords": "волейбол, Gel Volley, міні-гра, Canvas, JavaScript, HTML5",
-    "ogTitle": "Gel Volley",
-    "ogDescription": "Пляжний волейбол: гелеві гравці, подача, 3 торкання, матч до 15.",
-    "ogImageAlt": "Gel Volley",
-    "schemaType": "SoftwareApplication",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI"],
+    "title": "Gel Volley — пляжний волейбол на Canvas | xCanvaz Studio",
+    "description": "Gel Volley від xCanvaz Studio: пляжний волейбол на HTML5 Canvas — гелеві гравці, фізика м'яча, AI, карти, локальний мультиплеєр і PWA.",
+    "keywords": "Gel Volley, волейбол, пляжний волейбол, HTML5 Canvas, JavaScript, AI, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Gel Volley — пляжний волейбол на Canvas",
+    "ogDescription": "Гелеві гравці, подача, AI та матч до 15. Браузерна гра від xCanvaz Studio.",
+    "ogImageAlt": "Gel Volley — пляжний волейбол на Canvas",
+    "schemaType": "VideoGame",
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Пляжний волейбол з гелевими гравцями: широке поле, сітка, подача, 3 торкання й матч до 15.",
     "menuTitle": "Gel Volley",
@@ -51,17 +59,27 @@
     "ready": "Подача! Торкни м'яч",
     "readyWatch": "AI vs AI — дивись матч",
     "winLeft": "Переміг лівий гравець!",
-    "winRight": "Переміг правий гравець!"
+    "winRight": "Переміг правий гравець!",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogType": "website"
   },
   "ru": {
-    "title": "Gel Volley",
-    "description": "Пляжный волейбол на HTML5 Canvas: гелевые игроки, сетка, подача, фолы за 4 касания.",
-    "keywords": "волейбол, Gel Volley, мини-игра, Canvas, JavaScript, HTML5",
-    "ogTitle": "Gel Volley",
-    "ogDescription": "Пляжный волейбол: гелевые игроки, подача, 3 касания, матч до 15.",
-    "ogImageAlt": "Gel Volley",
-    "schemaType": "SoftwareApplication",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI"],
+    "title": "Gel Volley — пляжный волейбол на Canvas | xCanvaz Studio",
+    "description": "Gel Volley от xCanvaz Studio: пляжный волейбол на HTML5 Canvas — гелевые игроки, физика мяча, AI, карты, локальный мультиплеер и PWA.",
+    "keywords": "Gel Volley, волейбол, пляжный волейбол, HTML5 Canvas, JavaScript, AI, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Gel Volley — пляжный волейбол на Canvas",
+    "ogDescription": "Гелевые игроки, подача, AI и матч до 15. Браузерная игра от xCanvaz Studio.",
+    "ogImageAlt": "Gel Volley — пляжный волейбол на Canvas",
+    "schemaType": "VideoGame",
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Пляжный волейбол с гелевыми игроками: широкое поле, сетка, подача, 3 касания и матч до 15.",
     "menuTitle": "Gel Volley",
@@ -105,17 +123,27 @@
     "ready": "Подача! Коснись мяча",
     "readyWatch": "AI vs AI — смотри матч",
     "winLeft": "Победил левый игрок!",
-    "winRight": "Победил правый игрок!"
+    "winRight": "Победил правый игрок!",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogType": "website"
   },
   "en": {
-    "title": "Gel Volley",
-    "description": "Beach volleyball on HTML5 Canvas: gel players, net, serve rules, 4-touch foul.",
-    "keywords": "volleyball, Gel Volley, mini-game, Canvas, JavaScript, HTML5",
-    "ogTitle": "Gel Volley",
-    "ogDescription": "Beach volleyball with gel players: serve, 3 touches, play to 15.",
-    "ogImageAlt": "Gel Volley",
-    "schemaType": "SoftwareApplication",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI"],
+    "title": "Gel Volley — beach volleyball on Canvas | xCanvaz Studio",
+    "description": "Gel Volley by xCanvaz Studio: beach volleyball on HTML5 Canvas — gel players, ball physics, AI, maps, local multiplayer, and PWA.",
+    "keywords": "Gel Volley, volleyball, beach volleyball, HTML5 Canvas, JavaScript, AI, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Gel Volley — beach volleyball on Canvas",
+    "ogDescription": "Gel players, serve rules, AI, and play to 15. A browser game by xCanvaz Studio.",
+    "ogImageAlt": "Gel Volley — beach volleyball on Canvas",
+    "schemaType": "VideoGame",
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Beach volleyball with gel players: wide court, net, serve, 3 touches, match to 15.",
     "menuTitle": "Gel Volley",
@@ -159,6 +187,8 @@
     "ready": "Serve! Touch the ball",
     "readyWatch": "AI vs AI — watch the match",
     "winLeft": "Left player wins!",
-    "winRight": "Right player wins!"
+    "winRight": "Right player wins!",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogType": "website"
   }
 }
