@@ -6,24 +6,35 @@
     padding: 0;
 }
 
+html {
+    min-height: 100%;
+    background: #0C1D2E;
+}
+
 body {
+    position: relative;
+    isolation: isolate;
     font-family: 'Inter', sans-serif;
     margin: 0;
     padding: 0;
     color: #fff;
-    background: linear-gradient(180deg, var(--color1), var(--color2), #002200, var(--color1));
-    background-size: 100% 100%;
-    animation: breatheGradient 8s ease infinite alternate;
+    background-color: #0C1D2E;
 }
 
-@keyframes breatheGradient {
-    0% {
-        --color1: #041429;
-        --color2: #000c00;
-    }
-    100% {
-        --color1: #002200;
-        --color2: #041429;
+#siteBgCanvas {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #siteBgCanvas {
+        display: none;
     }
 }
 
@@ -62,10 +73,12 @@ body {
 .lang-switcher {
     display: flex;
     gap: 8px;
-    background: rgba(15, 23, 42, 0.7);
+    background: rgba(15, 23, 42, 0.42);
     padding: 6px 10px;
     border-radius: 0 0 8px 8px;
     border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 .lang-option {
@@ -113,12 +126,14 @@ body {
 
 .portfolio-note-visible {
     display: block;
-    background: rgba(15, 23, 42, 0.7);
+    background: rgba(15, 23, 42, 0.42);
     border-left: 4px solid #ff7b02;
     border-radius: 0 8px 8px 0;
     padding: 14px 18px;
     margin: 0 auto 24px;
     max-width: 1120px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 .portfolio-note-visible p {
@@ -138,17 +153,20 @@ body {
     grid-template-columns: minmax(0, 1.2fr) minmax(280px, 1fr);
     align-items: start;
     gap: 24px;
-    background: rgba(15, 23, 42, 0.85);
+    background: rgba(15, 23, 42, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     padding: 22px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
-    transition: background 0.2s ease, box-shadow 0.2s ease;
+    -webkit-backdrop-filter: blur(10px);
+    transition: background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .portfolio-item-new:hover {
-    background: rgba(15, 23, 42, 0.95);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background: rgba(15, 23, 42, 0.58);
+    border-color: rgba(255, 123, 2, 0.35);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 /* Media column: big stage + thumbs */
@@ -356,10 +374,11 @@ body {
 .resume-footer {
     width: 100%;
     margin-top: 30px;
-    background: rgba(0, 123, 255, 0.15);
+    background: rgba(12, 29, 46, 0.42);
     color: #fff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    backdrop-filter: blur(8px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     font-size: 14px;
     position: relative;
     z-index: 1;

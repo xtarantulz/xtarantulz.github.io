@@ -123,6 +123,44 @@
         initFullscreenButton(i18nApi);
         initDonateModal(i18nApi);
         updateFooterYears();
+        ensureSiteBackground();
+    }
+
+    function ensureSiteBackground() {
+        let canvas = document.getElementById('siteBgCanvas');
+
+        if (!canvas) {
+            canvas = document.createElement('canvas');
+            canvas.id = 'siteBgCanvas';
+            canvas.setAttribute('aria-hidden', 'true');
+            document.body.prepend(canvas);
+        }
+
+        const startBg = () => {
+            if (typeof window.startStudioBackground === 'function') {
+                window.startStudioBackground('siteBgCanvas');
+            } else if (typeof window.startShootEffect === 'function') {
+                window.startShootEffect('siteBgCanvas');
+            }
+        };
+
+        if (typeof window.startStudioBackground === 'function' || typeof window.startShootEffect === 'function') {
+            startBg();
+            return;
+        }
+
+        const src = new URL('background.js', scriptUrl).href;
+        const existing = document.querySelector(`script[src="${src}"]`);
+
+        if (existing) {
+            existing.addEventListener('load', startBg);
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.src = src;
+        script.onload = startBg;
+        document.head.appendChild(script);
     }
 
     function updateFooterYears() {

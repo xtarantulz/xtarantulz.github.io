@@ -2,9 +2,6 @@
 body {
     overflow: hidden;
     color: #ffffff;
-    background:
-            radial-gradient(ellipse at 50% 100%, #14233b 0%, transparent 65%),
-            linear-gradient(180deg, #080b12 0%, #101b30 100%);
 }
 
 .demo {

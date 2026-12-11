@@ -1,47 +1,25 @@
-/* Реєструємо кольори як змінні для анімації */
-@property --color1 {
-    syntax: '<color>';
-    inherits: false;
-    initial-value: #041429;
-}
-@property --color2 {
-    syntax: '<color>';
-    inherits: false;
-    initial-value: #000c00;
+html {
+    min-height: 100%;
+    background: #0C1D2E;
 }
 
 body {
+    position: relative;
+    isolation: isolate;
     font-family: 'Inter', sans-serif;
     margin: 0;
     padding: 0;
     color: #fff;
-
-    /* Градієнт використовує змінні */
-    background: linear-gradient(180deg, var(--color1), var(--color2), #002200, var(--color1));
-    background-size: 100% 100%; /* Код не рухається і не дублюється! */
-
-    animation: breatheGradient 8s ease infinite alternate;
-}
-
-/* Кольори плавно перетікають один в один на місці */
-@keyframes breatheGradient {
-    0% {
-        --color1: #041429;
-        --color2: #000c00;
-    }
-    100% {
-        --color1: #002200;
-        --color2: #041429;
-    }
+    background-color: #0C1D2E;
 }
 
 .container {
     max-width: 1120px;
     margin: 15px auto;
-    background: rgba(4, 20, 41, 0.8);
+    background: transparent;
     padding: 10px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: none;
     position: relative;
     z-index: 1;
 }
@@ -285,7 +263,9 @@ ul.experience li strong + br {
 .block h2 {
     position: relative;
     cursor: pointer;
-    background: #f0f0f0;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     padding: 10px 15px;
     border-radius: 6px;
     margin: 0 0 5px 0;
@@ -322,7 +302,7 @@ ul.experience li strong + br {
 }
 
 .block h2:hover {
-    background: #e0e0e0;
+    background: rgba(255, 255, 255, 0.88);
 }
 
 /* Блок с прозрачным фоном */
@@ -347,11 +327,13 @@ ul.experience li strong + br {
     text-align: center;
     padding: 20px 15px 16px 15px;
     margin-bottom: 24px;
-    background: rgba(0, 123, 255, 0.2);
+    background: rgba(15, 23, 42, 0.42);
     color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 .header-toolbar {
@@ -447,10 +429,11 @@ ul.experience li strong + br {
 .resume-footer {
     width: 100%;
     margin-top: 30px;
-    background: rgba(0, 123, 255, 0.15);
+    background: rgba(12, 29, 46, 0.42);
     color: #fff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    backdrop-filter: blur(8px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     font-size: 14px;
 }
 
@@ -1063,7 +1046,7 @@ ul.experience .job-block b a:hover{
                     transparent 100%
             ) border-box;
 
-    filter: drop-shadow(0 0 15px rgba(0, 0, 255, 0.6));
+    filter: drop-shadow(0 0 12px rgba(255, 123, 2, 0.35));
     animation: rotateBorder 3.5s linear infinite;
 }
 
@@ -1074,7 +1057,7 @@ ul.experience .job-block b a:hover{
 }
 
 .container {
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    border: 0;
 }
 
 /* Кнопки портфолио и Frontend Works в одну строку */
@@ -1105,13 +1088,21 @@ ul.experience .job-block b a:hover{
     margin-right: 6px;
 }
 
-#shootCanvas {
-    opacity: 0;
-    transition: opacity 5s ease-in-out;
+#siteBgCanvas {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: transparent;
 }
 
-#shootCanvas.visible {
-    opacity: 1;
+@media (prefers-reduced-motion: reduce) {
+    #siteBgCanvas {
+        display: none;
+    }
 }
 .ai-screenshot-link {
     display: inline-block;

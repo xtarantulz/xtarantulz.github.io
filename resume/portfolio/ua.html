@@ -43,13 +43,7 @@
 
 <body>
 
-<!-- Canvas для частиц под сайтом -->
-<canvas id="shootCanvas" style="
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    z-index: 0;
-"></canvas>
+<canvas id="siteBgCanvas" aria-hidden="true"></canvas>
 
 <!-- Верхня панель: Кнопка назад та перемикач мов -->
 <div class="portfolio-top-bar">
@@ -76,7 +70,7 @@
 </footer>
 
 <!-- Підключення скриптів -->
-<script src="../js/background.js"></script>
+<script src="../../assets/js/background.js"></script>
 <script src="../libs/jquery/js/jquery-3.7.0.min.js"></script>
 <script src="../libs/fancybox/js/fancybox.umd.js"></script>
 <script src="../js/footer-years.js"></script>

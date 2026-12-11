@@ -243,6 +243,10 @@ $(document).ready(function() {
         loadBlocks(lang);
     });
 
-    startShootEffect();
+    if (typeof startStudioBackground === 'function') {
+        startStudioBackground('siteBgCanvas');
+    } else if (typeof startShootEffect === 'function') {
+        startShootEffect('siteBgCanvas');
+    }
     startScrambleEffect();
 });

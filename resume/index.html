@@ -43,13 +43,7 @@
 </head>
 <body>
 
-<!-- Canvas для частиц под сайтом -->
-<canvas id="shootCanvas" style="
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    z-index: 0;
-"></canvas>
+<canvas id="siteBgCanvas" aria-hidden="true"></canvas>
 
 <div class="container">
     <div class="resume-header">
@@ -128,7 +122,7 @@
     </div>
 </footer>
 
-<script src="js/background.js"></script>
+<script src="../assets/js/background.js"></script>
 <script src="js/slider.js"></script>
 <script src="js/accordion.js"></script>
 <script src="js/canvas.js"></script>

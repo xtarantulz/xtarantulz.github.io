@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
 
 :root {
-    --bg: #0c0c10;
+    --bg: #0C1D2E;
     --surface: #14141b;
     --surface-hover: #1a1a23;
     --border: #252530;
@@ -122,7 +122,7 @@
 
 html {
     min-height: 100%;
-    background: var(--bg);
+    background: #0C1D2E;
 }
 
 body {
@@ -133,7 +133,7 @@ body {
     margin: 0;
     color: var(--text);
     font-family: Arial, sans-serif;
-    background: var(--bg);
+    background-color: #0C1D2E;
 }
 
 .page {
@@ -143,6 +143,23 @@ body {
 }
 
 /* --- Canvas --- */
+
+#siteBgCanvas {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #siteBgCanvas {
+        display: none;
+    }
+}
 
 #shootCanvas {
     position: fixed;
@@ -167,9 +184,9 @@ body {
     padding: 0 6%;
     border-color: rgba(255, 255, 255, 0.08);
     border-style: solid;
-    background: rgba(12, 12, 16, 0.82);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    background: rgba(12, 29, 46, 0.42);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 .site-header {
@@ -487,7 +504,7 @@ html.is-fullscreen .site-footer {
 
 html.is-fullscreen .site-header {
     min-height: 54px;
-    background: rgba(12, 12, 16, 0.92);
+    background: rgba(12, 29, 46, 0.55);
 }
 
 html.is-fullscreen main {

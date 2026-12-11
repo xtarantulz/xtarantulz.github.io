@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg: #0c0c10;
+  --bg: #0C1D2E;
   --surface: #14141b;
   --surface-hover: #1a1a23;
   --border: #252530;
@@ -23,7 +23,6 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
   color: var(--text);
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
@@ -60,7 +59,9 @@ a {
                   rgba(255, 123, 2, 0.14),
                   transparent 55%
           ),
-          linear-gradient(120deg, #181820, #111116);
+          linear-gradient(120deg, rgba(24, 24, 32, 0.55), rgba(17, 17, 22, 0.42));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .resume-banner::before {
@@ -168,7 +169,9 @@ a {
   border-radius: 13px;
   background:
     radial-gradient(ellipse at 100% 50%, rgba(38, 161, 123, 0.14), transparent 55%),
-    linear-gradient(120deg, #15151d, #101016);
+    linear-gradient(120deg, rgba(21, 21, 29, 0.55), rgba(16, 16, 22, 0.42));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .donate-strip-label {
@@ -371,9 +374,11 @@ a {
 .work-card {
   min-width: 0;
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 13px;
-  background: var(--surface);
+  background: rgba(20, 20, 27, 0.48);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   transition:
           border-color 0.25s,
           transform 0.25s,
@@ -383,7 +388,7 @@ a {
 .work-card:hover {
   transform: translateY(-5px);
   border-color: rgba(255, 123, 2, 0.55);
-  background: var(--surface-hover);
+  background: rgba(26, 26, 35, 0.62);
 }
 
 .work-preview {
@@ -397,7 +402,7 @@ a {
                   rgba(255, 123, 2, 0.13),
                   transparent 65%
           ),
-          #191923;
+          rgba(25, 25, 35, 0.55);
 }
 
 .work-preview img {

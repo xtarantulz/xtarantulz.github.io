@@ -49,8 +49,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
             initPortfolioFeatures();
 
-            if (typeof startShootEffect === 'function') {
-                startShootEffect();
+            if (typeof startStudioBackground === 'function') {
+                startStudioBackground('siteBgCanvas');
+            } else if (typeof startShootEffect === 'function') {
+                startShootEffect('siteBgCanvas');
             }
         })
         .catch((error) => {
