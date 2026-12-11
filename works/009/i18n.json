@@ -1,0 +1,32 @@
+{
+  "uk": {
+    "title": "Електричний лабіринт | Canvas",
+    "description": "Інтерактивний електричний лабіринт із неоновими лініями та енергетичними імпульсами на Canvas 2D.",
+    "headingHtml": "Електричний <span>лабіринт.</span>",
+    "lead": "Геометрія енергії. Спостерігай за електричними імпульсами, що прокладають шлях крізь неоновий лабіринт.",
+    "pause": "Призупинити",
+    "resume": "Продовжити",
+    "reset": "Новий лабіринт",
+    "hint": "Натисни на лабіринт, щоб створити електричний імпульс"
+  },
+  "ru": {
+    "title": "Электрический лабиринт | Canvas",
+    "description": "Интерактивный электрический лабиринт с неоновыми линиями и энергетическими импульсами на Canvas 2D.",
+    "headingHtml": "Электрический <span>лабиринт.</span>",
+    "lead": "Геометрия энергии. Наблюдай за электрическими импульсами, прокладывающими путь сквозь неоновый лабиринт.",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "reset": "Новый лабиринт",
+    "hint": "Нажми на лабиринт, чтобы создать электрический импульс"
+  },
+  "en": {
+    "title": "Electric Maze | Canvas",
+    "description": "Interactive electric maze with neon lines and energy pulses on Canvas 2D.",
+    "headingHtml": "Electric <span>maze.</span>",
+    "lead": "Geometry of energy. Watch electric pulses carve a path through the neon maze.",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "New maze",
+    "hint": "Click the maze to create an electric pulse"
+  }
+}

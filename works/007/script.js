@@ -260,7 +260,7 @@ function createMoon(parent, radius, distance, speed, color) {
   return pivot;
 }
 
-// Дані планет
+// Дані планет (тексти підставляються з i18n)
 const planetData = [
   {
     id: 'mercury',
@@ -462,11 +462,27 @@ const info = {
   period: document.getElementById('planetPeriod')
 };
 
+function localizedPlanet(id, fallback) {
+  const dict = window.WorkPageI18n && window.WorkPageI18n.getDict
+      ? window.WorkPageI18n.getDict()
+      : null;
+  const copy = dict && dict.planets ? dict.planets[id] : null;
+  if (!copy) return fallback;
+  return {
+    id,
+    name: copy.name || fallback.name,
+    description: copy.description || fallback.description,
+    distance: copy.distance || fallback.distance,
+    period: copy.period || fallback.period
+  };
+}
+
 function showPlanet(data) {
-  info.name.textContent = data.name;
-  info.description.textContent = data.description;
-  info.distance.textContent = data.distance;
-  info.period.textContent = data.period;
+  const localized = localizedPlanet(data.id, data);
+  info.name.textContent = localized.name;
+  info.description.textContent = localized.description;
+  info.distance.textContent = localized.distance;
+  info.period.textContent = localized.period;
 
   document.querySelectorAll('.planet-list button').forEach(button => {
     button.classList.toggle(
@@ -484,7 +500,12 @@ const sunData = {
   period: '25-35 днів'
 };
 
+let activePlanetId = 'earth';
+let isPaused = false;
+
 function selectPlanet(id) {
+  activePlanetId = id;
+
   if (id === 'sun') {
     showPlanet(sunData);
     return;
@@ -494,6 +515,47 @@ function selectPlanet(id) {
 
   if (planet) {
     showPlanet(planet.data);
+  }
+}
+
+function applyPlanetI18n() {
+  try {
+    const dict = window.WorkPageI18n && window.WorkPageI18n.getDict
+        ? window.WorkPageI18n.getDict()
+        : null;
+    const planetsDict = dict && dict.planets ? dict.planets : null;
+    if (!planetsDict) return;
+
+    const applyCopy = (target, id) => {
+      const copy = planetsDict[id];
+      if (!copy) return;
+      if (copy.name) target.name = copy.name;
+      if (copy.description) target.description = copy.description;
+      if (copy.distance) target.distance = copy.distance;
+      if (copy.period) target.period = copy.period;
+    };
+
+    applyCopy(sunData, 'sun');
+    planetData.forEach((data) => applyCopy(data, data.id));
+
+    document.querySelectorAll('.planet-list button').forEach((button) => {
+      const id = button.dataset.planet;
+      const copy = planetsDict[id];
+      if (copy && copy.name) {
+        button.textContent = copy.name;
+      }
+    });
+
+    const toggleBtn = document.getElementById('toggleAnimation');
+    if (toggleBtn && window.WorkPageI18n) {
+      toggleBtn.textContent = isPaused
+          ? window.WorkPageI18n.t('resume')
+          : window.WorkPageI18n.t('pause');
+    }
+
+    selectPlanet(activePlanetId);
+  } catch (error) {
+    console.error('applyPlanetI18n failed:', error);
   }
 }
 
@@ -547,15 +609,39 @@ document.getElementById('resetView').addEventListener('click', () => {
 });
 
 // Анімація
-let isPaused = false;
-
 document.getElementById('toggleAnimation').addEventListener('click', event => {
   isPaused = !isPaused;
 
+  const i18n = window.WorkPageI18n;
   event.currentTarget.textContent = isPaused
-      ? 'Продовжити'
-      : 'Призупинити';
+      ? (i18n ? i18n.t('resume') : 'Продовжити')
+      : (i18n ? i18n.t('pause') : 'Призупинити');
 });
+
+window.applyPlanetI18n = applyPlanetI18n;
+
+if (window.WorkPageI18n && window.WorkPageI18n.onChange) {
+  window.WorkPageI18n.onChange(applyPlanetI18n);
+}
+
+document.addEventListener('work:langchange', applyPlanetI18n);
+document.addEventListener('studio:langchange', applyPlanetI18n);
+
+const i18nReady = window.WorkPageI18n && window.WorkPageI18n.ready
+    ? window.WorkPageI18n.ready
+    : Promise.resolve();
+
+i18nReady
+    .then(() => {
+      applyPlanetI18n();
+      // Re-apply after a tick in case static i18n painted first
+      requestAnimationFrame(applyPlanetI18n);
+    })
+    .catch((error) => {
+      console.error('007 i18n ready failed:', error);
+    });
+
+applyPlanetI18n();
 
 const clock = new THREE.Clock();
 

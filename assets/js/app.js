@@ -1,4 +1,5 @@
 $(function () {
+  const i18n = window.XCanvazI18n;
   const $grid = $('#worksGrid');
   const $category = $('#categoryFilter');
   const $tags = $('#tagList');
@@ -9,71 +10,101 @@ $(function () {
   let works = [];
   let categories = [];
   let activeTag = '';
+  let dataReady = false;
 
-  $.getJSON('data/works.json')
-      .done(function (worksData) {
-        works = (Array.isArray(worksData) ? worksData : []).sort((a, b) => {
-          const dateDiff = new Date(b.addedAt || 0) - new Date(a.addedAt || 0);
-          if (dateDiff !== 0) return dateDiff;
-          return String(b.id).localeCompare(String(a.id), undefined, { numeric: true });
-        });
+  function lang() {
+    return i18n ? i18n.getLang() : 'uk';
+  }
 
-        $.getJSON('data/categories.json')
-            .done(function (categoriesData) {
-              categories = Array.isArray(categoriesData)
-                  ? categoriesData
-                  : [];
+  function t(key, vars) {
+    return i18n ? i18n.t(key, vars) : key;
+  }
 
-              buildFilters();
-              renderWorks();
-            })
-            .fail(function (xhr, status, error) {
-              showLoadError('categories.json', xhr, status, error);
+  function localized(value) {
+    return i18n ? i18n.localized(value, lang()) : (
+      typeof value === 'string' ? value : (value && (value.uk || value.en || '')) || ''
+    );
+  }
+
+  function boot() {
+    const start = i18n ? i18n.init() : Promise.resolve();
+
+    start.then(function () {
+      $.getJSON('data/works.json')
+          .done(function (worksData) {
+            works = (Array.isArray(worksData) ? worksData : []).sort((a, b) => {
+              const dateDiff = new Date(b.addedAt || 0) - new Date(a.addedAt || 0);
+              if (dateDiff !== 0) return dateDiff;
+              return String(b.id).localeCompare(String(a.id), undefined, { numeric: true });
             });
-      })
-      .fail(function (xhr, status, error) {
-        showLoadError('works.json', xhr, status, error);
-      });
+
+            $.getJSON('data/categories.json')
+                .done(function (categoriesData) {
+                  categories = Array.isArray(categoriesData)
+                      ? categoriesData
+                      : [];
+
+                  dataReady = true;
+                  buildFilters();
+                  renderWorks();
+                })
+                .fail(function (xhr, status, error) {
+                  showLoadError('categories.json', xhr, status, error);
+                });
+          })
+          .fail(function (xhr, status, error) {
+            showLoadError('works.json', xhr, status, error);
+          });
+    });
+  }
 
   function showLoadError(file, xhr, status, error) {
-    console.error('Помилка завантаження:', file, {
+    console.error('Load error:', file, {
       status: status,
       error: error,
       response: xhr.responseText
     });
 
-    $catalogInfo.text(
-        'Не вдалося завантажити data/' + file
-    );
-
+    $catalogInfo.text(t('catalog.loadError', { file: file }));
     $emptyState.prop('hidden', false);
-    $emptyState.find('strong').text('Помилка завантаження каталогу');
+    $emptyState.find('strong').text(t('catalog.loadErrorTitle'));
   }
 
   function formatDate(date) {
     if (!date) return '';
 
     const [year, month, day] = date.split('-');
-
     return `${day}.${month}.${year}`;
   }
 
   function buildFilters() {
+    const currentCategory = $category.val() || '';
+
+    $category.find('option:not([value=""])').remove();
+    $category.find('option[value=""]').text(t('catalog.allCategories'));
+
     categories.forEach(category => {
       $('<option>')
           .val(category.id)
-          .text(category.title)
+          .text(localized(category.title))
           .appendTo($category);
     });
 
+    if (currentCategory) {
+      $category.val(currentCategory);
+    }
+
     const allTags = [
       ...new Set(works.flatMap(work => work.tags || []))
-    ].sort();
+    ].sort((a, b) => a.localeCompare(b, lang()));
+
+    const previousTag = activeTag;
+    $tags.empty();
 
     allTags.forEach(tag => {
       $('<button>', {
         type: 'button',
-        class: 'tag-filter',
+        class: 'tag-filter' + (tag === previousTag ? ' active' : ''),
         text: tag,
         'data-tag': tag
       }).appendTo($tags);
@@ -81,6 +112,8 @@ $(function () {
   }
 
   function renderWorks() {
+    if (!dataReady) return;
+
     const categoryId = $category.val();
 
     const filtered = works.filter(work => {
@@ -91,11 +124,13 @@ $(function () {
     $grid.empty();
 
     $catalogInfo.text(
-        `Показано ${filtered.length} з ${works.length} робіт`
+        t('catalog.shown', {
+          shown: filtered.length,
+          total: works.length
+        })
     );
 
     $worksCount.text(String(works.length).padStart(2, '0'));
-
     $emptyState.prop('hidden', filtered.length > 0);
 
     filtered.forEach(work => {
@@ -103,25 +138,26 @@ $(function () {
           item => item.id === work.categoryId
       );
 
+      const title = localized(work.title) || t('catalog.untitled');
+
       const $card = $('<a>', {
         class: 'work-card',
         href: work.url || `works/${work.id}/`,
-        'aria-label': `Відкрити роботу: ${work.title}`
+        'aria-label': t('catalog.openWork', { title: title })
       });
 
-      // Попередній перегляд роботи через iframe
       const $preview = $('<div>', {
         class: 'work-preview'
       });
 
       const workUrl = work.url || `works/${work.id}/`;
       const previewUrl = new URL(workUrl, window.location.href);
-
       previewUrl.searchParams.set('preview', '1');
+      previewUrl.searchParams.set('lang', lang());
 
       const $iframe = $('<iframe>', {
         src: previewUrl.href,
-        title: `Попередній перегляд: ${work.title}`,
+        title: t('catalog.preview', { title: title }),
         loading: 'lazy',
         tabindex: '-1'
       });
@@ -132,7 +168,6 @@ $(function () {
 
       $iframe.appendTo($preview);
 
-      // Вміст картки
       const $content = $('<div>', {
         class: 'work-content'
       });
@@ -143,7 +178,7 @@ $(function () {
 
       $('<span>', {
         class: 'work-category',
-        text: category ? category.title : 'Без категорії'
+        text: category ? localized(category.title) : t('catalog.noCategory')
       }).appendTo($line);
 
       $('<span>', {
@@ -153,13 +188,13 @@ $(function () {
 
       $('<div>', {
         class: 'work-title',
-        text: work.title || 'Без назви'
+        text: title
       }).appendTo($content);
 
       if (work.addedAt) {
         $('<div>', {
           class: 'work-date',
-          text: 'Додано: ' + formatDate(work.addedAt)
+          text: t('catalog.added', { date: formatDate(work.addedAt) })
         }).appendTo($content);
       }
 
@@ -180,10 +215,8 @@ $(function () {
     });
   }
 
-  // Фільтр категорій
   $category.on('change', renderWorks);
 
-  // Фільтр тегів
   $tags.on('click', '.tag-filter', function () {
     const clicked = $(this).data('tag');
 
@@ -197,4 +230,12 @@ $(function () {
 
     renderWorks();
   });
+
+  document.addEventListener('studio:langchange', function () {
+    if (!dataReady) return;
+    buildFilters();
+    renderWorks();
+  });
+
+  boot();
 });

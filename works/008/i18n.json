@@ -1,0 +1,29 @@
+{
+  "uk": {
+    "title": "Неонові стільники | Canvas",
+    "description": "Інтерактивна анімація неонових стільників на Canvas.",
+    "headingHtml": "Неонові <span>стільники.</span>",
+    "lead": "Жива геометрія світла. Торкайся поверхні, щоб запускати хвилі енергії між комірками.",
+    "pause": "Призупинити",
+    "resume": "Продовжити",
+    "reset": "Скинути ефекти"
+  },
+  "ru": {
+    "title": "Неоновые соты | Canvas",
+    "description": "Интерактивная анимация неоновых сот на Canvas.",
+    "headingHtml": "Неоновые <span>соты.</span>",
+    "lead": "Живая геометрия света. Касайся поверхности, чтобы запускать волны энергии между ячейками.",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "reset": "Сбросить эффекты"
+  },
+  "en": {
+    "title": "Neon Honeycomb | Canvas",
+    "description": "Interactive neon honeycomb animation on Canvas.",
+    "headingHtml": "Neon <span>honeycomb.</span>",
+    "lead": "Living geometry of light. Touch the surface to send energy waves across the cells.",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset effects"
+  }
+}

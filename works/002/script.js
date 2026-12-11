@@ -127,7 +127,7 @@ async function startSearch() {
   renderGrid();
 
   restartButton.disabled = true;
-  status.textContent = 'Робот шукає шлях...';
+  status.textContent = t('statusSearching', 'Робот шукає шлях...');
 
   const visited = Array.from(
       { length: rows },
@@ -141,14 +141,25 @@ async function startSearch() {
   }
 
   if (success) {
-    status.textContent = 'Шлях знайдено!';
+    status.textContent = t('statusFound', 'Шлях знайдено!');
   } else {
-    status.textContent = 'Шлях не знайдено. Спробуй ще раз.';
+    status.textContent = t('statusNotFound', 'Шлях не знайдено. Спробуй ще раз.');
   }
 
   restartButton.disabled = false;
 }
 
+function t(key, fallback) {
+  const i18n = window.WorkPageI18n;
+  if (!i18n) return fallback;
+  const value = i18n.t(key);
+  return value === key ? fallback : value;
+}
+
 restartButton.addEventListener('click', startSearch);
 
-startSearch();
+const boot = window.WorkPageI18n && window.WorkPageI18n.ready
+    ? window.WorkPageI18n.ready
+    : Promise.resolve();
+
+boot.then(() => startSearch());

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "xCanvaz Studio — фронтенд-демонстрации",
+    "description": "xCanvaz Studio — персональная коллекция фронтенд-демонстраций, интерактивных экспериментов и веб-проектов Владимира Батракова."
+  },
+  "brand": {
+    "ariaHome": "xCanvaz — главная",
+    "authorPrefix": "от",
+    "authorAria": "Моё резюме"
+  },
+  "header": {
+    "donate": "Поддержать студию",
+    "fullscreen": "На весь экран",
+    "fullscreenExit": "Выйти из полного экрана",
+    "fullscreenCollapse": "Свернуть",
+    "backToCatalog": "← К каталогу"
+  },
+  "banner": {
+    "label": "ОТКРЫТ К УДАЛЁННОМУ СОТРУДНИЧЕСТВУ",
+    "titleBefore": "Давайте создадим что-то ",
+    "titleAccent": "крутое.",
+    "resume": "Моё резюме"
+  },
+  "donateStrip": {
+    "aria": "Поддержать студию",
+    "label": "SUPPORT STUDIO",
+    "title": "Помоги развивать xCanvaz Studio",
+    "text": "USDT TRC20 на Tron — на игры, релизы и новые эксперименты.",
+    "button": "Задонатить USDT"
+  },
+  "catalog": {
+    "aria": "Каталог фронтенд-демонстраций",
+    "label": "МОЯ КОЛЛЕКЦИЯ",
+    "title": "Фронтенд-демонстрации",
+    "subtitle": "Интерактивные эксперименты, инструменты и веб-интерфейсы.",
+    "works": "РАБОТ",
+    "allCategories": "Все категории",
+    "categoryFilterAria": "Фильтр по категории",
+    "tagFilterAria": "Фильтр по тегам",
+    "loading": "Загрузка демонстраций...",
+    "shown": "Показано {shown} из {total} работ",
+    "emptyTitle": "Ничего не найдено",
+    "emptyText": "Попробуйте изменить фильтры.",
+    "loadError": "Не удалось загрузить data/{file}",
+    "loadErrorTitle": "Ошибка загрузки каталога",
+    "noCategory": "Без категории",
+    "untitled": "Без названия",
+    "added": "Добавлено: {date}",
+    "openWork": "Открыть работу: {title}",
+    "preview": "Предпросмотр: {title}"
+  },
+  "footer": {
+    "donate": "Поддержать студию (USDT TRC20)",
+    "role": "Владимир Батраков · Senior Full-Stack Web Engineer"
+  },
+  "donateModal": {
+    "closeAria": "Закрыть",
+    "kicker": "DONATE · xCanvaz Studio",
+    "title": "Поддержать развитие студии",
+    "lead": "Донат идёт на развитие игр, экспериментов и релизов xCanvaz Studio. Сеть: <strong>Tron · USDT TRC20</strong>.",
+    "qrAlt": "QR-код кошелька USDT TRC20",
+    "networkLabel": "Сеть / токен",
+    "addressLabel": "Адрес кошелька",
+    "copy": "Скопировать адрес",
+    "copied": "Скопировано",
+    "selected": "Выделено — Ctrl+C",
+    "explorer": "Открыть в Tronscan ↗",
+    "note": "Отправляйте только <strong>USDT TRC20</strong> на этот адрес. Другие сети / токены могут быть потеряны."
+  },
+  "lang": {
+    "switcherAria": "Язык интерфейса"
+  }
+}

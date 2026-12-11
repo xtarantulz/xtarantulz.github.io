@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "xCanvaz Studio — frontend demos",
+    "description": "xCanvaz Studio — a personal collection of frontend demos, interactive experiments, and web projects by Volodymyr Batrakov."
+  },
+  "brand": {
+    "ariaHome": "xCanvaz — home",
+    "authorPrefix": "by",
+    "authorAria": "My resume"
+  },
+  "header": {
+    "donate": "Support the studio",
+    "fullscreen": "Fullscreen",
+    "fullscreenExit": "Exit fullscreen",
+    "fullscreenCollapse": "Collapse",
+    "backToCatalog": "← Back to catalog"
+  },
+  "banner": {
+    "label": "OPEN TO REMOTE COLLABORATION",
+    "titleBefore": "Let's build something ",
+    "titleAccent": "cool.",
+    "resume": "My resume"
+  },
+  "donateStrip": {
+    "aria": "Support the studio",
+    "label": "SUPPORT STUDIO",
+    "title": "Help grow xCanvaz Studio",
+    "text": "USDT TRC20 on Tron — for games, releases, and new experiments.",
+    "button": "Donate USDT"
+  },
+  "catalog": {
+    "aria": "Frontend demos catalog",
+    "label": "MY COLLECTION",
+    "title": "Frontend demos",
+    "subtitle": "Interactive experiments, tools, and web interfaces.",
+    "works": "WORKS",
+    "allCategories": "All categories",
+    "categoryFilterAria": "Filter by category",
+    "tagFilterAria": "Filter by tags",
+    "loading": "Loading demos...",
+    "shown": "Showing {shown} of {total} works",
+    "emptyTitle": "Nothing found",
+    "emptyText": "Try changing the filters.",
+    "loadError": "Failed to load data/{file}",
+    "loadErrorTitle": "Catalog load error",
+    "noCategory": "Uncategorized",
+    "untitled": "Untitled",
+    "added": "Added: {date}",
+    "openWork": "Open work: {title}",
+    "preview": "Preview: {title}"
+  },
+  "footer": {
+    "donate": "Support the studio (USDT TRC20)",
+    "role": "Volodymyr Batrakov · Senior Full-Stack Web Engineer"
+  },
+  "donateModal": {
+    "closeAria": "Close",
+    "kicker": "DONATE · xCanvaz Studio",
+    "title": "Support studio development",
+    "lead": "Donations fund games, experiments, and releases from xCanvaz Studio. Network: <strong>Tron · USDT TRC20</strong>.",
+    "qrAlt": "USDT TRC20 wallet QR code",
+    "networkLabel": "Network / token",
+    "addressLabel": "Wallet address",
+    "copy": "Copy address",
+    "copied": "Copied",
+    "selected": "Selected — Ctrl+C",
+    "explorer": "Open in Tronscan ↗",
+    "note": "Send only <strong>USDT TRC20</strong> to this address. Other networks / tokens may be lost."
+  },
+  "lang": {
+    "switcherAria": "Interface language"
+  }
+}

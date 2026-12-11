@@ -1,29 +1,37 @@
 
 <header class="site-header">
     <div class="header-left">
-        <a class="brand" href="./" aria-label="xCanvaz - головна">
+        <a class="brand" href="./" aria-label="xCanvaz — головна" data-i18n-aria="brand.ariaHome">
             <span class="brand-mark">x</span>
             <span class="brand-name">xCanvaz</span>
         </a>
 
         <a
                 class="brand-author-link"
-                href="/resume/"
+                href="/resume/?lang=uk"
                 aria-label="Моє резюме"
+                data-i18n-aria="brand.authorAria"
         >
-            <span class="brand-author-prefix">від</span>
+            <span class="brand-author-prefix" data-i18n="brand.authorPrefix">від</span>
             <span class="brand-author">xTaRaNTuLz</span>
             <span class="author-arrow">↗</span>
         </a>
     </div>
 
     <div class="header-right">
+        <div class="lang-switcher" role="group" aria-label="Мова інтерфейсу">
+            <button type="button" class="lang-option" data-set-lang="uk" aria-pressed="true">UA</button>
+            <button type="button" class="lang-option" data-set-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-option" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
         <button
                 class="donate-btn"
                 id="donateOpenBtn"
                 type="button"
                 aria-haspopup="dialog"
                 aria-controls="donateModal"
+                data-i18n="header.donate"
         >
             Підтримати студію
         </button>
@@ -33,6 +41,7 @@
                 id="fullscreenBtn"
                 type="button"
                 aria-label="На весь екран"
+                data-i18n-aria="header.fullscreen"
         >
             <svg
                     class="fullscreen-icon fullscreen-icon--enter"
@@ -70,10 +79,10 @@
                 <line x1="3" y1="21" x2="10" y2="14"></line>
             </svg>
 
-            <span class="fullscreen-label">На весь екран</span>
+            <span class="fullscreen-label" data-i18n="header.fullscreen">На весь екран</span>
         </button>
 
-        <a class="catalog-link" href="./" hidden>
+        <a class="catalog-link" href="./" hidden data-i18n="header.backToCatalog">
             ← До каталогу
         </a>
     </div>

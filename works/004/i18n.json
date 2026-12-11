@@ -1,0 +1,20 @@
+{
+  "uk": {
+    "title": "Анімаційні кулі | Canvas",
+    "description": "Анімація напівпрозорих куль із м'яким градієнтом на Canvas.",
+    "headingHtml": "Анімаційні <span>кулі.</span>",
+    "lead": "Плавний рух напівпрозорих частинок із м'яким градієнтом створює ефект живого простору."
+  },
+  "ru": {
+    "title": "Анимационные шары | Canvas",
+    "description": "Анимация полупрозрачных шаров с мягким градиентом на Canvas.",
+    "headingHtml": "Анимационные <span>шары.</span>",
+    "lead": "Плавное движение полупрозрачных частиц с мягким градиентом создаёт эффект живого пространства."
+  },
+  "en": {
+    "title": "Animated Balls | Canvas",
+    "description": "Animation of translucent balls with a soft gradient on Canvas.",
+    "headingHtml": "Animated <span>balls.</span>",
+    "lead": "Smooth motion of translucent particles with a soft gradient creates a living space effect."
+  }
+}

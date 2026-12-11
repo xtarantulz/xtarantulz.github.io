@@ -1,43 +1,52 @@
-
 document.addEventListener('DOMContentLoaded', function () {
-    // --- Фонова музика ---
     const backgroundMusic = document.getElementById('backgroundMusic');
     const musicButton = document.getElementById('musicButton');
+    const i18n = window.WorkPageI18n;
 
     if (!backgroundMusic) {
-        console.warn('Елемент backgroundMusic не знайдено');
+        console.warn('backgroundMusic element not found');
         return;
     }
 
     backgroundMusic.volume = 0.4;
 
+    function label(playing) {
+        if (!i18n) {
+            return playing ? '❚❚ Вимкнути музику' : '▶ Увімкнути музику';
+        }
+        return playing ? i18n.t('musicOff') : i18n.t('musicOn');
+    }
+
+    function syncButton() {
+        if (!musicButton) return;
+        musicButton.textContent = label(!backgroundMusic.paused);
+    }
+
     if (musicButton) {
-        musicButton.textContent = '▶ Увімкнути музику';
+        const ready = i18n && i18n.ready ? i18n.ready : Promise.resolve();
+        ready.then(syncButton);
+
+        if (i18n && i18n.onChange) {
+            i18n.onChange(syncButton);
+        }
 
         musicButton.addEventListener('click', async function () {
             try {
                 if (backgroundMusic.paused) {
                     await backgroundMusic.play();
-                    musicButton.textContent = '❚❚ Вимкнути музику';
                 } else {
                     backgroundMusic.pause();
-                    musicButton.textContent = '▶ Увімкнути музику';
                 }
+                syncButton();
             } catch (error) {
-                console.error('Помилка відтворення:', error);
+                console.error('Playback error:', error);
             }
         });
-    } else {
-        console.warn('Кнопку musicButton не знайдено');
     }
 
     backgroundMusic.addEventListener('error', function () {
-        console.error('Помилка завантаження MP3:', backgroundMusic.error);
+        console.error('MP3 load error:', backgroundMusic.error);
     });
 
-    backgroundMusic.addEventListener('ended', function () {
-        if (musicButton) {
-            musicButton.textContent = '▶ Увімкнути музику';
-        }
-    });
+    backgroundMusic.addEventListener('ended', syncButton);
 });

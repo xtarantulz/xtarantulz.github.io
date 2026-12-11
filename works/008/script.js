@@ -394,13 +394,22 @@ function animate(timestamp) {
   draw();
 }
 
+function syncToggleLabel() {
+  const i18n = window.WorkPageI18n;
+  toggleButton.textContent = isRunning
+      ? (i18n ? i18n.t('pause') : 'Призупинити')
+      : (i18n ? i18n.t('resume') : 'Продовжити');
+}
+
 toggleButton.addEventListener('click', () => {
   isRunning = !isRunning;
-
-  toggleButton.textContent = isRunning
-      ? 'Призупинити'
-      : 'Продовжити';
+  syncToggleLabel();
 });
+
+if (window.WorkPageI18n) {
+  window.WorkPageI18n.ready.then(syncToggleLabel);
+  window.WorkPageI18n.onChange(syncToggleLabel);
+}
 
 resetButton.addEventListener('click', () => {
   waves.length = 0;

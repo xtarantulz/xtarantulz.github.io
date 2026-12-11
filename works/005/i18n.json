@@ -1,0 +1,20 @@
+{
+  "uk": {
+    "title": "Анімація логотипа | Canvas",
+    "description": "Анімація логотипа за допомогою Canvas та частинок.",
+    "headingHtml": "Магія <span>частинок.</span>",
+    "lead": "Логотип перетворюється на тисячі частинок, розлітається у просторі та знову збирається."
+  },
+  "ru": {
+    "title": "Анимация логотипа | Canvas",
+    "description": "Анимация логотипа с помощью Canvas и частиц.",
+    "headingHtml": "Магия <span>частиц.</span>",
+    "lead": "Логотип превращается в тысячи частиц, разлетается в пространстве и снова собирается."
+  },
+  "en": {
+    "title": "Logo Animation | Canvas",
+    "description": "Logo animation with Canvas and particles.",
+    "headingHtml": "Particle <span>magic.</span>",
+    "lead": "The logo turns into thousands of particles, scatters through space, and reassembles."
+  }
+}

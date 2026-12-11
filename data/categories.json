@@ -1,26 +1,50 @@
 [
   {
     "id": "backgrounds",
-    "title": "Фони"
+    "title": {
+      "uk": "Фони",
+      "ru": "Фоны",
+      "en": "Backgrounds"
+    }
   },
   {
     "id": "effects",
-    "title": "Ефекти та анімації"
+    "title": {
+      "uk": "Ефекти та анімації",
+      "ru": "Эффекты и анимации",
+      "en": "Effects & animations"
+    }
   },
   {
     "id": "tools",
-    "title": "Інструменти"
+    "title": {
+      "uk": "Інструменти",
+      "ru": "Инструменты",
+      "en": "Tools"
+    }
   },
   {
     "id": "experiments",
-    "title": "Експерименти"
+    "title": {
+      "uk": "Експерименти",
+      "ru": "Эксперименты",
+      "en": "Experiments"
+    }
   },
   {
     "id": "interfaces",
-    "title": "Інтерфейси"
+    "title": {
+      "uk": "Інтерфейси",
+      "ru": "Интерфейсы",
+      "en": "Interfaces"
+    }
   },
   {
     "id": "games",
-    "title": "Ігри"
+    "title": {
+      "uk": "Ігри",
+      "ru": "Игры",
+      "en": "Games"
+    }
   }
 ]

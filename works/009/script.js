@@ -501,14 +501,24 @@
     draw();
   });
 
+  function syncToggleLabel() {
+    if (!toggleButton) return;
+    const i18n = window.WorkPageI18n;
+    toggleButton.textContent = running
+        ? (i18n ? i18n.t('pause') : 'Призупинити')
+        : (i18n ? i18n.t('resume') : 'Продовжити');
+  }
+
   if (toggleButton) {
     toggleButton.addEventListener('click', () => {
       running = !running;
-
-      toggleButton.textContent = running
-          ? 'Призупинити'
-          : 'Продовжити';
+      syncToggleLabel();
     });
+  }
+
+  if (window.WorkPageI18n) {
+    window.WorkPageI18n.ready.then(syncToggleLabel);
+    window.WorkPageI18n.onChange(syncToggleLabel);
   }
 
   if (resetButton) {

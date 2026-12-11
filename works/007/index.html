@@ -19,12 +19,12 @@
   <div class="scene-title" data-preview-hide>
     <span class="section-label">INTERACTIVE 3D EXPERIENCE</span>
     <h1>Solar <span>System</span></h1>
-    <p>Досліджуй нашу Сонячну систему</p>
+    <p data-work-i18n="subtitle">Досліджуй нашу Сонячну систему</p>
   </div>
 
   <div class="scene-hint" data-preview-hide>
-    <span>Перетягуй для обертання</span>
-    <span>Колесо миші для масштабування</span>
+    <span data-work-i18n="hintDrag">Перетягуй для обертання</span>
+    <span data-work-i18n="hintZoom">Колесо миші для масштабування</span>
   </div>
 
   <div class="planet-info" id="planetInfo" data-preview-hide>
@@ -38,20 +38,20 @@
   </div>
 
   <div class="scene-controls" data-preview-hide>
-    <button id="resetView" type="button">Скинути камеру</button>
-    <button id="toggleAnimation" type="button">Призупинити</button>
+    <button id="resetView" type="button" data-work-i18n="reset">Скинути камеру</button>
+    <button id="toggleAnimation" type="button" data-work-i18n="pause">Призупинити</button>
   </div>
 
   <div class="planet-list" id="planetList" data-preview-hide>
-    <button data-planet="sun" class="active">Сонце</button>
-    <button data-planet="mercury">Меркурій</button>
-    <button data-planet="venus">Венера</button>
-    <button data-planet="earth">Земля</button>
-    <button data-planet="mars">Марс</button>
-    <button data-planet="jupiter">Юпітер</button>
-    <button data-planet="saturn">Сатурн</button>
-    <button data-planet="uranus">Уран</button>
-    <button data-planet="neptune">Нептун</button>
+    <button data-planet="sun" class="active" data-work-i18n="planets.sun.name">Сонце</button>
+    <button data-planet="mercury" data-work-i18n="planets.mercury.name">Меркурій</button>
+    <button data-planet="venus" data-work-i18n="planets.venus.name">Венера</button>
+    <button data-planet="earth" data-work-i18n="planets.earth.name">Земля</button>
+    <button data-planet="mars" data-work-i18n="planets.mars.name">Марс</button>
+    <button data-planet="jupiter" data-work-i18n="planets.jupiter.name">Юпітер</button>
+    <button data-planet="saturn" data-work-i18n="planets.saturn.name">Сатурн</button>
+    <button data-planet="uranus" data-work-i18n="planets.uranus.name">Уран</button>
+    <button data-planet="neptune" data-work-i18n="planets.neptune.name">Нептун</button>
   </div>
 
   <div id="solarCanvas"></div>
@@ -60,6 +60,7 @@
 <div id="siteFooter"></div>
 
 <script src="../../assets/js/layout.js"></script>
+<script src="../../assets/js/work-page-i18n.js"></script>
 
 <script type="importmap">
 {

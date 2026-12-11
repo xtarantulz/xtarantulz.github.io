@@ -19,8 +19,8 @@
   <section class="demo">
     <div class="demo-heading" data-preview-hide>
       <span class="section-label">INTERACTIVE EXPERIMENT #002</span>
-      <h1>Робот шукає <span>шлях.</span></h1>
-      <p>
+      <h1 data-work-i18n-html="headingHtml">Робот шукає <span>шлях.</span></h1>
+      <p data-work-i18n="lead">
         Допоможи роботу знайти дорогу через лабіринт.
         Він самостійно досліджує клітинки та шукає вихід.
       </p>
@@ -29,26 +29,26 @@
     <div class="maze-panel">
       <div class="panel-header" data-preview-hide>
         <div class="legend">
-          <span><i class="legend-start"></i> Старт</span>
-          <span><i class="legend-finish"></i> Фініш</span>
-          <span><i class="legend-wall"></i> Перешкода</span>
-          <span><i class="legend-path"></i> Шлях</span>
+          <span><i class="legend-start"></i> <span data-work-i18n="legendStart">Старт</span></span>
+          <span><i class="legend-finish"></i> <span data-work-i18n="legendFinish">Фініш</span></span>
+          <span><i class="legend-wall"></i> <span data-work-i18n="legendWall">Перешкода</span></span>
+          <span><i class="legend-path"></i> <span data-work-i18n="legendPath">Шлях</span></span>
         </div>
 
         <span class="maze-size">15 × 25</span>
       </div>
 
       <div class="grid-container">
-        <table id="grid" aria-label="Лабіринт робота"></table>
+        <table id="grid" aria-label="Лабіринт робота" data-work-i18n-attr="aria-label:gridAria"></table>
       </div>
 
       <div class="panel-footer" data-preview-hide>
-        <p id="status" aria-live="polite">
+        <p id="status" aria-live="polite" data-work-i18n="statusReady">
           Робот готується до пошуку...
         </p>
 
         <button id="restartButton" type="button">
-          <span>↻</span> Новий лабіринт
+          <span>↻</span> <span data-work-i18n="restart">Новий лабіринт</span>
         </button>
       </div>
     </div>
@@ -56,8 +56,8 @@
     <div class="description" data-preview-hide>
       <span class="description-icon">⌘</span>
       <div>
-        <strong>Як це працює?</strong>
-        <p>
+        <strong data-work-i18n="howTitle">Як це працює?</strong>
+        <p data-work-i18n="howText">
           Лабіринт генерується випадково. Робот використовує
           алгоритм пошуку в глибину (DFS), щоб знайти шлях
           від початкової до кінцевої точки.
@@ -70,6 +70,7 @@
 <div id="siteFooter"></div>
 
 <script src="../../assets/js/layout.js"></script>
+<script src="../../assets/js/work-page-i18n.js"></script>
 <script src="script.js"></script>
 
 </body>

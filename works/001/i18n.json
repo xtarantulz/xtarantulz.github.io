@@ -1,0 +1,26 @@
+{
+  "uk": {
+    "title": "Новорічний фон для сайту",
+    "description": "Новорічний анімований фон із Сантою, снігом, кометами та феєрверками.",
+    "heading": "З Новим роком!",
+    "text": "Нехай новий рік принесе радість, натхнення та здійснення найзаповітніших бажань.",
+    "musicOn": "▶ Увімкнути музику",
+    "musicOff": "❚❚ Вимкнути музику"
+  },
+  "ru": {
+    "title": "Новогодний фон для сайта",
+    "description": "Новогодний анимированный фон с Сантой, снегом, кометами и фейерверками.",
+    "heading": "С Новым годом!",
+    "text": "Пусть новый год принесёт радость, вдохновение и исполнение самых заветных желаний.",
+    "musicOn": "▶ Включить музыку",
+    "musicOff": "❚❚ Выключить музыку"
+  },
+  "en": {
+    "title": "New Year Website Background",
+    "description": "Animated New Year background with Santa, snow, comets, and fireworks.",
+    "heading": "Happy New Year!",
+    "text": "May the new year bring joy, inspiration, and the fulfillment of your dearest wishes.",
+    "musicOn": "▶ Turn music on",
+    "musicOff": "❚❚ Turn music off"
+  }
+}

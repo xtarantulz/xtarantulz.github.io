@@ -5,9 +5,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030303">
-  <meta name="description" content="xCanvaz - персональна колекція фронтенд-демонстрацій, інтерактивних експериментів та веб-проєктів Володимира Батракова.">
+  <meta name="description" content="xCanvaz Studio — персональна колекція фронтенд-демонстрацій, інтерактивних експериментів та веб-проєктів Володимира Батракова.">
 
-  <title>xCanvaz - Фронтенд-демонстрації</title>
+  <title>xCanvaz Studio — фронтенд-демонстрації</title>
 
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="assets/css/layout.css">
@@ -20,12 +20,12 @@
 <!-- Resume Banner -->
 <section class="resume-banner">
   <div class="resume-banner-content">
-    <span class="resume-banner-label">
+    <span class="resume-banner-label" data-i18n="banner.label">
       ВІДКРИТИЙ ДО ВІДДАЛЕНОЇ СПІВПРАЦІ
     </span>
 
     <h2>
-      Створюймо щось <span>круте.</span>
+      <span data-i18n="banner.titleBefore">Створюймо щось </span><span class="resume-banner-accent" data-i18n="banner.titleAccent">круте.</span>
     </h2>
 
     <p>
@@ -41,42 +41,42 @@
     </p>
   </div>
 
-  <a href="/resume/" class="resume-banner-link">
-    <span>Моє резюме</span>
+  <a href="/resume/?lang=uk" class="resume-banner-link">
+    <span data-i18n="banner.resume">Моє резюме</span>
     <span class="resume-banner-arrow">↗</span>
   </a>
 </section>
 
-<section class="donate-strip" aria-label="Підтримати студію">
+<section class="donate-strip" aria-label="Підтримати студію" data-i18n-aria="donateStrip.aria">
   <div class="donate-strip-copy">
-    <span class="donate-strip-label">SUPPORT STUDIO</span>
-    <h2>Допоможи розвивати xCanvaz Studio</h2>
-    <p>USDT TRC20 на Tron — на ігри, релізи та нові експерименти.</p>
+    <span class="donate-strip-label" data-i18n="donateStrip.label">SUPPORT STUDIO</span>
+    <h2 data-i18n="donateStrip.title">Допоможи розвивати xCanvaz Studio</h2>
+    <p data-i18n="donateStrip.text">USDT TRC20 на Tron — на ігри, релізи та нові експерименти.</p>
   </div>
-  <button class="donate-strip-btn" id="donateStripBtn" type="button">
+  <button class="donate-strip-btn" id="donateStripBtn" type="button" data-i18n="donateStrip.button">
     Задонатити USDT
   </button>
 </section>
 
 <main class="container">
-  <section class="catalog" aria-label="Каталог фронтенд-демонстрацій">
+  <section class="catalog" aria-label="Каталог фронтенд-демонстрацій" data-i18n-aria="catalog.aria">
 
     <div class="catalog-heading">
       <div>
-        <span class="section-label">МОЯ КОЛЕКЦІЯ</span>
-        <h1>Фронтенд-демонстрації<span>.</span></h1>
-        <p>Інтерактивні експерименти, інструменти та веб-інтерфейси.</p>
+        <span class="section-label" data-i18n="catalog.label">МОЯ КОЛЕКЦІЯ</span>
+        <h1><span data-i18n="catalog.title">Фронтенд-демонстрації</span><span>.</span></h1>
+        <p data-i18n="catalog.subtitle">Інтерактивні експерименти, інструменти та веб-інтерфейси.</p>
       </div>
 
       <div class="catalog-counter">
         <span id="worksCount">00</span>
-        <small>РОБІТ</small>
+        <small data-i18n="catalog.works">РОБІТ</small>
       </div>
     </div>
 
     <div class="toolbar">
-      <select id="categoryFilter" aria-label="Фільтр за категорією">
-        <option value="">Усі категорії</option>
+      <select id="categoryFilter" aria-label="Фільтр за категорією" data-i18n-aria="catalog.categoryFilterAria">
+        <option value="" data-i18n="catalog.allCategories">Усі категорії</option>
       </select>
     </div>
 
@@ -84,17 +84,18 @@
             id="tagList"
             class="tag-list"
             aria-label="Фільтр за тегами"
+            data-i18n-aria="catalog.tagFilterAria"
     ></div>
 
-    <div id="catalogInfo" class="catalog-info" aria-live="polite">
+    <div id="catalogInfo" class="catalog-info" aria-live="polite" data-i18n="catalog.loading">
       Завантаження демонстрацій...
     </div>
 
     <div id="worksGrid" class="works-grid"></div>
 
     <div id="emptyState" class="empty-state" hidden>
-      <strong>Нічого не знайдено</strong>
-      <span>Спробуйте змінити фільтри.</span>
+      <strong data-i18n="catalog.emptyTitle">Нічого не знайдено</strong>
+      <span data-i18n="catalog.emptyText">Спробуйте змінити фільтри.</span>
     </div>
 
   </section>
@@ -103,6 +104,7 @@
 <div id="siteFooter"></div>
 
 <script src="assets/libs/jquery/jquery-3.7.1.min.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/layout.js"></script>
 <script src="assets/js/app.js"></script>
 

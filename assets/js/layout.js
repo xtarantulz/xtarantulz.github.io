@@ -1,7 +1,6 @@
 (function () {
     const scriptUrl = document.currentScript.src;
     const rootUrl = new URL('../../', scriptUrl);
-
     const isStandalonePWA =
         window.matchMedia('(display-mode: fullscreen)').matches ||
         window.matchMedia('(display-mode: standalone)').matches ||
@@ -13,6 +12,37 @@
 
     if (isPreview) {
         document.documentElement.classList.add('preview-mode');
+    }
+
+    function loadScript(src) {
+        return new Promise((resolve, reject) => {
+            const existing = document.querySelector(`script[src="${src}"]`);
+            if (existing && window.XCanvazI18n) {
+                resolve();
+                return;
+            }
+
+            const script = document.createElement('script');
+            script.src = src;
+            script.onload = () => resolve();
+            script.onerror = () => reject(new Error(`Failed to load ${src}`));
+            document.head.appendChild(script);
+        });
+    }
+
+    async function ensureI18n() {
+        if (window.XCanvazI18n) {
+            return window.XCanvazI18n;
+        }
+
+        try {
+            await loadScript(new URL('i18n.js', scriptUrl).href);
+        } catch (error) {
+            console.error('i18n load failed:', error);
+            return null;
+        }
+
+        return window.XCanvazI18n || null;
     }
 
     async function init() {
@@ -36,22 +66,29 @@
                 container.outerHTML = await response.text();
 
             } catch (error) {
-                console.error(`Помилка завантаження ${file}:`, error);
+                console.error(`Load error ${file}:`, error);
             }
         }
 
-        if (!isPreview) {
-            await Promise.all([
-                loadComponent('#siteHeader', 'header.html'),
-                loadComponent('#siteFooter', 'footer.html')
-            ]);
-        } else {
+        if (isPreview) {
             document.querySelector('#siteHeader, .site-header')?.remove();
             document.querySelector('#siteFooter, .site-footer')?.remove();
 
             document.querySelectorAll('[data-preview-hide]')
                 .forEach(element => element.remove());
+            return;
         }
+
+        const i18nApi = await ensureI18n();
+
+        if (i18nApi) {
+            await i18nApi.init();
+        }
+
+        await Promise.all([
+            loadComponent('#siteHeader', 'header.html'),
+            loadComponent('#siteFooter', 'footer.html')
+        ]);
 
         const isCatalogPage = Boolean(document.querySelector('#worksGrid'));
 
@@ -66,11 +103,14 @@
             brand.href = rootUrl.href;
         }
 
-        if (!isPreview) {
-            initFullscreenButton();
-            initDonateModal();
-            updateFooterYears();
+        if (i18nApi) {
+            i18nApi.applyAll();
+            i18nApi.bindSwitcher();
         }
+
+        initFullscreenButton(i18nApi);
+        initDonateModal(i18nApi);
+        updateFooterYears();
     }
 
     function updateFooterYears() {
@@ -87,7 +127,7 @@
         });
     }
 
-    function initDonateModal() {
+    function initDonateModal(i18nApi) {
         const modal = document.getElementById('donateModal');
         if (!modal) {
             return;
@@ -134,9 +174,13 @@
                 return;
             }
 
+            const copyLabel = () => (i18nApi ? i18nApi.t('donateModal.copy') : 'Скопіювати адресу');
+            const copiedLabel = () => (i18nApi ? i18nApi.t('donateModal.copied') : 'Скопійовано');
+            const selectedLabel = () => (i18nApi ? i18nApi.t('donateModal.selected') : 'Виділено — Ctrl+C');
+
             try {
                 await navigator.clipboard.writeText(address);
-                copyBtn.textContent = 'Скопійовано';
+                copyBtn.textContent = copiedLabel();
                 copyBtn.classList.add('is-copied');
             } catch {
                 const range = document.createRange();
@@ -144,12 +188,12 @@
                 const selection = window.getSelection();
                 selection.removeAllRanges();
                 selection.addRange(range);
-                copyBtn.textContent = 'Виділено — Ctrl+C';
+                copyBtn.textContent = selectedLabel();
             }
 
             clearTimeout(copyResetTimer);
             copyResetTimer = setTimeout(() => {
-                copyBtn.textContent = 'Скопіювати адресу';
+                copyBtn.textContent = copyLabel();
                 copyBtn.classList.remove('is-copied');
             }, 2000);
         });
@@ -161,18 +205,19 @@
         init();
     }
 
-    function initFullscreenButton() {
+    function initFullscreenButton(i18nApi) {
         const headerRight = document.querySelector('.header-right');
         if (!headerRight) return;
 
         let btn = document.getElementById('fullscreenBtn');
 
         if (!btn) {
+            const enterLabel = i18nApi ? i18nApi.t('header.fullscreen') : 'На весь екран';
             btn = document.createElement('button');
             btn.className = 'fullscreen-btn';
             btn.id = 'fullscreenBtn';
             btn.type = 'button';
-            btn.setAttribute('aria-label', 'На весь екран');
+            btn.setAttribute('aria-label', enterLabel);
             btn.innerHTML = `
                 <svg class="fullscreen-icon fullscreen-icon--enter" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="15 3 21 3 21 9"></polyline>
@@ -186,7 +231,7 @@
                     <line x1="14" y1="10" x2="21" y2="3"></line>
                     <line x1="3" y1="21" x2="10" y2="14"></line>
                 </svg>
-                <span class="fullscreen-label">На весь екран</span>
+                <span class="fullscreen-label" data-i18n="header.fullscreen">${enterLabel}</span>
             `;
             headerRight.prepend(btn);
         }
@@ -211,11 +256,20 @@
             const active = isFullscreenActive();
             rootEl.classList.toggle('is-fullscreen', active);
             btn.classList.toggle('is-active', active);
-            btn.setAttribute('aria-label', active ? 'Вийти з повного екрану' : 'На весь екран');
+
+            const enterLabel = i18nApi ? i18nApi.t('header.fullscreen') : 'На весь екран';
+            const exitAria = i18nApi ? i18nApi.t('header.fullscreenExit') : 'Вийти з повного екрану';
+            const collapseLabel = i18nApi ? i18nApi.t('header.fullscreenCollapse') : 'Згорнути';
+
+            btn.setAttribute('aria-label', active ? exitAria : enterLabel);
             if (label) {
-                label.textContent = active ? 'Згорнути' : 'На весь екран';
+                label.textContent = active ? collapseLabel : enterLabel;
             }
         };
+
+        document.addEventListener('studio:langchange', () => {
+            updateButtonState();
+        });
 
         btn.addEventListener('click', async () => {
             btn.blur();

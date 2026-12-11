@@ -1,7 +1,11 @@
 [
   {
     "id": "010",
-    "title": "Pixel Tanks 8bit",
+    "title": {
+      "uk": "Pixel Tanks 8bit",
+      "ru": "Pixel Tanks 8bit",
+      "en": "Pixel Tanks 8bit"
+    },
     "categoryId": "games",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "8-bit", "Pixel Art", "Arcade"],
     "addedAt": "2026-11-27",
@@ -9,7 +13,11 @@
   },
   {
     "id": "009",
-    "title": "Електричний лабіринт",
+    "title": {
+      "uk": "Електричний лабіринт",
+      "ru": "Электрический лабиринт",
+      "en": "Electric Maze"
+    },
     "categoryId": "experiments",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "2D", "Maze", "Particles", "Electricity", "Animation", "Interactive"],
     "addedAt": "2026-11-27",
@@ -17,23 +25,35 @@
   },
   {
     "id": "008",
-    "title": "Неонові стільники",
+    "title": {
+      "uk": "Неонові стільники",
+      "ru": "Неоновые соты",
+      "en": "Neon Honeycomb"
+    },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "2D", "Шестикутна сітка", "Анімація", "Інтерактивність"],
+    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "2D", "Hex Grid", "Animation", "Interactive"],
     "addedAt": "2026-09-05",
     "url": "works/008/"
   },
   {
     "id": "007",
-    "title": "Сонячна система 3D",
+    "title": {
+      "uk": "Сонячна система 3D",
+      "ru": "Солнечная система 3D",
+      "en": "Solar System 3D"
+    },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Three.js", "WebGL", "3D", "Анімація", "Сонячна система", "Планети", "Космос"],
+    "tags": ["HTML", "CSS", "JavaScript", "Three.js", "WebGL", "3D", "Animation", "Solar System", "Planets", "Space"],
     "addedAt": "2026-06-23",
     "url": "works/007/"
   },
   {
     "id": "005",
-    "title": "Анімація логотипа",
+    "title": {
+      "uk": "Анімація логотипа",
+      "ru": "Анимация логотипа",
+      "en": "Logo Animation"
+    },
     "categoryId": "effects",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Particles", "Base64"],
     "addedAt": "2026-02-07",
@@ -41,7 +61,11 @@
   },
   {
     "id": "006",
-    "title": "Matrix Explosion",
+    "title": {
+      "uk": "Matrix Explosion",
+      "ru": "Matrix Explosion",
+      "en": "Matrix Explosion"
+    },
     "categoryId": "effects",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Matrix", "Particles", "Animation"],
     "addedAt": "2025-11-14",
@@ -49,7 +73,11 @@
   },
   {
     "id": "002",
-    "title": "Робот шукає шлях",
+    "title": {
+      "uk": "Робот шукає шлях",
+      "ru": "Робот ищет путь",
+      "en": "Robot Pathfinding"
+    },
     "categoryId": "experiments",
     "tags": ["HTML", "CSS", "JavaScript", "Algorithm", "DFS", "Maze"],
     "addedAt": "2025-08-12",
@@ -57,7 +85,11 @@
   },
   {
     "id": "004",
-    "title": "Анімаційні кулі",
+    "title": {
+      "uk": "Анімаційні кулі",
+      "ru": "Анимационные шары",
+      "en": "Animated Balls"
+    },
     "categoryId": "backgrounds",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Particles"],
     "addedAt": "2025-03-19",
@@ -65,7 +97,11 @@
   },
   {
     "id": "003",
-    "title": "Салют",
+    "title": {
+      "uk": "Салют",
+      "ru": "Салют",
+      "en": "Fireworks"
+    },
     "categoryId": "effects",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Fireworks"],
     "addedAt": "2024-12-28",
@@ -73,7 +109,11 @@
   },
   {
     "id": "001",
-    "title": "Новорічний фон для сайту",
+    "title": {
+      "uk": "Новорічний фон для сайту",
+      "ru": "Новогодний фон для сайта",
+      "en": "New Year Website Background"
+    },
     "categoryId": "backgrounds",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Christmas"],
     "addedAt": "2024-03-15",

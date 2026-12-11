@@ -1,0 +1,17 @@
+{
+  "uk": {
+    "title": "Matrix Explosion | Canvas",
+    "description": "Matrix Explosion - цифровий дощ та вибух частинок на Canvas.",
+    "lead": "Цифровий світ оживає, перетворюючи символи на потік частинок."
+  },
+  "ru": {
+    "title": "Matrix Explosion | Canvas",
+    "description": "Matrix Explosion — цифровой дождь и взрыв частиц на Canvas.",
+    "lead": "Цифровой мир оживает, превращая символы в поток частиц."
+  },
+  "en": {
+    "title": "Matrix Explosion | Canvas",
+    "description": "Matrix Explosion — digital rain and a particle burst on Canvas.",
+    "lead": "The digital world comes alive, turning symbols into a stream of particles."
+  }
+}

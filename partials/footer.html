@@ -1,19 +1,19 @@
 <footer class="site-footer">
     <span>© <span data-year-range>2010 – 2026</span> xCanvaz · <a href="https://xtarantulz.github.io/resume/" target="_blank" rel="noopener noreferrer">xTaRaNTuLz</a></span>
     <span class="footer-donate">
-        <button class="footer-donate-btn" id="donateFooterBtn" type="button">Підтримати студію (USDT TRC20)</button>
+        <button class="footer-donate-btn" id="donateFooterBtn" type="button" data-i18n="footer.donate">Підтримати студію (USDT TRC20)</button>
     </span>
-    <span>Володимир Батраков · Senior Full-Stack Web Engineer</span>
+    <span data-i18n="footer.role">Володимир Батраков · Senior Full-Stack Web Engineer</span>
 </footer>
 
 <div class="donate-modal" id="donateModal" hidden>
     <div class="donate-modal-backdrop" data-donate-close></div>
     <div class="donate-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
-        <button class="donate-modal-close" type="button" aria-label="Закрити" data-donate-close>&times;</button>
+        <button class="donate-modal-close" type="button" aria-label="Закрити" data-donate-close data-i18n-aria="donateModal.closeAria">&times;</button>
 
-        <span class="donate-kicker">DONATE · xCanvaz Studio</span>
-        <h2 id="donateTitle">Підтримати розвиток студії</h2>
-        <p class="donate-lead">
+        <span class="donate-kicker" data-i18n="donateModal.kicker">DONATE · xCanvaz Studio</span>
+        <h2 id="donateTitle" data-i18n="donateModal.title">Підтримати розвиток студії</h2>
+        <p class="donate-lead" data-i18n-html="donateModal.lead">
             Донат іде на розвиток ігор, експериментів і релізів xCanvaz Studio.
             Мережа: <strong>Tron · USDT TRC20</strong>.
         </p>
@@ -26,22 +26,23 @@
                     width="168"
                     height="168"
                     alt="QR-код гаманця USDT TRC20"
+                    data-i18n-attr="alt:donateModal.qrAlt"
                 >
             </div>
 
             <div class="donate-details">
                 <div class="donate-field">
-                    <span class="donate-label">Мережа / токен</span>
+                    <span class="donate-label" data-i18n="donateModal.networkLabel">Мережа / токен</span>
                     <strong>Tron (TRC20) · USDT</strong>
                 </div>
 
                 <div class="donate-field">
-                    <span class="donate-label">Адреса гаманця</span>
+                    <span class="donate-label" data-i18n="donateModal.addressLabel">Адреса гаманця</span>
                     <code class="donate-address" id="donateAddress">TZFughAs7CcxXFYosQowgcRRCDKAKuvSum</code>
                 </div>
 
                 <div class="donate-actions">
-                    <button class="donate-copy-btn" id="donateCopyBtn" type="button">
+                    <button class="donate-copy-btn" id="donateCopyBtn" type="button" data-i18n="donateModal.copy">
                         Скопіювати адресу
                     </button>
                     <a
@@ -49,12 +50,13 @@
                         href="https://tronscan.org/#/address/TZFughAs7CcxXFYosQowgcRRCDKAKuvSum"
                         target="_blank"
                         rel="noopener noreferrer"
+                        data-i18n="donateModal.explorer"
                     >
                         Відкрити в Tronscan ↗
                     </a>
                 </div>
 
-                <p class="donate-note">
+                <p class="donate-note" data-i18n-html="donateModal.note">
                     Надсилайте лише <strong>USDT TRC20</strong> на цю адресу.
                     Інші мережі / токени можуть бути втрачені.
                 </p>

@@ -1,0 +1,200 @@
+{
+  "uk": {
+    "title": "3D Solar System | Canvas",
+    "description": "Інтерактивна 3D-модель Сонячної системи з планетами, орбітами та супутниками.",
+    "subtitle": "Досліджуй нашу Сонячну систему",
+    "hintDrag": "Перетягуй для обертання",
+    "hintZoom": "Колесо миші для масштабування",
+    "reset": "Скинути камеру",
+    "pause": "Призупинити",
+    "resume": "Продовжити",
+    "planets": {
+      "sun": {
+        "name": "Сонце",
+        "description": "Зоря в центрі нашої Сонячної системи",
+        "distance": "Центр системи",
+        "period": "25-35 днів"
+      },
+      "mercury": {
+        "name": "Меркурій",
+        "description": "Найменша планета Сонячної системи",
+        "distance": "57,9 млн км",
+        "period": "88 днів"
+      },
+      "venus": {
+        "name": "Венера",
+        "description": "Найгарячіша планета Сонячної системи",
+        "distance": "108,2 млн км",
+        "period": "225 днів"
+      },
+      "earth": {
+        "name": "Земля",
+        "description": "Єдина відома планета з життям",
+        "distance": "149,6 млн км",
+        "period": "365 днів"
+      },
+      "mars": {
+        "name": "Марс",
+        "description": "Червона планета з поверхнею пустель",
+        "distance": "227,9 млн км",
+        "period": "687 днів"
+      },
+      "jupiter": {
+        "name": "Юпітер",
+        "description": "Найбільша планета Сонячної системи",
+        "distance": "778,6 млн км",
+        "period": "11,9 років"
+      },
+      "saturn": {
+        "name": "Сатурн",
+        "description": "Газовий гігант із виразними кільцями",
+        "distance": "1,43 млрд км",
+        "period": "29,4 років"
+      },
+      "uranus": {
+        "name": "Уран",
+        "description": "Крижаний гігант із блакитною атмосферою",
+        "distance": "2,87 млрд км",
+        "period": "84 роки"
+      },
+      "neptune": {
+        "name": "Нептун",
+        "description": "Найвіддаленіша планета від Сонця",
+        "distance": "4,5 млрд км",
+        "period": "165 років"
+      }
+    }
+  },
+  "ru": {
+    "title": "3D Solar System | Canvas",
+    "description": "Интерактивная 3D-модель Солнечной системы с планетами, орбитами и спутниками.",
+    "subtitle": "Исследуй нашу Солнечную систему",
+    "hintDrag": "Перетаскивай для вращения",
+    "hintZoom": "Колёсико мыши для масштабирования",
+    "reset": "Сбросить камеру",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "planets": {
+      "sun": {
+        "name": "Солнце",
+        "description": "Звезда в центре нашей Солнечной системы",
+        "distance": "Центр системы",
+        "period": "25-35 дней"
+      },
+      "mercury": {
+        "name": "Меркурий",
+        "description": "Самая маленькая планета Солнечной системы",
+        "distance": "57,9 млн км",
+        "period": "88 дней"
+      },
+      "venus": {
+        "name": "Венера",
+        "description": "Самая горячая планета Солнечной системы",
+        "distance": "108,2 млн км",
+        "period": "225 дней"
+      },
+      "earth": {
+        "name": "Земля",
+        "description": "Единственная известная планета с жизнью",
+        "distance": "149,6 млн км",
+        "period": "365 дней"
+      },
+      "mars": {
+        "name": "Марс",
+        "description": "Красная планета с пустынной поверхностью",
+        "distance": "227,9 млн км",
+        "period": "687 дней"
+      },
+      "jupiter": {
+        "name": "Юпитер",
+        "description": "Самая большая планета Солнечной системы",
+        "distance": "778,6 млн км",
+        "period": "11,9 лет"
+      },
+      "saturn": {
+        "name": "Сатурн",
+        "description": "Газовый гигант с выразительными кольцами",
+        "distance": "1,43 млрд км",
+        "period": "29,4 лет"
+      },
+      "uranus": {
+        "name": "Уран",
+        "description": "Ледяной гигант с голубой атмосферой",
+        "distance": "2,87 млрд км",
+        "period": "84 года"
+      },
+      "neptune": {
+        "name": "Нептун",
+        "description": "Самая удалённая планета от Солнца",
+        "distance": "4,5 млрд км",
+        "period": "165 лет"
+      }
+    }
+  },
+  "en": {
+    "title": "3D Solar System | Canvas",
+    "description": "Interactive 3D Solar System with planets, orbits, and moons.",
+    "subtitle": "Explore our Solar System",
+    "hintDrag": "Drag to rotate",
+    "hintZoom": "Scroll to zoom",
+    "reset": "Reset camera",
+    "pause": "Pause",
+    "resume": "Resume",
+    "planets": {
+      "sun": {
+        "name": "Sun",
+        "description": "The star at the center of our Solar System",
+        "distance": "System center",
+        "period": "25-35 days"
+      },
+      "mercury": {
+        "name": "Mercury",
+        "description": "The smallest planet in the Solar System",
+        "distance": "57.9M km",
+        "period": "88 days"
+      },
+      "venus": {
+        "name": "Venus",
+        "description": "The hottest planet in the Solar System",
+        "distance": "108.2M km",
+        "period": "225 days"
+      },
+      "earth": {
+        "name": "Earth",
+        "description": "The only known planet with life",
+        "distance": "149.6M km",
+        "period": "365 days"
+      },
+      "mars": {
+        "name": "Mars",
+        "description": "The red planet with a desert surface",
+        "distance": "227.9M km",
+        "period": "687 days"
+      },
+      "jupiter": {
+        "name": "Jupiter",
+        "description": "The largest planet in the Solar System",
+        "distance": "778.6M km",
+        "period": "11.9 years"
+      },
+      "saturn": {
+        "name": "Saturn",
+        "description": "A gas giant with distinctive rings",
+        "distance": "1.43B km",
+        "period": "29.4 years"
+      },
+      "uranus": {
+        "name": "Uranus",
+        "description": "An ice giant with a blue atmosphere",
+        "distance": "2.87B km",
+        "period": "84 years"
+      },
+      "neptune": {
+        "name": "Neptune",
+        "description": "The farthest planet from the Sun",
+        "distance": "4.5B km",
+        "period": "165 years"
+      }
+    }
+  }
+}

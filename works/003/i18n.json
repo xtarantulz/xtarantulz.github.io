@@ -1,0 +1,26 @@
+{
+  "uk": {
+    "title": "Салют | Canvas",
+    "description": "Інтерактивна Canvas-анімація феєрверків із можливістю запускати салюти кліком.",
+    "canvasAria": "Анімований салют",
+    "headingHtml": "Магія <span>салюту.</span>",
+    "lead": "Спостерігай за феєрверками або запускай власні. Кожен клік створює новий вибух у небі.",
+    "hint": "Клікай або торкайся екрана, щоб запускати салюти"
+  },
+  "ru": {
+    "title": "Салют | Canvas",
+    "description": "Интерактивная Canvas-анимация фейерверков с возможностью запускать салюты кликом.",
+    "canvasAria": "Анимированный салют",
+    "headingHtml": "Магия <span>салюта.</span>",
+    "lead": "Наблюдай за фейерверками или запускай свои. Каждый клик создаёт новый взрыв в небе.",
+    "hint": "Кликай или касайся экрана, чтобы запускать салюты"
+  },
+  "en": {
+    "title": "Fireworks | Canvas",
+    "description": "Interactive Canvas fireworks animation — click to launch your own bursts.",
+    "canvasAria": "Animated fireworks",
+    "headingHtml": "Fireworks <span>magic.</span>",
+    "lead": "Watch the fireworks or launch your own. Every click creates a new burst in the sky.",
+    "hint": "Click or tap the screen to launch fireworks"
+  }
+}
