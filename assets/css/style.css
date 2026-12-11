@@ -136,6 +136,75 @@ a {
           transform 0.25s ease;
 }
 
+.donate-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(1280px, 88%);
+  margin: 16px auto 0;
+  padding: 22px 28px;
+  border: 1px solid rgba(38, 161, 123, 0.28);
+  border-radius: 13px;
+  background:
+    radial-gradient(ellipse at 100% 50%, rgba(38, 161, 123, 0.14), transparent 55%),
+    linear-gradient(120deg, #15151d, #101016);
+}
+
+.donate-strip-label {
+  display: inline-block;
+  color: #3dd6a5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.donate-strip h2 {
+  margin: 8px 0 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(18px, 2.4vw, 24px);
+  letter-spacing: -0.7px;
+}
+
+.donate-strip p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.donate-strip-btn {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid rgba(38, 161, 123, 0.5);
+  border-radius: 8px;
+  background: rgba(38, 161, 123, 0.16);
+  color: #7dffc9;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.donate-strip-btn:hover {
+  border-color: #26a17b;
+  background: rgba(38, 161, 123, 0.28);
+}
+
+@media (max-width: 720px) {
+  .donate-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .donate-strip-btn {
+    width: 100%;
+  }
+}
+
 .resume-banner-link:hover {
   transform: translateY(-2px);
   border-color: var(--accent);

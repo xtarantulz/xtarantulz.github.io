@@ -1,4 +1,64 @@
 <footer class="site-footer">
     <span>© 2026 xCanvaz · <a href="https://xtarantulz.github.io/resume/" target="_blank" rel="noopener noreferrer">xTaRaNTuLz</a></span>
+    <span class="footer-donate">
+        <button class="footer-donate-btn" id="donateFooterBtn" type="button">Підтримати студію (USDT TRC20)</button>
+    </span>
     <span>Володимир Батраков · Senior Full-Stack Web Engineer</span>
 </footer>
+
+<div class="donate-modal" id="donateModal" hidden>
+    <div class="donate-modal-backdrop" data-donate-close></div>
+    <div class="donate-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
+        <button class="donate-modal-close" type="button" aria-label="Закрити" data-donate-close>&times;</button>
+
+        <span class="donate-kicker">DONATE · xCanvaz Studio</span>
+        <h2 id="donateTitle">Підтримати розвиток студії</h2>
+        <p class="donate-lead">
+            Донат іде на розвиток ігор, експериментів і релізів xCanvaz Studio.
+            Мережа: <strong>Tron · USDT TRC20</strong>.
+        </p>
+
+        <div class="donate-body">
+            <div class="donate-qr-wrap">
+                <img
+                    class="donate-qr"
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=168x168&amp;margin=8&amp;data=TZFughAs7CcxXFYosQowgcRRCDKAKuvSum"
+                    width="168"
+                    height="168"
+                    alt="QR-код гаманця USDT TRC20"
+                >
+            </div>
+
+            <div class="donate-details">
+                <div class="donate-field">
+                    <span class="donate-label">Мережа / токен</span>
+                    <strong>Tron (TRC20) · USDT</strong>
+                </div>
+
+                <div class="donate-field">
+                    <span class="donate-label">Адреса гаманця</span>
+                    <code class="donate-address" id="donateAddress">TZFughAs7CcxXFYosQowgcRRCDKAKuvSum</code>
+                </div>
+
+                <div class="donate-actions">
+                    <button class="donate-copy-btn" id="donateCopyBtn" type="button">
+                        Скопіювати адресу
+                    </button>
+                    <a
+                        class="donate-explorer-link"
+                        href="https://tronscan.org/#/address/TZFughAs7CcxXFYosQowgcRRCDKAKuvSum"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Відкрити в Tronscan ↗
+                    </a>
+                </div>
+
+                <p class="donate-note">
+                    Надсилайте лише <strong>USDT TRC20</strong> на цю адресу.
+                    Інші мережі / токени можуть бути втрачені.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

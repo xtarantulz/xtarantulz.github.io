@@ -68,7 +68,76 @@
 
         if (!isPreview) {
             initFullscreenButton();
+            initDonateModal();
         }
+    }
+
+    function initDonateModal() {
+        const modal = document.getElementById('donateModal');
+        if (!modal) {
+            return;
+        }
+
+        const addressEl = document.getElementById('donateAddress');
+        const copyBtn = document.getElementById('donateCopyBtn');
+        const openers = [
+            document.getElementById('donateOpenBtn'),
+            document.getElementById('donateFooterBtn'),
+            document.getElementById('donateStripBtn')
+        ].filter(Boolean);
+
+        const address = (addressEl && addressEl.textContent || '').trim();
+        let copyResetTimer = null;
+
+        const openModal = () => {
+            modal.hidden = false;
+            document.documentElement.classList.add('donate-open');
+            copyBtn?.focus();
+        };
+
+        const closeModal = () => {
+            modal.hidden = true;
+            document.documentElement.classList.remove('donate-open');
+        };
+
+        openers.forEach((btn) => {
+            btn.addEventListener('click', openModal);
+        });
+
+        modal.querySelectorAll('[data-donate-close]').forEach((el) => {
+            el.addEventListener('click', closeModal);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !modal.hidden) {
+                closeModal();
+            }
+        });
+
+        copyBtn?.addEventListener('click', async () => {
+            if (!address) {
+                return;
+            }
+
+            try {
+                await navigator.clipboard.writeText(address);
+                copyBtn.textContent = 'Скопійовано';
+                copyBtn.classList.add('is-copied');
+            } catch {
+                const range = document.createRange();
+                range.selectNodeContents(addressEl);
+                const selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+                copyBtn.textContent = 'Виділено — Ctrl+C';
+            }
+
+            clearTimeout(copyResetTimer);
+            copyResetTimer = setTimeout(() => {
+                copyBtn.textContent = 'Скопіювати адресу';
+                copyBtn.classList.remove('is-copied');
+            }, 2000);
+        });
     }
 
     if (document.readyState === 'loading') {
