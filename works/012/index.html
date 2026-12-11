@@ -84,11 +84,18 @@
         <button class="volley-fs-fab" id="fullscreenGameFab" type="button" aria-label="Fullscreen" title="Fullscreen / Esc">⛶</button>
         <canvas id="volleyCanvas" width="1100" height="600" aria-label="Gel Volley"></canvas>
         <div class="volley-touch" id="volleyTouch" hidden aria-hidden="true">
-            <div class="touch-stick" data-stick="p1" aria-label="Move">
-                <div class="touch-stick__base"></div>
-                <div class="touch-stick__knob"></div>
+            <div class="touch-zone touch-zone--move" data-move="p1" aria-label="Move">
+                <div class="touch-zone__hint">
+                    <span class="touch-zone__glyph" aria-hidden="true">↔</span>
+                    <span class="touch-zone__label" data-work-i18n="touchMoveHint">Веди пальцем ← →</span>
+                </div>
             </div>
-            <button class="touch-jump" type="button" data-jump="p1" aria-label="Jump">⬆</button>
+            <div class="touch-zone touch-zone--jump" data-jump="p1" aria-label="Jump">
+                <div class="touch-zone__hint">
+                    <span class="touch-zone__glyph" aria-hidden="true">⬆</span>
+                    <span class="touch-zone__label" data-work-i18n="touchJumpHint">Тап — стрибок</span>
+                </div>
+            </div>
         </div>
     </div>
 </main>
