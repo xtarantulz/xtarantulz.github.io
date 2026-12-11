@@ -1,4 +1,4 @@
-/* --- СТИЛІ СТОРІНКИ ПОРТФОЛІО --- */
+/* --- Portfolio page only (resume styles untouched) --- */
 
 * {
     box-sizing: border-box;
@@ -11,15 +11,11 @@ body {
     margin: 0;
     padding: 0;
     color: #fff;
-
-    /* Градієнт використовує змінні */
     background: linear-gradient(180deg, var(--color1), var(--color2), #002200, var(--color1));
     background-size: 100% 100%;
-
     animation: breatheGradient 8s ease infinite alternate;
 }
 
-/* Кольори плавно перетікають один в один */
 @keyframes breatheGradient {
     0% {
         --color1: #041429;
@@ -31,185 +27,17 @@ body {
     }
 }
 
-#portfolio-container {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    position: relative;
-    z-index: 1;
-    border: none; /* Прибрано внутрішню рамку контейнера */
-}
-
-/* Заголовок сторінки */
-h2 {
-    font-size: 26px; /* Збільшено розмір заголовка */
-    color: #f1f5f9;
-    margin-bottom: 20px;
-    padding-left: 5px;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-}
-
-/* Список проєктів */
-.portfolio-list {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    max-width: 950px;
-    margin: 0 auto;
-}
-
-/* Картка проєкту (Темне скло, без зайвих внутрішніх рамок) */
-.portfolio-item-new {
-    display: flex;
-    background: rgba(15, 23, 42, 0.85);
-    border: none; /* Прибрано внутрішню рамку картки */
-    border-radius: 12px;
-    padding: 24px;
-    gap: 24px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    backdrop-filter: blur(10px);
-    transition: all 0.2s ease;
-}
-
-.portfolio-item-new:hover {
-    background: rgba(15, 23, 42, 0.95);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-}
-
-@media (max-width: 768px) {
-    .portfolio-item-new {
-        flex-direction: column;
-    }
-}
-
-/* Слайдер / Зображення */
-.portfolio-slider {
-    position: relative;
-    width: 300px;
-    flex-shrink: 0;
-    background: #0f172a;
-    display: flex;
-}
-
-@media (max-width: 768px) {
-    .portfolio-slider {
-        width: 100%;
-        height: 220px;
-    }
-}
-
-.portfolio-slider img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-    display: none;
-}
-
-.portfolio-slider img:first-child {
-    display: block; /* показывает первую */
-}
-
-/* Кнопки перемикання у слайдері */
-.portfolio-slider .prev,
-.portfolio-slider .next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(15, 23, 42, 0.7);
-    color: #ffffff;
-    border: none;
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 14px;
-    border-radius: 50%;
-    transition: background 0.2s;
-    z-index: 5;
-    display: none;
-}
-
-.portfolio-slider .prev:hover,
-.portfolio-slider .next:hover {
-    background: rgba(59, 130, 246, 0.9);
-}
-
-.portfolio-slider .prev { left: 8px; }
-.portfolio-slider .next { right: 8px; }
-
-/* Інформація про проєкт — Збільшені розміри шрифтів */
-.portfolio-info {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.portfolio-info h3 {
-    font-size: 20px; /* Збільшено назву проєкту */
-    font-weight: 700;
-    color: #ff7b02;
-    margin-bottom: 6px;
-}
-
-.portfolio-info .year {
-    display: inline-block;
-    font-size: 13.5px; /* Збільшено рік/статус */
-    color: #cbd5e1;
-    background: rgba(255, 255, 255, 0.08);
-    padding: 3px 10px;
-    border-radius: 4px;
-    margin-bottom: 12px;
-    width: fit-content;
-}
-
-.portfolio-info p {
-    font-size: 14.5px; /* Збільшено основний текст опису */
-    color: #e2e8f0;    /* Зроблено світлішим для кращої читабельності */
-    line-height: 1.6;
-    margin-bottom: 18px;
-}
-
-/* Приховуємо зайві глобальні елементи */
-.portfolio-prev,
-.portfolio-next,
-.portfolio-note {
-    display: none;
-}
-
-.resume-footer {
-    text-align: center;
-    padding: 15px 20px;
-    margin-top: 30px;
-    background: rgba(0, 123, 255, 0.15);
-    color: #fff;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    backdrop-filter: blur(8px);
-    font-size: 14px;
-}
-
-.resume-footer strong {
-    color: #ff7b02;
-}
-
-/* --- ПАНЕЛЬ КЕРУВАННЯ (НАЗАД ТА МОВИ) --- */
 .portfolio-top-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 5px;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 12px 20px 0;
     position: relative;
     z-index: 1;
 }
 
-/* Кнопка назад (зробили крупнішою) */
 .back-btn {
     display: inline-flex;
     align-items: center;
@@ -225,17 +53,15 @@ h2 {
     color: #ff7b02;
 }
 
-/* Перемикач мов */
 .lang-switcher {
     display: flex;
-    gap: 10px;
+    gap: 8px;
     background: rgba(15, 23, 42, 0.7);
     padding: 6px 10px;
     border-radius: 0 0 8px 8px;
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Посилання-опції мов (збільшений шрифт, щоб було добре помітно) */
 .lang-option {
     font-size: 14px;
     font-weight: 700;
@@ -251,17 +77,260 @@ h2 {
     background: rgba(255, 255, 255, 0.05);
 }
 
-/* Активна мова (Українська за замовчуванням — колір #ff7b02) */
 .lang-option.active {
     color: #ffffff;
     background-color: #ff7b02;
 }
 
-.btn {
-    display: inline-flex; /* краще для вирівнювання іконки/тексту */
+#portfolio-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 16px 20px 28px;
+    position: relative;
+    z-index: 1;
+}
+
+#portfolio-container > h2 {
+    font-size: 28px;
+    color: #f1f5f9;
+    margin: 8px 0 18px;
+    text-align: center;
+}
+
+.portfolio-note {
+    display: none;
+}
+
+.portfolio-note-visible {
+    display: block;
+    background: rgba(15, 23, 42, 0.7);
+    border-left: 4px solid #ff7b02;
+    border-radius: 0 8px 8px 0;
+    padding: 14px 18px;
+    margin: 0 auto 24px;
+    max-width: 1120px;
+}
+
+.portfolio-note-visible p {
+    font-size: 14.5px;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.portfolio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.portfolio-item-new {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 1fr);
+    align-items: start;
+    gap: 24px;
+    background: rgba(15, 23, 42, 0.85);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-item-new:hover {
+    background: rgba(15, 23, 42, 0.95);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Media column: big stage + thumbs */
+.portfolio-slider {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.portfolio-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: #0b1220;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.portfolio-stage > a {
+    position: absolute;
+    inset: 0;
+    display: none;
+}
+
+.portfolio-stage > a.is-active {
+    display: block;
+}
+
+.portfolio-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: #0b1220;
+}
+
+.portfolio-thumbs {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 4px 2px 8px;
+    scrollbar-width: thin;
+    scrollbar-color: #ff7b02 transparent;
+}
+
+.portfolio-thumbs::-webkit-scrollbar {
+    height: 6px;
+}
+
+.portfolio-thumbs::-webkit-scrollbar-thumb {
+    background: rgba(255, 123, 2, 0.7);
+    border-radius: 999px;
+}
+
+.portfolio-thumb {
+    appearance: none;
+    flex: 0 0 auto;
+    width: 120px;
+    height: 76px;
+    padding: 0;
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #0b1220;
+    cursor: pointer;
+    opacity: 0.78;
+    transition: opacity 0.2s, border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.portfolio-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    pointer-events: none;
+}
+
+.portfolio-thumb:hover {
+    opacity: 1;
+    transform: translateY(-1px);
+}
+
+.portfolio-thumb.active {
+    opacity: 1;
+    border-color: #ff7b02;
+    box-shadow: 0 0 0 1px rgba(255, 123, 2, 0.35);
+}
+
+.portfolio-stage .prev,
+.portfolio-stage .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(15, 23, 42, 0.75);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    width: 36px;
+    height: 36px;
+    display: none;
     align-items: center;
     justify-content: center;
-    width: fit-content; /* ОСЬ ЩО ЗУПИНИТЬ РОЗТЯГУВАННЯ НА ВСЮ ШИРИНУ */
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 50%;
+    transition: background 0.2s;
+    z-index: 5;
+}
+
+.portfolio-stage:hover .prev,
+.portfolio-stage:hover .next,
+.portfolio-stage:focus-within .prev,
+.portfolio-stage:focus-within .next {
+    display: flex;
+}
+
+.portfolio-stage .prev:hover,
+.portfolio-stage .next:hover {
+    background: rgba(255, 123, 2, 0.9);
+}
+
+.portfolio-stage .prev { left: 10px; }
+.portfolio-stage .next { right: 10px; }
+
+.portfolio-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-info h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ff7b02;
+    margin-bottom: 8px;
+}
+
+.portfolio-info .year {
+    display: inline-block;
+    font-size: 13.5px;
+    color: #cbd5e1;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    width: fit-content;
+}
+
+.portfolio-info p {
+    font-size: 15px;
+    color: #e2e8f0;
+    line-height: 1.65;
+    margin-bottom: 18px;
+}
+
+.portfolio-prev,
+.portfolio-next {
+    display: none;
+}
+
+.resume-footer {
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: 30px;
+    width: 100%;
+    background: rgba(0, 123, 255, 0.15);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    font-size: 14px;
+    position: relative;
+    z-index: 1;
+}
+
+.resume-footer p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.resume-footer strong {
+    color: #ff7b02;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
     padding: 8px 18px;
     background: #0351b0;
     color: #fff;
@@ -276,10 +345,9 @@ h2 {
     background: #023a80;
 }
 
-/* --- СТИЛЬ ДЛЯ НЕАКТИВНОЇ КНОПКИ --- */
 .btn.disabled-link {
     display: inline-flex;
-    width: fit-content; /* те ж саме для неактивної */
+    width: fit-content;
     background-color: #ccc;
     color: #666;
     padding: 8px 14px;
@@ -287,7 +355,6 @@ h2 {
     cursor: not-allowed;
     text-decoration: none;
     font-weight: 500;
-    transition: background-color 0.2s, color 0.2s;
 }
 
 .btn.disabled-link:hover {
@@ -301,10 +368,10 @@ h2 {
     width: 80px;
     height: 5px;
     background: radial-gradient(
-            circle,
-            rgba(255, 255, 255, 1) 0%,
-            rgba(255, 255, 255, .7) 40%,
-            rgba(255, 255, 255, 0) 100%
+        circle,
+        rgba(255, 255, 255, 1) 0%,
+        rgba(255, 255, 255, 0.7) 40%,
+        rgba(255, 255, 255, 0) 100%
     );
     filter: blur(1px);
     z-index: 10;
@@ -323,4 +390,46 @@ h2 {
 
 .btn:hover::before {
     opacity: 1;
+}
+
+@media (max-width: 960px) {
+    .portfolio-item-new {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .portfolio-thumb {
+        width: 100px;
+        height: 64px;
+    }
+}
+
+@media (max-width: 560px) {
+    .portfolio-top-bar,
+    #portfolio-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    #portfolio-container > h2 {
+        font-size: 22px;
+    }
+
+    .portfolio-stage {
+        aspect-ratio: 16 / 11;
+    }
+
+    .portfolio-thumb {
+        width: 84px;
+        height: 56px;
+    }
+
+    .portfolio-info h3 {
+        font-size: 18px;
+    }
+
+    .portfolio-info p {
+        font-size: 14px;
+    }
 }
