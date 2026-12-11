@@ -103,6 +103,14 @@ ul {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
+.skills-studio span {
+    background: #c45f00;
+}
+
+.skills-studio span:hover {
+    background: #a34f00;
+}
+
 ul.experience {
     list-style: none;
     padding: 0;
@@ -143,8 +151,22 @@ ul.experience li ol {
 
 ul.experience li ul li,
 ul.experience li ol li {
-    margin-bottom: 5px;
+    margin-bottom: 12px;
     clear: both;
+    overflow: hidden; /* clearfix for float:right screenshot links */
+    padding-bottom: 6px;
+}
+
+ul.experience li ul li::after,
+ul.experience li ol li::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+ul.experience .job-block ul > li a[href^="#"],
+ul.experience .job-block ul > li a[style*="float"] {
+    margin: 4px 0 10px 12px;
 }
 
 ul.experience li a {
@@ -165,16 +187,18 @@ ul.experience li strong + br {
 /* Шапка з слайдером */
 .header-top {
     display: flex;
-    gap: 20px;
-    align-items: flex-start;
-    margin-bottom: 20px;
+    gap: 24px;
+    align-items: stretch;
+    margin-bottom: 0;
 }
 
 /* Слайдер */
 .slider {
     position: relative;
-    width: 350px;
-    height: 225px;
+    width: 420px;
+    flex: 0 0 420px;
+    min-height: 260px;
+    height: auto;
     overflow: hidden;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
@@ -201,7 +225,7 @@ ul.experience li strong + br {
 .slider button.prev,
 .slider button.next {
     position: absolute;
-    bottom: -25px;
+    top: 50%;
     transform: translateY(-50%);
     background-color: rgba(0, 0, 0, 0.5);
     color: #fff;
@@ -214,11 +238,11 @@ ul.experience li strong + br {
 }
 
 .slider button.prev {
-    left: 0;
+    left: 8px;
 }
 
 .slider button.next {
-    right: 0;
+    right: 8px;
 }
 
 .slider button:hover {
@@ -227,6 +251,16 @@ ul.experience li strong + br {
 
 .header-info {
     flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    text-align: center;
+}
+
+.header-info-main {
+    min-width: 0;
 }
 
 .header-info h1 {
@@ -234,8 +268,9 @@ ul.experience li strong + br {
 }
 
 .header-info .contact {
-    font-size: 14px;
-    line-height: 1.4;
+    font-size: 17px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
 }
 
 .about-me-container {
@@ -310,13 +345,32 @@ ul.experience li strong + br {
 
 .resume-header {
     text-align: center;
-    padding: 20px 15px 5px 15px;
-    margin-bottom: 30px;
+    padding: 20px 15px 16px 15px;
+    margin-bottom: 24px;
     background: rgba(0, 123, 255, 0.2);
     color: #fff;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     backdrop-filter: blur(10px);
+}
+
+.header-toolbar {
+    margin-top: 4px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.header-toolbar-divider {
+    height: 1px;
+    margin: 10px 0;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.35) 15%,
+        rgba(255, 123, 2, 0.55) 50%,
+        rgba(255, 255, 255, 0.35) 85%,
+        transparent 100%
+    );
 }
 
 .resume-header h1 {
@@ -326,10 +380,11 @@ ul.experience li strong + br {
 }
 
 .resume-header .contact {
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.5;
     border-top: 2px solid white;
     padding-top: 10px;
+    text-align: center;
 }
 
 .resume-header .contact a {
@@ -354,24 +409,27 @@ ul.experience li strong + br {
 
 
 .tabs-container {
-    margin-top: 25px;
+    margin-top: 0;
 }
 
 .tabs {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
 }
 
 .tab {
-    padding: 10px 25px;
+    padding: 8px 12px;
     border-radius: 8px;
     background: white;
     cursor: pointer;
     font-weight: 600;
     color: black;
     transition: all 0.3s;
-    width: 100px;
+    width: auto;
+    min-width: 0;
+    text-align: center;
+    font-size: 13px;
 }
 
 .tab:hover {
@@ -741,16 +799,35 @@ ul.experience li strong + br {
 
 
 .download-section {
-    text-align: center;
-    margin-top: -10px;
-    margin-bottom: 20px;
+    text-align: left;
+    margin: 0;
 }
 
-.download-buttons {
-    display: flex;
+.download-buttons,
+.portfolio-version {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.portfolio-version {
+    margin-top: 8px;
+}
+
+.download-buttons > div,
+.portfolio-version > .btn,
+.header-toolbar .btn {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header-toolbar .btn {
+    padding: 8px 12px;
+    font-size: 13px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
 }
 
 .btn.pdf {
@@ -770,9 +847,8 @@ ul.experience li strong + br {
 }
 
 #scrambleCanvas{
-    padding-left: 15px;
-    margin-top: -10px;
-    margin-bottom: -10px;
+    padding-left: 0;
+    margin: -6px auto;
 }
 
 ul.experience .job-block b{

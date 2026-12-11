@@ -66,11 +66,13 @@
                 return;
             }
 
+            const isStudio = skills.classList.contains('skills-studio');
+
             const category = document.createElement('div');
-            category.className = 'skill-category';
+            category.className = isStudio ? 'skill-category skill-category-studio' : 'skill-category';
 
             const groupTitle = document.createElement('h4');
-            groupTitle.className = 'skill-group-title';
+            groupTitle.className = isStudio ? 'skill-group-title skill-group-title-studio' : 'skill-group-title';
             groupTitle.textContent = heading.textContent.trim();
             category.appendChild(groupTitle);
 
@@ -79,7 +81,7 @@
 
             skills.querySelectorAll(':scope > span').forEach((skill) => {
                 const tag = document.createElement('span');
-                tag.className = 'tag';
+                tag.className = isStudio ? 'tag tag-studio' : 'tag';
                 tag.textContent = skill.textContent.trim();
 
                 if (skill.getAttribute('title')) {

@@ -8,12 +8,39 @@
 
     .slider {
         width: 100%;
-        max-width: 320px;
-        height: 180px;
+        max-width: 100%;
+        flex: 1 1 auto;
+        height: 220px;
+    }
+
+    .header-toolbar {
+        margin-top: 4px;
+        padding-top: 12px;
+    }
+
+    .download-buttons,
+    .portfolio-version {
+        gap: 8px;
+    }
+
+    .download-section .btn {
+        font-size: 13px;
+        padding: 8px 12px;
     }
 
     .header-info {
         text-align: center;
+        width: 100%;
+    }
+
+    .download-section {
+        text-align: center;
+    }
+
+    .tabs,
+    .download-buttons,
+    .portfolio-version {
+        grid-template-columns: 1fr;
     }
 
     .header-info h1 {

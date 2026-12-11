@@ -9,6 +9,7 @@ $(document).ready(function() {
     };
 
     const screenshotHashes = {
+        'portfolio-tanks-1': { group: 'portfolio-tanks', index: 0 },
         'portfolio-igaming-1': { group: 'portfolio-igaming', index: 0 },
         'portfolio-rank-1': { group: 'portfolio-rank', index: 0 },
         'portfolio-istok-1': { group: 'portfolio-istok', index: 0 },
@@ -35,12 +36,12 @@ $(document).ready(function() {
     function initTooltips() {
         destroyTooltips();
 
-        document.querySelectorAll('.download-buttons a[title], .skills span[title]').forEach((el) => {
+        document.querySelectorAll('.download-section a[title], .skills span[title]').forEach((el) => {
             el.dataset.tooltip = el.getAttribute('title');
             el.removeAttribute('title');
         });
 
-        tippyInstances = tippy('.download-buttons a, .skills span', {
+        tippyInstances = tippy('.download-section a[data-tooltip], .skills span', {
             content(reference) {
                 return reference.dataset.tooltip;
             },
@@ -120,9 +121,16 @@ $(document).ready(function() {
 
             destroyTooltips();
             $area.empty();
+            $('#header-actions').empty();
 
             chunks.forEach((html, index) => {
                 const file = files[index];
+
+                if (file === 'download.html') {
+                    $('#header-actions').html(html);
+                    return;
+                }
+
                 const $block = $('<div class="block"></div>');
                 $block.html(html);
 
