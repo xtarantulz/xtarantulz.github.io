@@ -1,13 +1,16 @@
-
-<!doctype html>
+﻿<!doctype html>
 <html lang="uk">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#030303">
     <meta name="author" content="xCanvaz">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Pixel Tanks">
 
-    <meta name="description" content="Pixel Tanks 8bit - піксельна танкова аркада з випадковою генерацією рівнів, динамічними боями, бонусами та ретроатмосферою. Грайте безпосередньо у браузері.">
+    <meta name="description" content="Pixel Tanks 8bit - піксельна танкова аркада з випадковою генерацією рівнів, динамічними боями, бонусами та ретроатмосферою. Грайте безпосередньо у браузері або встановіть гру як застосунок.">
     <meta name="keywords" content="Pixel Tanks 8bit, піксельна гра, танкова аркада, браузерна гра, ретро гра, HTML5 Canvas, xCanvaz">
     <meta name="robots" content="index, follow">
 
@@ -17,39 +20,32 @@
     <meta property="og:title" content="Pixel Tanks 8bit - Піксельна танкова аркада">
     <meta property="og:description" content="Керуйте власним танком, долайте ворогів, отримуйте бонуси та проходьте рівні з випадковою генерацією мап. Динамічна піксельна аркада з ретроатмосферою від xCanvaz.">
     <meta property="og:url" content="./">
-    <meta property="og:image" content="./pwa/icons/icon192.png">
+    <meta property="og:image" content="./assets/icons/icon192.png">
     <meta property="og:image:alt" content="Pixel Tanks 8bit - піксельна танкова аркада від xCanvaz">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Pixel Tanks 8bit - Піксельна танкова аркада">
     <meta name="twitter:description" content="Керуйте танком, долайте ворогів та відкривайте нові рівні у піксельній аркаді Pixel Tanks 8bit.">
-    <meta name="twitter:image" content="./pwa/icons/icon192.png">
+    <meta name="twitter:image" content="./assets/icons/icon512.png">
 
     <title>Pixel Tanks 8bit - Піксельна танкова аркада | xCanvaz</title>
 
-    <link rel="manifest" href="./pwa/manifest.json">
-    <link rel="icon" type="image/png" sizes="192x192" href="./pwa/icons/icon192.png">
-    <link rel="apple-touch-icon" href="./pwa/icons/icon512.png">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon192.png">
+    <link rel="apple-touch-icon" href="./assets/icons/icon512.png">
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Styles -->
     <link rel="stylesheet" href="../../assets/css/layout.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/game-layout.css">
-    <link rel="stylesheet" href="css/gamepad.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="pwa/pwa.css">
+    <link rel="stylesheet" href="css/extension.css">
 </head>
-
 <body>
 
 <div id="siteHeader"></div>
 
-<div class="extension-promo">
+<div class="extension-promo" data-preview-hide>
     <a
             class="extension-install"
             href="https://chromewebstore.google.com/detail/pixel-tanks-8bit/kffhijhpfnekebilkkfnehjbjmeoljab?utm_source=github&utm_medium=website&utm_campaign=extension_install&utm_content=header_button"
@@ -62,12 +58,12 @@
     </a>
 </div>
 
-<div id="game-root"></div>
+<div id="game-root" data-preview-content></div>
 
 <div id="siteFooter"></div>
 
 <script src="../../assets/js/layout.js"></script>
-<script type="module" src="script.js"></script>
+<script defer src="./main.js"></script>
 
 </body>
 </html>
