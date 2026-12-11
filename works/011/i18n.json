@@ -1,0 +1,44 @@
+{
+  "uk": {
+    "title": "Zoom-сфера на Canvas | xCanvaz Studio",
+    "description": "Інтерактивна 3D-сфера з точок на HTML5 Canvas: зум коліщатком, обертання мишкою. Експеримент xCanvaz Studio.",
+    "keywords": "zoom сфера, Canvas, 3D, JavaScript, HTML5, particles, interactive, xCanvaz Studio",
+    "ogTitle": "Zoom-сфера — Canvas демо",
+    "ogDescription": "Сфера з точок: зумуй, крути, дивись перспективу на чистому Canvas.",
+    "ogImageAlt": "Інтерактивна zoom-сфера на Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "3D Math", "Interactive"],
+    "headingHtml": "Zoom-<span>сфера.</span>",
+    "lead": "Тягни мишкою, щоб пересувати. Коліщатко або pinch — збільшити / зменшити. Shift+drag — обертати.",
+    "hint": "Drag move · Wheel zoom · Shift rotate",
+    "reset": "Скинути камеру"
+  },
+  "ru": {
+    "title": "Zoom-сфера на Canvas | xCanvaz Studio",
+    "description": "Интерактивная 3D-сфера из точек на HTML5 Canvas: зум колёсиком, вращение мышью. Эксперимент xCanvaz Studio.",
+    "keywords": "zoom сфера, Canvas, 3D, JavaScript, HTML5, particles, interactive, xCanvaz Studio",
+    "ogTitle": "Zoom-сфера — Canvas демо",
+    "ogDescription": "Сфера из точек: зумируй, крути, смотри перспективу на чистом Canvas.",
+    "ogImageAlt": "Интерактивная zoom-сфера на Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "3D Math", "Interactive"],
+    "headingHtml": "Zoom-<span>сфера.</span>",
+    "lead": "Тяни мышью, чтобы двигать. Колёсико или pinch — увеличить / уменьшить. Shift+drag — вращать.",
+    "hint": "Drag move · Wheel zoom · Shift rotate",
+    "reset": "Сбросить камеру"
+  },
+  "en": {
+    "title": "Zoom Sphere on Canvas | xCanvaz Studio",
+    "description": "Interactive 3D point sphere on HTML5 Canvas: wheel zoom, drag rotate. An experiment by xCanvaz Studio.",
+    "keywords": "zoom sphere, Canvas, 3D, JavaScript, HTML5, particles, interactive, xCanvaz Studio",
+    "ogTitle": "Zoom Sphere — Canvas demo",
+    "ogDescription": "A point sphere you can zoom and rotate on pure Canvas.",
+    "ogImageAlt": "Interactive zoom sphere on Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "3D Math", "Interactive"],
+    "headingHtml": "Zoom <span>sphere.</span>",
+    "lead": "Drag to move. Scroll or pinch to zoom in/out. Shift+drag to rotate.",
+    "hint": "Drag move · Wheel zoom · Shift rotate",
+    "reset": "Reset camera"
+  }
+}
