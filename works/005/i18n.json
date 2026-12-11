@@ -1,19 +1,37 @@
 {
   "uk": {
-    "title": "Анімація логотипа | Canvas",
-    "description": "Анімація логотипа за допомогою Canvas та частинок.",
+    "title": "Анімація логотипа частинками | xCanvaz Studio",
+    "description": "Логотип розпадається на частинки й збирається знову на HTML5 Canvas. Particle-анімація від xCanvaz Studio: JavaScript, Canvas, Base64.",
+    "keywords": "анімація логотипа, particles, Canvas, HTML5, JavaScript, Base64, logo animation, xCanvaz Studio",
+    "ogTitle": "Магія частинок — анімація логотипа",
+    "ogDescription": "Canvas particle-анімація логотипа: розліт і збір частинок. HTML5 + JavaScript.",
+    "ogImageAlt": "Particle-анімація логотипа",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Base64"],
     "headingHtml": "Магія <span>частинок.</span>",
     "lead": "Логотип перетворюється на тисячі частинок, розлітається у просторі та знову збирається."
   },
   "ru": {
-    "title": "Анимация логотипа | Canvas",
-    "description": "Анимация логотипа с помощью Canvas и частиц.",
+    "title": "Анимация логотипа частицами | xCanvaz Studio",
+    "description": "Логотип распадается на частицы и собирается снова на HTML5 Canvas. Particle-анимация от xCanvaz Studio: JavaScript, Canvas, Base64.",
+    "keywords": "анимация логотипа, particles, Canvas, HTML5, JavaScript, Base64, logo animation, xCanvaz Studio",
+    "ogTitle": "Магия частиц — анимация логотипа",
+    "ogDescription": "Canvas particle-анимация логотипа: разлёт и сбор частиц. HTML5 + JavaScript.",
+    "ogImageAlt": "Particle-анимация логотипа",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Base64"],
     "headingHtml": "Магия <span>частиц.</span>",
     "lead": "Логотип превращается в тысячи частиц, разлетается в пространстве и снова собирается."
   },
   "en": {
-    "title": "Logo Animation | Canvas",
-    "description": "Logo animation with Canvas and particles.",
+    "title": "Logo Particle Animation | xCanvaz Studio",
+    "description": "A logo breaks into particles and reassembles on HTML5 Canvas. Particle animation by xCanvaz Studio: JavaScript, Canvas, Base64.",
+    "keywords": "logo animation, particles, Canvas, HTML5, JavaScript, Base64, xCanvaz Studio",
+    "ogTitle": "Particle magic — logo animation",
+    "ogDescription": "Canvas particle logo animation: scatter and rebuild. HTML5 + JavaScript.",
+    "ogImageAlt": "Logo particle animation",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Base64"],
     "headingHtml": "Particle <span>magic.</span>",
     "lead": "The logo turns into thousands of particles, scatters through space, and reassembles."
   }

@@ -39,18 +39,24 @@ body {
 }
 
 .back-btn {
+    position: relative;
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 123, 2, 0.35);
+    border-radius: 8px;
     color: #e2e8f0;
     text-decoration: none;
     font-size: 15px;
     font-weight: 600;
-    transition: color 0.2s ease;
+    --snake: #ff9638;
+    transition: color 0.2s ease, background 0.2s ease;
 }
 
 .back-btn:hover {
     color: #ff7b02;
+    background: rgba(255, 123, 2, 0.08);
 }
 
 .lang-switcher {
@@ -63,13 +69,16 @@ body {
 }
 
 .lang-option {
+    position: relative;
     font-size: 14px;
     font-weight: 700;
     color: #94a3b8;
     text-decoration: none;
     padding: 4px 10px;
+    border: 1px solid transparent;
     border-radius: 6px;
-    transition: all 0.2s ease;
+    --snake: #ff9638;
+    transition: color 0.2s ease, background 0.2s ease;
 }
 
 .lang-option:hover {
@@ -80,6 +89,7 @@ body {
 .lang-option.active {
     color: #ffffff;
     background-color: #ff7b02;
+    --snake: #17121f;
 }
 
 #portfolio-container {
@@ -437,6 +447,7 @@ body {
 .back-to-top:hover {
     background: #ff7b02;
     color: #17121f;
+    --snake: #17121f;
 }
 
 .back-to-top-icon {
@@ -453,6 +464,19 @@ body {
     }
 }
 
+@property --snake-angle {
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
+}
+
+.btn,
+.back-btn,
+.lang-option,
+.back-to-top {
+    --snake-angle: 0deg;
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -463,9 +487,10 @@ body {
     color: #fff;
     text-decoration: none;
     border-radius: 6px;
-    transition: all 0.3s;
+    transition: background 0.3s, color 0.3s;
     position: relative;
     overflow: hidden;
+    --snake: #ffffff;
 }
 
 .btn:hover {
@@ -489,34 +514,74 @@ body {
     color: #444;
 }
 
-.btn::before {
-    content: '';
-    position: absolute;
-    width: 80px;
-    height: 5px;
-    background: radial-gradient(
-        circle,
-        rgba(255, 255, 255, 1) 0%,
-        rgba(255, 255, 255, 0.7) 40%,
-        rgba(255, 255, 255, 0) 100%
-    );
-    filter: blur(1px);
-    z-index: 10;
-    pointer-events: none;
-    offset-path: inset(0 round 6px);
-    offset-distance: 0;
-    animation: runBorderButton 2s linear infinite;
-    opacity: 0;
+.back-to-top {
+    --snake: #ffd7a8;
 }
 
-@keyframes runBorderButton {
+.btn::after,
+.back-btn::after,
+.lang-option::after,
+.back-to-top::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: conic-gradient(
+        from var(--snake-angle),
+        transparent 0deg,
+        transparent 250deg,
+        color-mix(in srgb, var(--snake) 35%, transparent) 290deg,
+        var(--snake) 318deg,
+        #fff6 338deg,
+        transparent 360deg
+    );
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.btn:hover::after,
+.btn:focus-visible::after,
+.back-btn:hover::after,
+.back-btn:focus-visible::after,
+.lang-option:hover::after,
+.lang-option:focus-visible::after,
+.back-to-top:hover::after,
+.back-to-top:focus-visible::after {
+    opacity: 1;
+    animation: snake-run 1.15s linear infinite;
+}
+
+.btn.disabled-link:hover::after,
+.btn.disabled-link:focus-visible::after {
+    opacity: 0;
+    animation: none;
+}
+
+@keyframes snake-run {
     to {
-        offset-distance: 100%;
+        --snake-angle: 360deg;
     }
 }
 
-.btn:hover::before {
-    opacity: 1;
+@media (prefers-reduced-motion: reduce) {
+    .btn::after,
+    .back-btn::after,
+    .lang-option::after,
+    .back-to-top::after {
+        animation: none !important;
+        opacity: 0 !important;
+    }
 }
 
 @media (max-width: 960px) {

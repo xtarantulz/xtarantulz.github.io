@@ -1,23 +1,41 @@
 {
   "uk": {
-    "title": "Pixel Tanks 8bit - Піксельна танкова аркада | xCanvaz",
-    "description": "Pixel Tanks 8bit - піксельна танкова аркада з випадковою генерацією рівнів, динамічними боями, бонусами та ретроатмосферою. Грайте безпосередньо у браузері або встановіть гру як застосунок.",
-    "ogTitle": "Pixel Tanks 8bit - Піксельна танкова аркада",
-    "ogDescription": "Керуйте власним танком, долайте ворогів, отримуйте бонуси та проходьте рівні з випадковою генерацією мап. Динамічна піксельна аркада з ретроатмосферою від xCanvaz.",
+    "title": "Pixel Tanks 8bit — піксельна танкова аркада | xCanvaz Studio",
+    "description": "Pixel Tanks 8bit від xCanvaz Studio: браузерна піксельна танкова аркада на HTML5 Canvas. Випадкові рівні, бої, бонуси, PWA та Chrome-розширення.",
+    "keywords": "Pixel Tanks 8bit, танкова аркада, піксельна гра, HTML5 Canvas, JavaScript, PWA, Chrome extension, browser game, xCanvaz Studio",
+    "ogTitle": "Pixel Tanks 8bit — піксельна аркада",
+    "ogDescription": "Керуй танком, знищуй ворогів і проходь випадкові мапи. HTML5 Canvas гра від xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Pixel Tanks 8bit — піксельна танкова аркада",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PWA", "Game", "8-bit"],
     "extension": "ВСТАНОВИТИ РОЗШИРЕННЯ ТАНЧИКІВ"
   },
   "ru": {
-    "title": "Pixel Tanks 8bit - Пиксельная танковая аркада | xCanvaz",
-    "description": "Pixel Tanks 8bit — пиксельная танковая аркада со случайной генерацией уровней, динамичными боями, бонусами и ретроатмосферой. Играйте прямо в браузере или установите игру как приложение.",
-    "ogTitle": "Pixel Tanks 8bit - Пиксельная танковая аркада",
-    "ogDescription": "Управляйте своим танком, побеждайте врагов, получайте бонусы и проходите уровни со случайной генерацией карт. Динамичная пиксельная аркада с ретроатмосферой от xCanvaz.",
+    "title": "Pixel Tanks 8bit — пиксельная танковая аркада | xCanvaz Studio",
+    "description": "Pixel Tanks 8bit от xCanvaz Studio: браузерная пиксельная танковая аркада на HTML5 Canvas. Случайные уровни, бои, бонусы, PWA и Chrome-расширение.",
+    "keywords": "Pixel Tanks 8bit, танковая аркада, пиксельная игра, HTML5 Canvas, JavaScript, PWA, Chrome extension, browser game, xCanvaz Studio",
+    "ogTitle": "Pixel Tanks 8bit — пиксельная аркада",
+    "ogDescription": "Управляй танком, уничтожай врагов и проходи случайные карты. HTML5 Canvas игра от xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Pixel Tanks 8bit — пиксельная танковая аркада",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PWA", "Game", "8-bit"],
     "extension": "УСТАНОВИТЬ РАСШИРЕНИЕ ТАНЧИКОВ"
   },
   "en": {
-    "title": "Pixel Tanks 8bit - Pixel tank arcade | xCanvaz",
-    "description": "Pixel Tanks 8bit — a pixel tank arcade with random level generation, dynamic battles, power-ups, and retro vibes. Play in the browser or install it as an app.",
-    "ogTitle": "Pixel Tanks 8bit - Pixel tank arcade",
-    "ogDescription": "Drive your tank, defeat enemies, grab power-ups, and clear randomly generated maps. A dynamic pixel arcade with retro atmosphere from xCanvaz.",
+    "title": "Pixel Tanks 8bit — pixel tank arcade | xCanvaz Studio",
+    "description": "Pixel Tanks 8bit by xCanvaz Studio: a browser pixel tank arcade on HTML5 Canvas. Random levels, battles, power-ups, PWA, and a Chrome extension.",
+    "keywords": "Pixel Tanks 8bit, tank arcade, pixel game, HTML5 Canvas, JavaScript, PWA, Chrome extension, browser game, xCanvaz Studio",
+    "ogTitle": "Pixel Tanks 8bit — pixel arcade",
+    "ogDescription": "Drive your tank, defeat enemies, and clear random maps. An HTML5 Canvas game by xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Pixel Tanks 8bit — pixel tank arcade",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PWA", "Game", "8-bit"],
     "extension": "INSTALL TANKS EXTENSION"
   }
 }

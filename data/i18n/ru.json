@@ -1,12 +1,16 @@
 {
   "meta": {
-    "title": "xCanvaz Studio — фронтенд-демонстрации",
-    "description": "xCanvaz Studio — персональная коллекция фронтенд-демонстраций, интерактивных экспериментов и веб-проектов Владимира Батракова."
+    "title": "xCanvaz Studio — Canvas-игры, фронтенд-эксперименты и веб-демо",
+    "description": "xCanvaz Studio Владимира Батракова: браузерные игры, интерактивные Canvas/WebGL эксперименты, анимации и фронтенд-демо. HTML5, JavaScript, Three.js, PWA.",
+    "keywords": "xCanvaz Studio, фронтенд студия, Canvas игры, HTML5, JavaScript, CSS, WebGL, Three.js, PWA, браузерные игры, интерактивные эксперименты, анимации, particle effects, Volodymyr Batrakov, xTaRaNTuLz",
+    "ogTitle": "xCanvaz Studio — игры и фронтенд-эксперименты",
+    "ogDescription": "Студия интерактивных веб-работ: пиксельные игры, Canvas-анимации, 3D на Three.js и живые демо фронтенд-технологий.",
+    "ogImageAlt": "xCanvaz Studio — каталог фронтенд-демонстраций",
+    "schemaType": "WebSite",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "WebGL", "Three.js", "PWA"]
   },
   "brand": {
-    "ariaHome": "xCanvaz — главная",
-    "authorPrefix": "от",
-    "authorAria": "Моё резюме"
+    "ariaHome": "xCanvaz.Studio — главная"
   },
   "header": {
     "donate": "Поддержать студию",
@@ -19,7 +23,8 @@
     "label": "ОТКРЫТ К УДАЛЁННОМУ СОТРУДНИЧЕСТВУ",
     "titleBefore": "Давайте создадим что-то ",
     "titleAccent": "крутое.",
-    "resume": "Моё резюме"
+    "resume": "Моё резюме",
+    "resumeAria": "Моё резюме — xTaRaNTuLz"
   },
   "donateStrip": {
     "aria": "Поддержать студию",

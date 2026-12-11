@@ -30,7 +30,19 @@
         });
     }
 
+    async function ensureSeo() {
+        if (window.XCanvazSEO) return window.XCanvazSEO;
+        try {
+            await loadScript(new URL('seo.js', scriptUrl).href);
+        } catch (error) {
+            console.error('seo load failed:', error);
+        }
+        return window.XCanvazSEO || null;
+    }
+
     async function ensureI18n() {
+        await ensureSeo();
+
         if (window.XCanvazI18n) {
             return window.XCanvazI18n;
         }

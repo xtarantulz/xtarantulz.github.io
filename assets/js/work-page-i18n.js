@@ -87,34 +87,66 @@
       });
     });
 
-    if (typeof pageDict.title === 'string') {
-      document.title = pageDict.title;
-    }
+    const lang = getLang();
+    document.documentElement.lang = lang;
 
-    if (typeof pageDict.description === 'string') {
-      let meta = document.querySelector('meta[name="description"]');
-      if (!meta) {
-        meta = document.createElement('meta');
-        meta.setAttribute('name', 'description');
-        document.head.appendChild(meta);
+    if (global.XCanvazSEO) {
+      global.XCanvazSEO.apply({
+        lang: lang,
+        title: pageDict.title,
+        description: pageDict.description,
+        keywords: pageDict.keywords,
+        ogTitle: pageDict.ogTitle || pageDict.title,
+        ogDescription: pageDict.ogDescription || pageDict.description,
+        ogImage: pageDict.ogImage,
+        ogImageAlt: pageDict.ogImageAlt || pageDict.title,
+        type: pageDict.ogType || 'website',
+        schemaType: pageDict.schemaType || 'CreativeWork',
+        tech: pageDict.tech || [],
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': pageDict.schemaType || 'CreativeWork',
+          name: pageDict.title,
+          description: pageDict.description,
+          keywords: pageDict.keywords,
+          inLanguage: lang,
+          url: global.XCanvazSEO.langUrl(lang),
+          isPartOf: {
+            '@type': 'WebSite',
+            name: 'xCanvaz Studio',
+            url: global.XCanvazSEO.SITE_URL + '/'
+          },
+          author: {
+            '@type': 'Person',
+            name: 'Volodymyr Batrakov',
+            alternateName: 'xTaRaNTuLz',
+            url: global.XCanvazSEO.SITE_URL + '/resume/'
+          },
+          creator: {
+            '@type': 'Organization',
+            name: 'xCanvaz Studio',
+            url: global.XCanvazSEO.SITE_URL + '/'
+          },
+          about: (pageDict.tech || []).map((name) => ({
+            '@type': 'Thing',
+            name: name
+          }))
+        }
+      });
+    } else {
+      if (typeof pageDict.title === 'string') {
+        document.title = pageDict.title;
       }
-      meta.setAttribute('content', pageDict.description);
+      if (typeof pageDict.description === 'string') {
+        let meta = document.querySelector('meta[name="description"]');
+        if (!meta) {
+          meta = document.createElement('meta');
+          meta.setAttribute('name', 'description');
+          document.head.appendChild(meta);
+        }
+        meta.setAttribute('content', pageDict.description);
+      }
     }
-
-    const metaMap = [
-      ['ogTitle', 'meta[property="og:title"]'],
-      ['ogDescription', 'meta[property="og:description"]'],
-      ['ogTitle', 'meta[name="twitter:title"]'],
-      ['ogDescription', 'meta[name="twitter:description"]']
-    ];
-
-    metaMap.forEach(([key, selector]) => {
-      if (typeof pageDict[key] !== 'string') return;
-      const el = document.querySelector(selector);
-      if (el) el.setAttribute('content', pageDict[key]);
-    });
-
-    document.documentElement.lang = getLang();
   }
 
   function notify() {
@@ -146,10 +178,38 @@
     }
   }
 
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      if (document.querySelector(`script[src="${src}"]`) && global.XCanvazSEO) {
+        resolve();
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = () => resolve();
+      script.onerror = () => reject(new Error('Failed to load ' + src));
+      document.head.appendChild(script);
+    });
+  }
+
+  async function ensureSeo() {
+    if (global.XCanvazSEO) return;
+    const ref = document.querySelector('script[src*="assets/js/work-page-i18n.js"]')
+        || document.querySelector('script[src*="assets/js/layout.js"]');
+    const base = ref ? new URL('.', ref.src) : new URL('../../assets/js/', window.location.href);
+    try {
+      await loadScript(new URL('seo.js', base).href);
+    } catch (error) {
+      console.error('seo load failed:', error);
+    }
+  }
+
   async function init() {
     if (readyPromise) return readyPromise;
 
     readyPromise = (async () => {
+      await ensureSeo();
+
       const studio = getStudio();
       if (studio) {
         await studio.init();

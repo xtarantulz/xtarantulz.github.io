@@ -1,12 +1,16 @@
 {
   "meta": {
-    "title": "xCanvaz Studio — frontend demos",
-    "description": "xCanvaz Studio — a personal collection of frontend demos, interactive experiments, and web projects by Volodymyr Batrakov."
+    "title": "xCanvaz Studio — Canvas games, frontend experiments & web demos",
+    "description": "xCanvaz Studio by Volodymyr Batrakov: browser games, interactive Canvas/WebGL experiments, animations, and frontend demos. HTML5, JavaScript, Three.js, PWA.",
+    "keywords": "xCanvaz Studio, frontend studio, Canvas games, HTML5, JavaScript, CSS, WebGL, Three.js, PWA, browser games, interactive experiments, animations, particle effects, Volodymyr Batrakov, xTaRaNTuLz",
+    "ogTitle": "xCanvaz Studio — games & frontend experiments",
+    "ogDescription": "An interactive web studio: pixel games, Canvas animations, Three.js 3D, and live frontend technology demos.",
+    "ogImageAlt": "xCanvaz Studio — frontend demos catalog",
+    "schemaType": "WebSite",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "WebGL", "Three.js", "PWA"]
   },
   "brand": {
-    "ariaHome": "xCanvaz — home",
-    "authorPrefix": "by",
-    "authorAria": "My resume"
+    "ariaHome": "xCanvaz.Studio — home"
   },
   "header": {
     "donate": "Support the studio",
@@ -19,7 +23,8 @@
     "label": "OPEN TO REMOTE COLLABORATION",
     "titleBefore": "Let's build something ",
     "titleAccent": "cool.",
-    "resume": "My resume"
+    "resume": "My resume",
+    "resumeAria": "My resume — xTaRaNTuLz"
   },
   "donateStrip": {
     "aria": "Support the studio",

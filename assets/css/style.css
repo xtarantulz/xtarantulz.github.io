@@ -119,21 +119,41 @@ a {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  gap: 13px;
-  min-height: 44px;
-  padding: 0 19px;
+  min-height: 52px;
+  padding: 8px 18px;
   border: 1px solid rgba(255, 123, 2, 0.4);
-  border-radius: 8px;
+  border-radius: 10px;
   background: rgba(255, 123, 2, 0.09);
   color: var(--accent-hover);
   font-family: 'DM Sans', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
+  text-decoration: none;
+  --snake: #ffd7a8;
   transition:
           background 0.25s ease,
           border-color 0.25s ease,
-          color 0.25s ease,
-          transform 0.25s ease;
+          color 0.25s ease;
+}
+
+.resume-banner-link-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.15;
+}
+
+.resume-banner-link-title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.resume-banner-nick {
+  color: rgba(255, 179, 111, 0.88);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
 }
 
 .donate-strip {
@@ -174,6 +194,7 @@ a {
 }
 
 .donate-strip-btn {
+  position: relative;
   flex-shrink: 0;
   min-height: 44px;
   padding: 0 18px;
@@ -185,11 +206,11 @@ a {
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  transition: 0.2s ease;
+  --snake: #7dffc9;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .donate-strip-btn:hover {
-  border-color: #26a17b;
   background: rgba(38, 161, 123, 0.28);
 }
 
@@ -206,20 +227,14 @@ a {
 }
 
 .resume-banner-link:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
+  border-color: transparent;
   background: var(--accent);
   color: #17121f;
+  --snake: #17121f;
 }
 
-.resume-banner-arrow {
-  font-size: 19px;
-  line-height: 1;
-  transition: transform 0.25s ease;
-}
-
-.resume-banner-link:hover .resume-banner-arrow {
-  transform: translate(3px, -3px);
+.resume-banner-link:hover .resume-banner-nick {
+  color: rgba(23, 18, 31, 0.78);
 }
 
 /* Каталог */
@@ -318,6 +333,7 @@ a {
 }
 
 .tag-filter {
+  position: relative;
   padding: 7px 13px;
   border: 1px solid var(--border);
   border-radius: 20px;
@@ -326,12 +342,12 @@ a {
   font-family: inherit;
   font-size: 12px;
   cursor: pointer;
-  transition: 0.2s;
+  --snake: var(--accent-hover);
+  transition: background 0.2s, color 0.2s;
 }
 
 .tag-filter:hover,
 .tag-filter.active {
-  border-color: var(--accent);
   background: rgba(255, 123, 2, 0.1);
   color: var(--accent-hover);
 }

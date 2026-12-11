@@ -838,73 +838,128 @@ ul.experience li strong + br {
     min-height: 100px;
 }
 
-.btn {
-    transition: all 0.3s;
+.btn,
+.tab,
+.back-to-top,
+.ai-screenshot-link {
+    --snake-angle: 0deg;
+    --snake: #ffffff;
+}
+
+.btn,
+.tab,
+.ai-screenshot-link {
     position: relative;
+}
+
+.btn {
+    transition: background 0.3s, color 0.3s;
     overflow: hidden;
-}
-
-.btn::before {
-    content: '';
-    position: absolute;
-    width: 80px;
-    height: 5px;
-    background: radial-gradient(
-            circle,
-            rgba(255, 255, 255, 1) 0%,
-            rgba(255, 255, 255, .7) 40%,
-            rgba(255, 255, 255, 0) 100%
-    );
-
-    filter: blur(1px);
-    z-index: 10;
-    pointer-events: none;
-    offset-path: inset(0 round 6px);
-    offset-distance: 0;
-    animation: runBorderButton 2s linear infinite;
-    opacity: 0;
-}
-
-@keyframes runBorderButton {
-    to {
-        offset-distance: 100%;
-    }
-}
-
-.btn:hover::before {
-    opacity: 1;
 }
 
 .tab {
-    transition: all 0.3s;
-    position: relative;
+    transition: background 0.3s, color 0.3s;
     overflow: hidden;
+    --snake: #ff7b02;
 }
 
-.tab::before {
+.tab:hover,
+.tab.active {
+    --snake: #17121f;
+}
+
+.btn.pdf {
+    --snake: #ffe082;
+}
+
+.btn.docx {
+    --snake: #90caf9;
+}
+
+.btn-portfolio-special {
+    --snake: #17121f;
+}
+
+.btn-frontend-special {
+    --snake: #b8fff4;
+}
+
+.back-to-top {
+    --snake: #ffd7a8;
+}
+
+.back-to-top:hover {
+    --snake: #17121f;
+}
+
+.ai-screenshot-link {
+    --snake: #90caf9;
+}
+
+.btn::after,
+.tab::after,
+.back-to-top::after,
+.ai-screenshot-link::after {
     content: '';
     position: absolute;
-    width: 80px;
-    height: 5px;
-
-    background: radial-gradient(
-            circle,
-            rgba(255, 255, 255, 1) 0%,
-            rgba(255, 255, 255, .8) 35%,
-            rgba(255, 255, 255, 0) 100%
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: conic-gradient(
+        from var(--snake-angle),
+        transparent 0deg,
+        transparent 250deg,
+        color-mix(in srgb, var(--snake) 35%, transparent) 290deg,
+        var(--snake) 318deg,
+        #fff6 338deg,
+        transparent 360deg
     );
-
-    filter: blur(1px);
-    z-index: 10;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
     pointer-events: none;
-    offset-path: inset(0 round 8px);
-    offset-distance: 0;
     opacity: 0;
-    animation: runBorderButton 2s linear infinite;
+    transition: opacity 0.2s ease;
 }
 
-.tab:not(.active):hover::before {
+.btn:hover::after,
+.btn:focus-visible::after,
+.tab:not(.active):hover::after,
+.tab:not(.active):focus-visible::after,
+.back-to-top:hover::after,
+.back-to-top:focus-visible::after,
+.ai-screenshot-link:hover::after,
+.ai-screenshot-link:focus-visible::after {
     opacity: 1;
+    animation: snake-run 1.15s linear infinite;
+}
+
+.btn.disabled-link:hover::after,
+.btn.disabled-link:focus-visible::after {
+    opacity: 0;
+    animation: none;
+}
+
+@keyframes snake-run {
+    to {
+        --snake-angle: 360deg;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn::after,
+    .tab::after,
+    .back-to-top::after,
+    .ai-screenshot-link::after {
+        animation: none !important;
+        opacity: 0 !important;
+    }
 }
 
 
@@ -990,6 +1045,12 @@ ul.experience .job-block b a:hover{
     inherits: false;
 }
 
+@property --snake-angle {
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
+}
+
 .header-top .slider {
     box-sizing: border-box;
     border: solid 5px transparent;
@@ -1071,5 +1132,4 @@ ul.experience .job-block b a:hover{
     border-color: #1a73e8;
     color: #fff !important;
     box-shadow: 0 0 12px rgba(26, 115, 232, 0.35);
-    transform: translateY(-2px);
 }

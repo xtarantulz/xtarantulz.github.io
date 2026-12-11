@@ -129,19 +129,59 @@
 
     document.documentElement.lang = currentLang;
 
-    if (dictionary.meta && dictionary.meta.title) {
-      document.title = dictionary.meta.title;
+    const meta = dictionary.meta || {};
+    if (global.XCanvazSEO) {
+      global.XCanvazSEO.apply({
+        lang: currentLang,
+        title: meta.title,
+        description: meta.description,
+        keywords: meta.keywords,
+        ogTitle: meta.ogTitle || meta.title,
+        ogDescription: meta.ogDescription || meta.description,
+        ogImageAlt: meta.ogImageAlt,
+        type: 'website',
+        schemaType: meta.schemaType || 'WebSite',
+        tech: meta.tech || [],
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'xCanvaz Studio',
+          alternateName: 'xCanvaz',
+          url: global.XCanvazSEO.SITE_URL + '/',
+          description: meta.description,
+          inLanguage: ['uk', 'ru', 'en'],
+          keywords: meta.keywords,
+          about: (meta.tech || []).map((name) => ({ '@type': 'Thing', name: name })),
+          author: {
+            '@type': 'Person',
+            name: 'Volodymyr Batrakov',
+            alternateName: 'xTaRaNTuLz',
+            jobTitle: 'Senior Full-Stack Web Engineer',
+            url: global.XCanvazSEO.SITE_URL + '/resume/'
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: 'xCanvaz Studio',
+            url: global.XCanvazSEO.SITE_URL + '/',
+            logo: global.XCanvazSEO.absoluteUrl('/favicon.ico')
+          }
+        }
+      });
+      return;
     }
 
-    const description = dictionary.meta && dictionary.meta.description;
-    if (description) {
-      let meta = document.querySelector('meta[name="description"]');
-      if (!meta) {
-        meta = document.createElement('meta');
-        meta.setAttribute('name', 'description');
-        document.head.appendChild(meta);
+    if (meta.title) {
+      document.title = meta.title;
+    }
+
+    if (meta.description) {
+      let el = document.querySelector('meta[name="description"]');
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute('name', 'description');
+        document.head.appendChild(el);
       }
-      meta.setAttribute('content', description);
+      el.setAttribute('content', meta.description);
     }
   }
 

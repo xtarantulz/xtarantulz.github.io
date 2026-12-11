@@ -1,17 +1,35 @@
 {
   "uk": {
-    "title": "Matrix Explosion | Canvas",
-    "description": "Matrix Explosion - цифровий дощ та вибух частинок на Canvas.",
+    "title": "Matrix Explosion — цифровий дощ на Canvas | xCanvaz Studio",
+    "description": "Matrix-ефект і вибух частинок на HTML5 Canvas. Фронтенд-демо цифрового дощу: JavaScript, Canvas, particles від xCanvaz Studio.",
+    "keywords": "Matrix Explosion, matrix rain, Canvas, HTML5, JavaScript, particles, цифровий дощ, xCanvaz Studio",
+    "ogTitle": "Matrix Explosion — Canvas демо",
+    "ogDescription": "Цифровий дощ і вибух символів на Canvas. HTML5 + JavaScript від xCanvaz Studio.",
+    "ogImageAlt": "Matrix Explosion на Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Matrix"],
     "lead": "Цифровий світ оживає, перетворюючи символи на потік частинок."
   },
   "ru": {
-    "title": "Matrix Explosion | Canvas",
-    "description": "Matrix Explosion — цифровой дождь и взрыв частиц на Canvas.",
+    "title": "Matrix Explosion — цифровой дождь на Canvas | xCanvaz Studio",
+    "description": "Matrix-эффект и взрыв частиц на HTML5 Canvas. Фронтенд-демо цифрового дождя: JavaScript, Canvas, particles от xCanvaz Studio.",
+    "keywords": "Matrix Explosion, matrix rain, Canvas, HTML5, JavaScript, particles, цифровой дождь, xCanvaz Studio",
+    "ogTitle": "Matrix Explosion — Canvas демо",
+    "ogDescription": "Цифровой дождь и взрыв символов на Canvas. HTML5 + JavaScript от xCanvaz Studio.",
+    "ogImageAlt": "Matrix Explosion на Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Matrix"],
     "lead": "Цифровой мир оживает, превращая символы в поток частиц."
   },
   "en": {
-    "title": "Matrix Explosion | Canvas",
-    "description": "Matrix Explosion — digital rain and a particle burst on Canvas.",
+    "title": "Matrix Explosion — digital rain on Canvas | xCanvaz Studio",
+    "description": "Matrix effect and particle burst on HTML5 Canvas. A digital-rain frontend demo: JavaScript, Canvas, particles by xCanvaz Studio.",
+    "keywords": "Matrix Explosion, matrix rain, Canvas, HTML5, JavaScript, particles, digital rain, xCanvaz Studio",
+    "ogTitle": "Matrix Explosion — Canvas demo",
+    "ogDescription": "Digital rain and symbol bursts on Canvas. HTML5 + JavaScript by xCanvaz Studio.",
+    "ogImageAlt": "Matrix Explosion on Canvas",
+    "schemaType": "CreativeWork",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Particles", "Matrix"],
     "lead": "The digital world comes alive, turning symbols into a stream of particles."
   }
 }

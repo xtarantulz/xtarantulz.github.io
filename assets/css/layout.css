@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
 
 :root {
     --bg: #0c0c10;
@@ -8,6 +9,111 @@
     --muted: #858594;
     --accent: #ff7b02;
     --accent-hover: #ff9638;
+    --snake: var(--accent-hover);
+}
+
+@property --snake-angle {
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
+}
+
+/* Snake border (clockwise) on interactive controls */
+.resume-banner-link,
+.donate-strip-btn,
+.catalog-link,
+.fullscreen-btn,
+.donate-btn,
+.donate-copy-btn,
+.donate-explorer-link,
+.donate-modal-close,
+.tag-filter,
+.lang-option {
+    --snake-angle: 0deg;
+}
+
+.resume-banner-link::after,
+.donate-strip-btn::after,
+.catalog-link::after,
+.fullscreen-btn::after,
+.donate-btn::after,
+.donate-copy-btn::after,
+.donate-explorer-link::after,
+.donate-modal-close::after,
+.tag-filter::after,
+.lang-option::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: conic-gradient(
+        from var(--snake-angle),
+        transparent 0deg,
+        transparent 250deg,
+        color-mix(in srgb, var(--snake) 35%, transparent) 290deg,
+        var(--snake) 318deg,
+        #fff6 338deg,
+        transparent 360deg
+    );
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.resume-banner-link:hover::after,
+.resume-banner-link:focus-visible::after,
+.donate-strip-btn:hover::after,
+.donate-strip-btn:focus-visible::after,
+.catalog-link:hover::after,
+.catalog-link:focus-visible::after,
+.fullscreen-btn:hover::after,
+.fullscreen-btn:focus-visible::after,
+.donate-btn:hover::after,
+.donate-btn:focus-visible::after,
+.donate-copy-btn:hover::after,
+.donate-copy-btn:focus-visible::after,
+.donate-explorer-link:hover::after,
+.donate-explorer-link:focus-visible::after,
+.donate-modal-close:hover::after,
+.donate-modal-close:focus-visible::after,
+.tag-filter:hover::after,
+.tag-filter:focus-visible::after,
+.lang-option:hover::after,
+.lang-option:focus-visible::after {
+    opacity: 1;
+    animation: snake-run 1.15s linear infinite;
+}
+
+@keyframes snake-run {
+    to {
+        --snake-angle: 360deg;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .resume-banner-link::after,
+    .donate-strip-btn::after,
+    .catalog-link::after,
+    .fullscreen-btn::after,
+    .donate-btn::after,
+    .donate-copy-btn::after,
+    .donate-explorer-link::after,
+    .donate-modal-close::after,
+    .tag-filter::after,
+    .lang-option::after {
+        animation: none !important;
+        opacity: 0 !important;
+    }
 }
 
 * {
@@ -81,85 +187,169 @@ body {
 
 /* --- Brand --- */
 
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 .brand {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 12px;
     color: var(--text);
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 19px;
-    font-weight: 700;
-    letter-spacing: -0.7px;
     text-decoration: none;
-    transition: opacity 0.2s ease;
-}
-
-.brand:hover {
-    opacity: 0.85;
 }
 
 .brand-mark {
+    position: relative;
     display: flex;
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     align-items: center;
     justify-content: center;
-    border-radius: 10px;
-    background: var(--accent);
+    overflow: hidden;
+    border-radius: 11px;
+    background: linear-gradient(145deg, #ff9638, #ff7b02 55%, #e86500);
+    box-shadow:
+        0 0 0 1px rgba(255, 123, 2, 0.35),
+        0 0 18px rgba(255, 123, 2, 0.28);
+    animation: brand-mark-pulse 3.2s ease-in-out infinite;
+}
+
+.brand-mark-glow {
+    position: absolute;
+    inset: -40%;
+    background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        rgba(255, 255, 255, 0.55) 40deg,
+        transparent 90deg,
+        transparent 360deg
+    );
+    animation: brand-mark-spin 4s linear infinite;
+}
+
+.brand-mark-x {
+    position: relative;
+    z-index: 1;
     color: #17121f;
     font-size: 20px;
     font-weight: 700;
+    line-height: 1;
+    transform-origin: center;
+    animation: brand-x-bob 2.4s ease-in-out infinite;
 }
 
-.brand-name {
-    color: var(--text);
-}
-
-/* --- Author Resume Link --- */
-
-.brand-author-link {
+.brand-wordmark {
     display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 8px 11px;
-    border: 1px solid transparent;
-    border-radius: 7px;
-    color: var(--muted);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13px;
-    text-decoration: none;
-    transition: 0.2s ease;
+    align-items: baseline;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.6px;
+    line-height: 1;
 }
 
-.brand-author-prefix {
-    color: #666675;
-    font-weight: 400;
+.brand-word span,
+.brand-dot,
+.brand-studio span {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(8px);
+    animation: brand-letter-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    animation-delay: calc(var(--i, 0) * 45ms + 80ms);
 }
 
-.brand-author {
+.brand-word {
     color: var(--text);
-    font-weight: 600;
-    transition: color 0.2s ease;
 }
 
-.author-arrow {
-    margin-left: 2px;
+.brand-dot {
+    margin: 0 1px;
     color: var(--accent);
-    font-size: 14px;
-    transition: transform 0.2s ease;
 }
 
-.brand-author-link:hover {
-    border-color: rgba(255, 123, 2, 0.3);
-    background: rgba(255, 123, 2, 0.07);
-}
-
-.brand-author-link:hover .brand-author {
+.brand-studio {
     color: var(--accent-hover);
 }
 
-.brand-author-link:hover .author-arrow {
-    transform: translate(2px, -2px);
+.brand-studio span {
+    background: linear-gradient(90deg, #ffb36f, #ff7b02 40%, #ffd7a8 50%, #ff7b02 60%, #ffb36f);
+    background-size: 220% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation:
+        brand-letter-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) forwards,
+        brand-studio-shine 3.5s linear infinite;
+    animation-delay:
+        calc(var(--i, 0) * 45ms + 80ms),
+        calc(var(--i, 0) * 45ms + 900ms);
+}
+
+.brand:hover .brand-mark {
+    transform: scale(1.05);
+    box-shadow:
+        0 0 0 1px rgba(255, 150, 56, 0.55),
+        0 0 26px rgba(255, 123, 2, 0.45);
+}
+
+.brand:hover .brand-wordmark {
+    filter: brightness(1.08);
+}
+
+@keyframes brand-mark-pulse {
+    0%, 100% { box-shadow: 0 0 0 1px rgba(255, 123, 2, 0.35), 0 0 14px rgba(255, 123, 2, 0.22); }
+    50% { box-shadow: 0 0 0 1px rgba(255, 150, 56, 0.55), 0 0 24px rgba(255, 123, 2, 0.42); }
+}
+
+@keyframes brand-mark-spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes brand-x-bob {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(-8deg) scale(1.06); }
+}
+
+@keyframes brand-letter-in {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes brand-studio-shine {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .brand-mark,
+    .brand-mark-glow,
+    .brand-mark-x,
+    .brand-word span,
+    .brand-dot,
+    .brand-studio,
+    .brand-studio span {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+    }
+
+    .brand-studio span {
+        -webkit-text-fill-color: var(--accent-hover);
+        color: var(--accent-hover);
+        background: none;
+    }
 }
 
 /* --- Header --- */
@@ -181,9 +371,10 @@ body {
 }
 
 .lang-option {
+    position: relative;
     min-width: 36px;
     padding: 6px 8px;
-    border: 0;
+    border: 1px solid transparent;
     border-radius: 6px;
     background: transparent;
     color: var(--muted);
@@ -192,7 +383,8 @@ body {
     font-weight: 700;
     letter-spacing: 0.4px;
     cursor: pointer;
-    transition: 0.2s;
+    --snake: var(--accent-hover);
+    transition: background 0.2s, color 0.2s;
 }
 
 .lang-option:hover {
@@ -203,6 +395,7 @@ body {
 .lang-option.is-active {
     color: #0c0c10;
     background: var(--accent);
+    --snake: #17121f;
 }
 
 .header-meta {
@@ -215,6 +408,7 @@ body {
 .catalog-link,
 .fullscreen-btn,
 .donate-btn {
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -229,17 +423,18 @@ body {
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
-    transition: 0.2s;
+    --snake: var(--accent-hover);
+    transition: background 0.2s, color 0.2s;
 }
 
 .donate-btn {
     border-color: rgba(38, 161, 123, 0.45);
     background: rgba(38, 161, 123, 0.12);
     color: #3dd6a5;
+    --snake: #7dffc9;
 }
 
 .donate-btn:hover {
-    border-color: #26a17b;
     background: rgba(38, 161, 123, 0.22);
     color: #7dffc9;
 }
@@ -251,13 +446,11 @@ body {
 }
 
 .catalog-link:hover {
-    border-color: var(--accent);
     background: rgba(255, 123, 2, 0.16);
 }
 
 .fullscreen-btn:hover,
 .fullscreen-btn.is-active {
-    border-color: var(--accent);
     background: rgba(255, 123, 2, 0.16);
     color: var(--accent-hover);
 }
@@ -380,14 +573,18 @@ html.preview-mode [data-preview-content] {
         font-size: 10px;
     }
 
-    .brand-author-link {
-        gap: 3px;
-        padding: 7px 5px;
-        font-size: 11px;
+    .brand-wordmark {
+        font-size: 15px;
     }
 
-    .author-arrow {
-        font-size: 12px;
+    .brand-mark {
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+    }
+
+    .brand-mark-x {
+        font-size: 17px;
     }
 
     .header-meta {
@@ -421,12 +618,9 @@ html.preview-mode [data-preview-content] {
 }
 
 @media (max-width: 380px) {
-    .brand-author-prefix {
-        display: none;
-    }
-
-    .brand-author-link {
-        font-size: 10px;
+    .brand-wordmark {
+        font-size: 13px;
+        letter-spacing: -0.8px;
     }
 }
 
@@ -514,10 +708,11 @@ html.donate-open {
     font-size: 22px;
     line-height: 1;
     cursor: pointer;
+    --snake: var(--accent-hover);
+    transition: color 0.2s, background 0.2s;
 }
 
 .donate-modal-close:hover {
-    border-color: rgba(255, 123, 2, 0.45);
     color: var(--accent-hover);
 }
 
@@ -601,6 +796,7 @@ html.donate-open {
 
 .donate-copy-btn,
 .donate-explorer-link {
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -611,18 +807,18 @@ html.donate-open {
     font-weight: 700;
     text-decoration: none;
     cursor: pointer;
-    transition: 0.2s ease;
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
 .donate-copy-btn {
     border: 1px solid rgba(38, 161, 123, 0.5);
     background: rgba(38, 161, 123, 0.18);
     color: #7dffc9;
+    --snake: #7dffc9;
 }
 
 .donate-copy-btn:hover,
 .donate-copy-btn.is-copied {
-    border-color: #26a17b;
     background: rgba(38, 161, 123, 0.3);
 }
 
@@ -630,10 +826,10 @@ html.donate-open {
     border: 1px solid rgba(255, 255, 255, 0.14);
     background: rgba(255, 255, 255, 0.04);
     color: var(--text);
+    --snake: var(--accent-hover);
 }
 
 .donate-explorer-link:hover {
-    border-color: rgba(255, 123, 2, 0.45);
     color: var(--accent-hover);
 }
 

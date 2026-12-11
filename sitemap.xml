@@ -1,72 +1,378 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
-    <!-- xCanvaz -->
     <url>
-        <loc>https://xtarantulz.github.io/</loc>
-        <lastmod>2026-12-05</lastmod>
-    </url>
-
-    <!-- xCanvaz Works -->
-    <url>
-        <loc>https://xtarantulz.github.io/works/001/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/002/</loc>
+        <loc>https://xtarantulz.github.io/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/?lang=uk"/>
     </url>
     <url>
-        <loc>https://xtarantulz.github.io/works/003/</loc>
+        <loc>https://xtarantulz.github.io/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/?lang=uk"/>
     </url>
     <url>
-        <loc>https://xtarantulz.github.io/works/004/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/005/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/006/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/007/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/008/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/009/</loc>
-    </url>
-    <url>
-        <loc>https://xtarantulz.github.io/works/010/</loc>
+        <loc>https://xtarantulz.github.io/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/?lang=uk"/>
     </url>
 
-    <!-- Interactive Resume -->
+    <!-- Works 001-010 x3 languages -->
     <url>
-        <loc>https://xtarantulz.github.io/resume/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <loc>https://xtarantulz.github.io/works/001/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/001/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/001/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/001/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/001/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/001/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/001/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/001/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/001/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/001/?lang=uk"/>
     </url>
 
-    <!-- Resume -->
+    <url>
+        <loc>https://xtarantulz.github.io/works/002/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/002/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/002/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/002/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/002/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/002/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/002/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/002/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/002/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/002/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/003/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/003/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/003/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/003/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/003/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/003/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/003/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/003/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/003/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/003/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/004/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/004/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/004/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/004/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/004/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/004/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/004/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/004/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/004/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/004/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/005/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/005/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/005/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/005/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/005/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/005/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/005/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/005/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/005/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/005/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/006/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/006/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/006/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/006/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/006/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/006/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/006/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/006/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/006/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/006/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/007/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/007/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/007/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/007/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/007/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/007/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/007/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/007/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/007/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/007/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/008/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/008/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/008/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/008/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/008/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/008/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/008/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/008/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/008/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/008/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/009/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/009/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/009/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/009/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/009/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/009/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/009/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/009/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/009/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/009/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/works/010/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/010/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/010/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/010/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/010/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/010/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/works/010/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/010/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/010/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/010/?lang=uk"/>
+    </url>
+
+    <url>
+        <loc>https://xtarantulz.github.io/resume/?lang=uk</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/resume/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/resume/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/?lang=ru</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/resume/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/resume/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/?lang=en</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/resume/?lang=ru"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/resume/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/resume/?lang=uk"/>
+    </url>
+
     <url>
         <loc>https://xtarantulz.github.io/resume/pdf/ua.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://xtarantulz.github.io/resume/pdf/ru.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://xtarantulz.github.io/resume/pdf/en.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
     </url>
 
-    <!-- Portfolio -->
     <url>
         <loc>https://xtarantulz.github.io/resume/portfolio/ua.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://xtarantulz.github.io/resume/portfolio/ru.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://xtarantulz.github.io/resume/portfolio/en.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
     </url>
 
 </urlset>
