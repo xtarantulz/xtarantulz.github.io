@@ -54,6 +54,7 @@ $(document).ready(function() {
     }
 
     const screenshotHashes = {
+        'portfolio-omaster-1': { group: 'portfolio-omaster', index: 0 },
         'portfolio-volley-1': { group: 'portfolio-volley', index: 1 },
         'portfolio-tanks-1': { group: 'portfolio-tanks', index: 1 },
         'portfolio-igaming-1': { group: 'portfolio-igaming', index: 0 },

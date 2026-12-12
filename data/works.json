@@ -1,5 +1,17 @@
 [
   {
+    "id": "013",
+    "title": {
+      "uk": "OMaster",
+      "ru": "OMaster",
+      "en": "OMaster"
+    },
+    "categoryId": "games",
+    "tags": ["HTML", "CSS", "JavaScript", "Quiz", "PWA", "REST API", "Chrome Extension", "i18n"],
+    "addedAt": "2026-12-12",
+    "url": "works/013/"
+  },
+  {
     "id": "010",
     "title": {
       "uk": "Pixel Tanks 8bit",

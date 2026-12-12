@@ -1,0 +1,38 @@
+{
+  "uk": {
+    "title": "OMaster — квіз у стилі телешоу | xCanvaz Studio",
+    "description": "OMaster від xCanvaz Studio: квіз у стилі телешоу — 15 рівнів, pts, підказки, кваліфікації, PWA та Chrome-розширення.",
+    "keywords": "OMaster, квіз, телешоу, HTML5, JavaScript, PWA, Chrome extension, quiz game, xCanvaz Studio",
+    "ogTitle": "OMaster — квіз у стилі телешоу",
+    "ogDescription": "15 рівнів, pts, підказки й кваліфікації. Браузерна вікторина від xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "OMaster — квіз у стилі телешоу",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+  },
+  "ru": {
+    "title": "OMaster — квиз в стиле телешоу | xCanvaz Studio",
+    "description": "OMaster от xCanvaz Studio: квиз в стиле телешоу — 15 уровней, pts, подсказки, квалификации, PWA и Chrome-расширение.",
+    "keywords": "OMaster, квиз, телешоу, HTML5, JavaScript, PWA, Chrome extension, quiz game, xCanvaz Studio",
+    "ogTitle": "OMaster — квиз в стиле телешоу",
+    "ogDescription": "15 уровней, pts, подсказки и квалификации. Браузерная викторина от xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "OMaster — квиз в стиле телешоу",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+  },
+  "en": {
+    "title": "OMaster — TV-style quiz | xCanvaz Studio",
+    "description": "OMaster by xCanvaz Studio: a TV-style quiz — 15 levels, pts, lifelines, qualifications, PWA, and a Chrome extension.",
+    "keywords": "OMaster, quiz, TV show, HTML5, JavaScript, PWA, Chrome extension, quiz game, xCanvaz Studio",
+    "ogTitle": "OMaster — TV-style quiz",
+    "ogDescription": "15 levels, pts, lifelines, and qualifications. A browser quiz by xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "OMaster — TV-style quiz",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+  }
+}

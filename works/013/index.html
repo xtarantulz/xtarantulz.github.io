@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050b18">
+    <meta name="author" content="Volodymyr Batrakov · xCanvaz Studio">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="OMaster">
+
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="OMaster від xCanvaz Studio: квіз у стилі телешоу — 15 рівнів, pts, підказки, кваліфікації, PWA та Chrome-розширення.">
+    <meta name="keywords" content="OMaster, квіз, телешоу, HTML5, JavaScript, PWA, Chrome extension, quiz game, xCanvaz Studio">
+
+    <link rel="canonical" href="https://xtarantulz.github.io/works/013/?lang=uk">
+    <link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/013/?lang=uk">
+    <link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/013/?lang=ru">
+    <link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/013/?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/013/?lang=uk">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="xCanvaz Studio">
+    <meta property="og:title" content="OMaster — квіз у стилі телешоу">
+    <meta property="og:description" content="15 рівнів, pts, підказки й кваліфікації. Браузерна вікторина від xCanvaz Studio.">
+    <meta property="og:url" content="https://xtarantulz.github.io/works/013/?lang=uk">
+    <meta property="og:image" content="https://xtarantulz.github.io/works/013/assets/icons/icon512.png">
+    <meta property="og:image:alt" content="OMaster — квіз у стилі телешоу">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OMaster — квіз у стилі телешоу">
+    <meta name="twitter:description" content="15 рівнів, pts, підказки й кваліфікації. Браузерна вікторина від xCanvaz Studio.">
+    <meta name="twitter:image" content="https://xtarantulz.github.io/works/013/assets/icons/icon512.png">
+
+    <title>OMaster — квіз у стилі телешоу | xCanvaz Studio</title>
+
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/icon16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/icon48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon192.png">
+    <link rel="apple-touch-icon" sizes="512x512" href="./assets/icons/icon512.png">
+    <link rel="shortcut icon" type="image/png" href="./assets/icons/icon48.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Exo+2:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <style>
+      /* Fit quiz shell between studio header/footer */
+      html:not(.preview-mode) #om-root,
+      html:not(.preview-mode) #om-root .om-app {
+        min-height: calc(100vh - 160px);
+        min-height: calc(100dvh - 160px);
+      }
+      html.preview-mode #om-root,
+      html.preview-mode #om-root .om-app {
+        min-height: 100vh;
+        min-height: 100dvh;
+      }
+    </style>
+</head>
+<body>
+
+<div id="siteHeader"></div>
+
+<main id="om-root" data-preview-content></main>
+
+<div id="siteFooter"></div>
+
+<script src="../../assets/js/layout.js"></script>
+<script src="../../assets/js/seo.js"></script>
+<script src="../../assets/js/work-page-i18n.js"></script>
+<script defer src="./main.js"></script>
+
+</body>
+</html>
