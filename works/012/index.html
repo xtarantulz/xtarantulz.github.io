@@ -79,6 +79,22 @@
         <button class="volley-lang-fab" id="langBtn" type="button" aria-label="Language" title="Language (L)">UK</button>
         <button class="volley-music-fab" id="musicMuteBtn" type="button" aria-label="Music on" title="Music on (B)">🎵</button>
         <button class="volley-map-fab" id="mapCycleBtn" type="button" title="Map (M)">🗺️</button>
+        <button class="volley-style-fab" id="styleBtn" type="button" aria-label="Style" title="Style">🎨</button>
+        <div class="volley-style-panel" id="stylePanel" hidden>
+            <div class="volley-style-card" role="dialog" aria-modal="true" aria-labelledby="styleTitle">
+                <h2 id="styleTitle">Стиль</h2>
+                <p class="volley-style-label" data-style-label="ball">Мяч</p>
+                <div class="volley-style-options" data-style-group="ball"></div>
+                <p class="volley-style-label" data-style-label="hero">Персонаж</p>
+                <div class="volley-style-options" data-style-group="hero"></div>
+                <p class="volley-style-label" data-style-label="hat">Головной убор</p>
+                <div class="volley-style-options" data-style-group="hat"></div>
+                <p class="volley-style-label" data-style-label="cloth">Одежда</p>
+                <div class="volley-style-options" data-style-group="cloth"></div>
+                <button class="volley-style-done" id="styleDoneBtn" type="button">Готово</button>
+            </div>
+        </div>
+        <button class="volley-ai-fab" id="aiLevelBtn" type="button" aria-label="AI strength" title="AI strength">С</button>
         <button class="volley-menu-fab" id="menuBtn" type="button" aria-label="Leave match" title="Leave match (Esc)" hidden>✕</button>
         <button class="volley-pause-fab" id="pauseBtn" type="button" aria-label="Pause" title="Pause (P)" hidden>⏸</button>
         <button class="volley-fs-fab" id="fullscreenGameFab" type="button" aria-label="Fullscreen" title="Fullscreen / Esc">⛶</button>
