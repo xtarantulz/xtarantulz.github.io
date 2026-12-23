@@ -7,7 +7,15 @@
       "en": "Moleclash"
     },
     "categoryId": "games",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "PWA", "Artillery"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game",
+      "PWA",
+      "Artillery"
+    ],
     "addedAt": "2026-12-22",
     "url": "works/014/",
     "previewImage": "works/014/assets/screenshots/marquee-1400x560.jpg"
@@ -20,10 +28,19 @@
       "en": "OMaster"
     },
     "categoryId": "games",
-    "tags": ["HTML", "CSS", "JavaScript", "Quiz", "PWA", "REST API", "Chrome Extension", "i18n"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Quiz",
+      "PWA",
+      "REST API",
+      "Chrome Extension",
+      "i18n"
+    ],
     "addedAt": "2026-12-12",
     "url": "works/013/",
-    "previewImage": "works/013/assets/screenshots/marquee.jpg"
+    "previewImage": "works/013/assets/screenshots/marquee-1400x560.jpg"
   },
   {
     "id": "010",
@@ -33,7 +50,16 @@
       "en": "Pixel Tanks 8bit"
     },
     "categoryId": "games",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "8-bit", "Pixel Art", "Arcade"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game",
+      "8-bit",
+      "Pixel Art",
+      "Arcade"
+    ],
     "addedAt": "2026-12-13",
     "url": "works/010/",
     "previewImage": "works/010/assets/screenshots/marquee-1400x560.jpg"
@@ -46,7 +72,18 @@
       "en": "Gel Volley"
     },
     "categoryId": "games",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "Physics", "AI", "2D", "Volleyball", "PWA"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game",
+      "Physics",
+      "AI",
+      "2D",
+      "Volleyball",
+      "PWA"
+    ],
     "addedAt": "2026-12-12",
     "url": "works/012/",
     "previewImage": "works/012/assets/screenshots/marquee-1400x560.jpg"
@@ -59,7 +96,16 @@
       "en": "Zoom Sphere"
     },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "3D", "Interactive", "Zoom", "Particles"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "3D",
+      "Interactive",
+      "Zoom",
+      "Particles"
+    ],
     "addedAt": "2026-12-11",
     "url": "works/011/"
   },
@@ -71,7 +117,18 @@
       "en": "Electric Maze"
     },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "2D", "Maze", "Particles", "Electricity", "Animation", "Interactive"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "2D",
+      "Maze",
+      "Particles",
+      "Electricity",
+      "Animation",
+      "Interactive"
+    ],
     "addedAt": "2026-11-27",
     "url": "works/009/"
   },
@@ -83,7 +140,16 @@
       "en": "Neon Honeycomb"
     },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "2D", "Hex Grid", "Animation", "Interactive"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "2D",
+      "Hex Grid",
+      "Animation",
+      "Interactive"
+    ],
     "addedAt": "2026-09-05",
     "url": "works/008/"
   },
@@ -95,7 +161,18 @@
       "en": "Solar System 3D"
     },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Three.js", "WebGL", "3D", "Animation", "Solar System", "Planets", "Space"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Three.js",
+      "WebGL",
+      "3D",
+      "Animation",
+      "Solar System",
+      "Planets",
+      "Space"
+    ],
     "addedAt": "2026-06-23",
     "url": "works/007/"
   },
@@ -107,7 +184,15 @@
       "en": "Logo Animation"
     },
     "categoryId": "effects",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Particles", "Base64"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Animation",
+      "Particles",
+      "Base64"
+    ],
     "addedAt": "2026-02-07",
     "url": "works/005/"
   },
@@ -119,7 +204,15 @@
       "en": "Matrix Explosion"
     },
     "categoryId": "effects",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Matrix", "Particles", "Animation"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Matrix",
+      "Particles",
+      "Animation"
+    ],
     "addedAt": "2025-11-14",
     "url": "works/006/"
   },
@@ -131,7 +224,14 @@
       "en": "Robot Pathfinding"
     },
     "categoryId": "experiments",
-    "tags": ["HTML", "CSS", "JavaScript", "Algorithm", "DFS", "Maze"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Algorithm",
+      "DFS",
+      "Maze"
+    ],
     "addedAt": "2025-08-12",
     "url": "works/002/"
   },
@@ -143,7 +243,14 @@
       "en": "Animated Balls"
     },
     "categoryId": "backgrounds",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Particles"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Animation",
+      "Particles"
+    ],
     "addedAt": "2025-03-19",
     "url": "works/004/"
   },
@@ -155,7 +262,14 @@
       "en": "Fireworks"
     },
     "categoryId": "effects",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Fireworks"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Animation",
+      "Fireworks"
+    ],
     "addedAt": "2024-12-28",
     "url": "works/003/"
   },
@@ -167,7 +281,14 @@
       "en": "New Year Website Background"
     },
     "categoryId": "backgrounds",
-    "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Animation", "Christmas"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Animation",
+      "Christmas"
+    ],
     "addedAt": "2024-03-15",
     "url": "works/001/"
   }

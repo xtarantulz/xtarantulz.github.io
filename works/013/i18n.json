@@ -20,7 +20,7 @@
     ],
     "landing": {
       "badge": "Квіз · Телешоу",
-      "banner": "./assets/screenshots/marquee.jpg",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
       "screenshots": [
         {
           "src": "./assets/screenshots/screenshot-1.jpg",
@@ -154,7 +154,7 @@
     ],
     "landing": {
       "badge": "Квиз · Телешоу",
-      "banner": "./assets/screenshots/marquee.jpg",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
       "screenshots": [
         {
           "src": "./assets/screenshots/screenshot-1.jpg",
@@ -288,7 +288,7 @@
     ],
     "landing": {
       "badge": "Quiz · TV Show",
-      "banner": "./assets/screenshots/marquee.jpg",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
       "screenshots": [
         {
           "src": "./assets/screenshots/screenshot-1.jpg",
