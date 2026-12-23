@@ -1,0 +1,38 @@
+{
+  "uk": {
+    "title": "Moleclash — покрокова артилерійська гра | xCanvaz Studio",
+    "description": "Moleclash від xCanvaz Studio: покрокова артилерійська гра з кротами, балістикою та руйнівним ландшафтом.",
+    "keywords": "Moleclash, артилерія, кроти, HTML5 Canvas, JavaScript, PixiJS, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Moleclash — покрокова артилерійська гра",
+    "ogDescription": "Рой тунелі, підривай пагорби та перемагай усіх. Браузерна гра від xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Moleclash — покрокова артилерійська гра",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PixiJS", "PWA", "Game"]
+  },
+  "ru": {
+    "title": "Moleclash — пошаговая артиллерийская игра | xCanvaz Studio",
+    "description": "Moleclash от xCanvaz Studio: пошаговая артиллерийская игра с кротами, баллистикой и разрушаемым ландшафтом.",
+    "keywords": "Moleclash, артиллерия, кроты, HTML5 Canvas, JavaScript, PixiJS, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Moleclash — пошаговая артиллерийская игра",
+    "ogDescription": "Рой тоннели, взрывай холмы и побеждай всех. Браузерная игра от xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Moleclash — пошаговая артиллерийская игра",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PixiJS", "PWA", "Game"]
+  },
+  "en": {
+    "title": "Moleclash — turn-based artillery game | xCanvaz Studio",
+    "description": "Moleclash by xCanvaz Studio: a turn-based artillery game with moles, ballistics, and destructible terrain.",
+    "keywords": "Moleclash, artillery, moles, HTML5 Canvas, JavaScript, PixiJS, PWA, browser game, xCanvaz Studio",
+    "ogTitle": "Moleclash — turn-based artillery game",
+    "ogDescription": "Dig tunnels, blast hills, and defeat everyone. A browser game by xCanvaz Studio.",
+    "ogImage": "./assets/icons/icon512.png",
+    "ogImageAlt": "Moleclash — turn-based artillery game",
+    "ogType": "website",
+    "schemaType": "VideoGame",
+    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "PixiJS", "PWA", "Game"]
+  }
+}
