@@ -11,7 +11,7 @@
 **ВОЛОДИМИР БАТРАКОВ**
 
 - GitHub: [xtarantulz](https://github.com/xtarantulz)
-- Резюме: [xtarantulz.github.io/resume](https://xtarantulz.github.io/resume/)
+- Резюме: [xtarantulz.github.io](https://xtarantulz.github.io/)
 
 ---
 

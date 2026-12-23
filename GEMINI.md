@@ -1,52 +1,30 @@
-# GEMINI.md — Карта проекта xCanvaz Studio
+# xTaRaNTuLz — Резюме и портфолио
 
-**xCanvaz Studio** — персональная коллекция фронтенд-работ, Canvas/WebGL-экспериментов, браузерных игр и резюме **Володимира Батракова (`xtarantulz`)**.
-Продакшн: `https://xtarantulz.github.io/` (локально: `d:\OSPanel\domains\xcanvaz.local`).
+Персональный сайт-резюме и портфолио (отделён от студии `xCanvaz Studio`).
+Локально: `D:\OSPanel\domains\xtarantulz.local`
+Продакшн: `https://xtarantulz.github.io/`
 
-## Стек и архитектура
-- **Тип проекта:** статический мультиязычный сайт без сборщика (Vanilla HTML5 / CSS3 / ES-модули и скрипты).
-- **Языки интерфейса:** `uk` (по умолчанию), `ru`, `en`.
-- **Точка входа:** [index.html](file:///d:/OSPanel/domains/xcanvaz.local/index.html) — главная страница каталога работ.
-- **Локальные библиотеки:** jQuery (`assets/libs/jquery`), а также Fancybox, Font Awesome, Tippy в разделе резюме (`resume/libs/`).
+## Правило разделения
+Этот проект содержит **только** резюме и портфолио, распакованные в корень репозитория. Каталог студии и игры вынесены в отдельный проект (`xcanvaz-studio.local`).
 
-## Структура директорий
+## Стек
+- Статический HTML / CSS / JavaScript (без сборщика).
+- Локализация: `uk`, `ru`, `en`.
+- Локальные библиотеки (`libs/`): jQuery, Fancybox, Font Awesome, Tippy, шрифты.
 
-### Корень
-- `index.html` — главная страница (каталог работ, баннер резюме, блок доната, фильтры).
-- `partials/` — переиспользуемые HTML-фрагменты (`header.html`, `footer.html`), подгружаемые через `assets/js/layout.js`.
-- `sitemap.xml`, `robots.txt`, `favicon.*`, `apple-touch-icon.png`, `google*.html` — SEO и иконки.
+## Структура
+- `index.html` — главная страница резюме.
+- `blocks/{uk,ru,en}/` — локализованные HTML-блоки разделов (`about`, `experience`, `portfolio`, `skills`, `download` и др.).
+- `css/` — `style.css`, `mobile.css`.
+- `js/` — `main.js`, `accordion.js`, `back-to-top.js`, `background.js`, `canvas.js`, `footer-years.js`, `slider.js`.
+- `portfolio/` — отдельные HTML-страницы портфолио (`en.html`, `ru.html`, `ua.html`).
+- `pdf/` — печатные HTML-версии резюме (`en.html`, `ru.html`, `ua.html`).
+- `files/` — файлы для скачивания (PDF и др.).
+- `img/` — изображения, фото и скриншоты проектов портфолио.
+- `libs/` — сторонние фронтенд-библиотеки.
+- `assets/` — общие ресурсы (`icons/` для фавиконок, `js/background.js`).
+- `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` — иконки сайта.
+- `google*.html`, `robots.txt`, `sitemap.xml` — верификация Google Search Console и SEO.
 
-### `assets/` — общие ресурсы главной и страниц работ
-- `assets/css/` — `layout.css` (сетка, шапка/подвал), `style.css` (основные стили).
-- `assets/js/`:
-  - `app.js` — загрузка и рендер каталога работ и фильтров категорий.
-  - `layout.js` — подгрузка `partials/header.html` и `partials/footer.html`.
-  - `i18n.js` — переключение языков (`uk`, `ru`, `en`) на главной.
-  - `work-page-i18n.js` — локализация на страницах отдельных работ.
-  - `background.js` — анимированный Canvas-фон (`#siteBgCanvas`).
-  - `seo.js` — динамическое обновление SEO-метаданных.
-- `assets/icons/` — иконки приложения (PNG).
-- `assets/libs/jquery/` — локальный jQuery.
-
-### `data/` — данные и переводы
-- `data/works.json` — список всех работ каталога (ID, названия, описания, категории, ссылки).
-- `data/categories.json` — категории для фильтрации в каталоге.
-- `data/i18n/` — словари интерфейса (`uk.json`, `ru.json`, `en.json`).
-
-### `works/` — отдельные проекты (`001` – `013`)
-Каждая папка (`works/001/` … `works/013/`) — самостоятельное демо, игра или Canvas/Three.js-эксперимент со своим `index.html` и локальными ресурсами (`css/`, `assets/`, `sounds/` и т.д.).
-
-### `resume/` — раздел резюме и портфолио
-- `resume/index.html` — основная страница резюме.
-- `resume/blocks/{uk,ru,en}/` — локализованные HTML-блоки резюме.
-- `resume/css/`, `resume/js/` — стили и скрипты резюме.
-- `resume/portfolio/`, `resume/img/portfolio/` — портфолио и скриншоты проектов.
-- `resume/pdf/`, `resume/files/pdf/` — PDF-версия и стили печати.
-- `resume/libs/` — `jquery`, `fancybox`, `font-awesome`, `tippy`, `fonts`.
-
-### `scripts/` — служебные скрипты
-- `scripts/patch-works-seo.mjs` — Node.js-скрипт (ESM) для пакетного обновления SEO-метатегов на страницах в `works/`.
-
-## Основные сценарии работы
-- **Добавление новой работы:** создать папку `works/0XX/` с `index.html`, добавить запись в `data/works.json`, при необходимости обновить `sitemap.xml` и прогнать `scripts/patch-works-seo.mjs`.
-- **Локальный запуск:** открывается через локальный веб-сервер (OSPanel / Live Server), так как `fetch()` для `partials/` и `data/*.json` требует HTTP-протокола.
+## Заметки
+- Ссылки на работы в `blocks/{en,ru,uk}/portfolio.html` указывают на продакшн-домен студии `https://xcanv.com/works/`.

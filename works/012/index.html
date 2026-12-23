@@ -1,115 +1,20 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
-    <meta name="theme-color" content="#0C1D2E">
-    <meta name="author" content="Volodymyr Batrakov · xCanvaz Studio">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Gel Volley">
-
-    <meta name="robots" content="index, follow">
-    <meta name="description" content="Gel Volley від xCanvaz Studio: пляжний волейбол на HTML5 Canvas — гелеві гравці, фізика м'яча, AI, карти, локальний мультиплеєр і PWA.">
-    <meta name="keywords" content="Gel Volley, волейбол, пляжний волейбол, HTML5 Canvas, JavaScript, AI, PWA, browser game, xCanvaz Studio">
-
-    <link rel="canonical" href="https://xtarantulz.github.io/works/012/?lang=uk">
-    <link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/works/012/?lang=uk">
-    <link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/works/012/?lang=ru">
-    <link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/works/012/?lang=en">
-    <link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/works/012/?lang=uk">
-
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="uk_UA">
-    <meta property="og:site_name" content="xCanvaz Studio">
-    <meta property="og:title" content="Gel Volley — пляжний волейбол на Canvas">
-    <meta property="og:description" content="Гелеві гравці, подача, AI та матч до 15. Браузерна гра від xCanvaz Studio.">
-    <meta property="og:url" content="https://xtarantulz.github.io/works/012/?lang=uk">
-    <meta property="og:image" content="https://xtarantulz.github.io/works/012/assets/icons/icon512.png">
-    <meta property="og:image:alt" content="Gel Volley — пляжний волейбол на Canvas">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gel Volley — пляжний волейбол на Canvas">
-    <meta name="twitter:description" content="Гелеві гравці, подача, AI та матч до 15. Браузерна гра від xCanvaz Studio.">
-    <meta name="twitter:image" content="https://xtarantulz.github.io/works/012/assets/icons/icon512.png">
-
-    <title>Gel Volley — пляжний волейбол на Canvas | xCanvaz Studio</title>
-
-    <link rel="manifest" href="./manifest.json">
-    <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/icon16.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/icon32.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="./assets/icons/icon48.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon192.png">
-    <link rel="apple-touch-icon" sizes="512x512" href="./assets/icons/icon512.png">
-    <link rel="shortcut icon" type="image/png" href="./assets/icons/icon32.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="../../assets/css/layout.css">
-    <link rel="stylesheet" href="../../assets/css/game-launcher.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting to xCanvaz Studio — 012</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://xcanv.com/works/012/">
+  <meta http-equiv="refresh" content="0; url=https://xcanv.com/works/012/">
+  <script>
+    (function () {
+      var target = 'https://xcanv.com/works/012/' + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
 <body>
-
-<div id="siteHeader"></div>
-
-<div class="volley-rotate-gate" id="rotateGate" hidden aria-live="polite">
-    <div class="volley-rotate-gate__card">
-        <div class="volley-rotate-gate__icon" aria-hidden="true">📱</div>
-        <p class="volley-rotate-gate__text" data-work-i18n="rotateLandscape">Поверни телефон горизонтально</p>
-    </div>
-</div>
-
-<main class="volley-page" data-preview-content>
-    <div class="volley-stage" id="volleyStage">
-        <button class="volley-lang-fab" id="langBtn" type="button" aria-label="Language" title="Language (L)">UK</button>
-        <button class="volley-music-fab is-muted" id="musicMuteBtn" type="button" aria-label="Music off" title="Music off (B)">🔇</button>
-        <button class="volley-map-fab" id="mapCycleBtn" type="button" title="Map (M)">🗺️</button>
-        <button class="volley-style-fab" id="styleBtn" type="button" aria-label="Style" title="Style">🎨</button>
-        <div class="volley-style-panel" id="stylePanel" hidden>
-            <div class="volley-style-card" role="dialog" aria-modal="true" aria-labelledby="styleTitle">
-                <h2 id="styleTitle">Стиль</h2>
-                <p class="volley-style-label" data-style-label="ball">Мяч</p>
-                <div class="volley-style-options" data-style-group="ball"></div>
-                <p class="volley-style-label" data-style-label="hero">Персонаж</p>
-                <div class="volley-style-options" data-style-group="hero"></div>
-                <p class="volley-style-label" data-style-label="hat">Головной убор</p>
-                <div class="volley-style-options" data-style-group="hat"></div>
-                <p class="volley-style-label" data-style-label="cloth">Одежда</p>
-                <div class="volley-style-options" data-style-group="cloth"></div>
-                <button class="volley-style-done" id="styleDoneBtn" type="button">Готово</button>
-            </div>
-        </div>
-        <button class="volley-ai-fab" id="aiLevelBtn" type="button" aria-label="AI strength" title="AI strength">С</button>
-        <button class="volley-menu-fab" id="menuBtn" type="button" aria-label="Leave match" title="Leave match (Esc)" hidden>✕</button>
-        <button class="volley-pause-fab" id="pauseBtn" type="button" aria-label="Pause" title="Pause (P)" hidden>⏸</button>
-        <button class="volley-fs-fab" id="fullscreenGameFab" type="button" aria-label="Fullscreen" title="Fullscreen / Esc">⛶</button>
-        <canvas id="volleyCanvas" width="1100" height="600" aria-label="Gel Volley"></canvas>
-        <div class="volley-touch" id="volleyTouch" hidden aria-hidden="true">
-            <div class="touch-zone touch-zone--move" data-move="p1" aria-label="Move">
-                <div class="touch-zone__hint">
-                    <span class="touch-zone__glyph" aria-hidden="true">↔</span>
-                    <span class="touch-zone__label" data-work-i18n="touchMoveHint">Веди пальцем ← →</span>
-                </div>
-            </div>
-            <div class="touch-zone touch-zone--jump" data-jump="p1" aria-label="Jump">
-                <div class="touch-zone__hint">
-                    <span class="touch-zone__glyph" aria-hidden="true">⬆</span>
-                    <span class="touch-zone__label" data-work-i18n="touchJumpHint">Тап — стрибок</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</main>
-
-<div id="siteFooter"></div>
-
-<script src="../../assets/js/layout.js"></script>
-<script src="../../assets/js/seo.js"></script>
-<script src="../../assets/js/work-page-i18n.js"></script>
-<script src="../../assets/js/game-launcher.js" data-game-src="./main.js" data-game-target="#rotateGate, .volley-page" data-landscape-hint="true"></script>
-
+  <p>Moved to <a href="https://xcanv.com/works/012/">https://xcanv.com/works/012/</a></p>
 </body>
 </html>
