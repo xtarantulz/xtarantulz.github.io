@@ -9,7 +9,129 @@
     "ogImageAlt": "OMaster — квіз у стилі телешоу",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "PWA",
+      "REST API",
+      "Quiz",
+      "i18n"
+    ],
+    "landing": {
+      "badge": "Квіз · Телешоу",
+      "banner": "./assets/screenshots/marquee.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1.jpg",
+          "alt": "OMaster — скріншот 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2.jpg",
+          "alt": "OMaster — скріншот 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3.jpg",
+          "alt": "OMaster — скріншот 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4.jpg",
+          "alt": "OMaster — скріншот 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5.jpg",
+          "alt": "OMaster — скріншот 5"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-6.jpg",
+          "alt": "OMaster — скріншот 6"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-7.jpg",
+          "alt": "OMaster — скріншот 7"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-8.jpg",
+          "alt": "OMaster — скріншот 8"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-9.jpg",
+          "alt": "OMaster — скріншот 9"
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/omaster/omcckanjnghmombcpbbkbdcpphglbcff"
+        },
+        {
+          "icon": "globe",
+          "label": "omaster.happyvials.com",
+          "url": "https://omaster.happyvials.com/"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Особливості",
+          "title": "Як влаштований OMaster",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Тематичні категорії",
+              "body": "Питання на загальну ерудицію та професійні напрямки."
+            },
+            {
+              "icon": "🪜",
+              "title": "15 рівнів гри",
+              "body": "Поступове зростання складності у форматі класичного телешоу."
+            },
+            {
+              "icon": "💡",
+              "title": "Класичні підказки",
+              "body": "Використовуйте підказки у складних моментах, щоб пройти вище."
+            },
+            {
+              "icon": "⭐",
+              "title": "Кваліфікації та pts",
+              "body": "Набирайте бали та відкривайте рівні від Intern до Senior."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Кваліфікації",
+          "title": "Шлях від новачка до експерта",
+          "cols": 4,
+          "items": [
+            {
+              "num": "I",
+              "title": "Intern",
+              "body": "Перші кроки, знайомство з форматом і базові запитання."
+            },
+            {
+              "num": "J",
+              "title": "Junior",
+              "body": "Впевнений темп та перші відчутні серії правильних відповідей."
+            },
+            {
+              "num": "M",
+              "title": "Middle",
+              "body": "Складніші категорії, де потрібні і знання, і тактика."
+            },
+            {
+              "num": "S",
+              "title": "Senior",
+              "body": "Вершина квізу для тих, хто йде до самого фіналу."
+            }
+          ]
+        }
+      ],
+      "video": {
+        "src": "./assets/videos/video_en.mp4",
+        "poster": "./assets/videos/poster.jpg"
+      }
+    }
   },
   "ru": {
     "title": "OMaster — квиз в стиле телешоу | xCanvaz Studio",
@@ -21,7 +143,129 @@
     "ogImageAlt": "OMaster — квиз в стиле телешоу",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "PWA",
+      "REST API",
+      "Quiz",
+      "i18n"
+    ],
+    "landing": {
+      "badge": "Квиз · Телешоу",
+      "banner": "./assets/screenshots/marquee.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1.jpg",
+          "alt": "OMaster — скриншот 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2.jpg",
+          "alt": "OMaster — скриншот 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3.jpg",
+          "alt": "OMaster — скриншот 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4.jpg",
+          "alt": "OMaster — скриншот 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5.jpg",
+          "alt": "OMaster — скриншот 5"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-6.jpg",
+          "alt": "OMaster — скриншот 6"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-7.jpg",
+          "alt": "OMaster — скриншот 7"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-8.jpg",
+          "alt": "OMaster — скриншот 8"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-9.jpg",
+          "alt": "OMaster — скриншот 9"
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/omaster/omcckanjnghmombcpbbkbdcpphglbcff"
+        },
+        {
+          "icon": "globe",
+          "label": "omaster.happyvials.com",
+          "url": "https://omaster.happyvials.com/"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Особенности",
+          "title": "Как устроен OMaster",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Тематические категории",
+              "body": "Вопросы на общую эрудицию и профессиональные направления."
+            },
+            {
+              "icon": "🪜",
+              "title": "15 уровней игры",
+              "body": "Постепенный рост сложности в формате классического телешоу."
+            },
+            {
+              "icon": "💡",
+              "title": "Классические подсказки",
+              "body": "Используйте подсказки в трудных вопросах, чтобы подняться выше."
+            },
+            {
+              "icon": "⭐",
+              "title": "Квалификации и pts",
+              "body": "Набирайте очки и открывайте уровни от Intern до Senior."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Квалификации",
+          "title": "Путь от новичка до эксперта",
+          "cols": 4,
+          "items": [
+            {
+              "num": "I",
+              "title": "Intern",
+              "body": "Первые шаги, знакомство с форматом и базовые вопросы."
+            },
+            {
+              "num": "J",
+              "title": "Junior",
+              "body": "Уверенный темп и первые серии правильных ответов."
+            },
+            {
+              "num": "M",
+              "title": "Middle",
+              "body": "Более сложные категории, где нужны и знания, и тактика."
+            },
+            {
+              "num": "S",
+              "title": "Senior",
+              "body": "Вершина квиза для тех, кто доходит до самого финала."
+            }
+          ]
+        }
+      ],
+      "video": {
+        "src": "./assets/videos/video_en.mp4",
+        "poster": "./assets/videos/poster.jpg"
+      }
+    }
   },
   "en": {
     "title": "OMaster — TV-style quiz | xCanvaz Studio",
@@ -33,6 +277,128 @@
     "ogImageAlt": "OMaster — TV-style quiz",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "PWA", "REST API", "Quiz", "i18n"]
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "PWA",
+      "REST API",
+      "Quiz",
+      "i18n"
+    ],
+    "landing": {
+      "badge": "Quiz · TV Show",
+      "banner": "./assets/screenshots/marquee.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1.jpg",
+          "alt": "OMaster — screenshot 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2.jpg",
+          "alt": "OMaster — screenshot 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3.jpg",
+          "alt": "OMaster — screenshot 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4.jpg",
+          "alt": "OMaster — screenshot 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5.jpg",
+          "alt": "OMaster — screenshot 5"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-6.jpg",
+          "alt": "OMaster — screenshot 6"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-7.jpg",
+          "alt": "OMaster — screenshot 7"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-8.jpg",
+          "alt": "OMaster — screenshot 8"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-9.jpg",
+          "alt": "OMaster — screenshot 9"
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/omaster/omcckanjnghmombcpbbkbdcpphglbcff"
+        },
+        {
+          "icon": "globe",
+          "label": "omaster.happyvials.com",
+          "url": "https://omaster.happyvials.com/"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Features",
+          "title": "How OMaster works",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Curated categories",
+              "body": "General knowledge and professional quiz topics."
+            },
+            {
+              "icon": "🪜",
+              "title": "15-level climb",
+              "body": "Rising difficulty inspired by classic TV quiz shows."
+            },
+            {
+              "icon": "💡",
+              "title": "Classic lifelines",
+              "body": "Use lifelines at tough moments to keep your run alive."
+            },
+            {
+              "icon": "⭐",
+              "title": "Ranks & pts",
+              "body": "Earn points and unlock qualifications from Intern to Senior."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Qualifications",
+          "title": "Climb from Intern to Senior",
+          "cols": 4,
+          "items": [
+            {
+              "num": "I",
+              "title": "Intern",
+              "body": "Warm up with foundational questions and learn the format."
+            },
+            {
+              "num": "J",
+              "title": "Junior",
+              "body": "Build momentum and rack up confident answer streaks."
+            },
+            {
+              "num": "M",
+              "title": "Middle",
+              "body": "Tougher questions where strategy meets knowledge."
+            },
+            {
+              "num": "S",
+              "title": "Senior",
+              "body": "The final tier for players pushing all the way to the top."
+            }
+          ]
+        }
+      ],
+      "video": {
+        "src": "./assets/videos/video_en.mp4",
+        "poster": "./assets/videos/poster.jpg"
+      }
+    }
   }
 }

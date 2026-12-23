@@ -150,23 +150,38 @@ $(function () {
         class: 'work-preview'
       });
 
-      const workUrl = work.url || `works/${work.id}/`;
-      const previewUrl = new URL(workUrl, window.location.href);
-      previewUrl.searchParams.set('preview', '1');
-      previewUrl.searchParams.set('lang', lang());
+      if (work.previewImage) {
+        const $img = $('<img>', {
+          src: work.previewImage,
+          alt: t('catalog.preview', { title: title }),
+          loading: 'lazy',
+          css: {
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            display: 'block'
+          }
+        });
+        $img.appendTo($preview);
+      } else {
+        const workUrl = work.url || `works/${work.id}/`;
+        const previewUrl = new URL(workUrl, window.location.href);
+        previewUrl.searchParams.set('preview', '1');
+        previewUrl.searchParams.set('lang', lang());
 
-      const $iframe = $('<iframe>', {
-        src: previewUrl.href,
-        title: t('catalog.preview', { title: title }),
-        loading: 'lazy',
-        tabindex: '-1'
-      });
+        const $iframe = $('<iframe>', {
+          src: previewUrl.href,
+          title: t('catalog.preview', { title: title }),
+          loading: 'lazy',
+          tabindex: '-1'
+        });
 
-      $iframe.on('load', function () {
-        $(this).addClass('loaded');
-      });
+        $iframe.on('load', function () {
+          $(this).addClass('loaded');
+        });
 
-      $iframe.appendTo($preview);
+        $iframe.appendTo($preview);
+      }
 
       const $content = $('<div>', {
         class: 'work-content'

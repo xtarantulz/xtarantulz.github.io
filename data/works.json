@@ -9,7 +9,8 @@
     "categoryId": "games",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "PWA", "Artillery"],
     "addedAt": "2026-12-22",
-    "url": "works/014/"
+    "url": "works/014/",
+    "previewImage": "works/014/assets/screenshots/marquee-1400x560.jpg"
   },
   {
     "id": "013",
@@ -21,7 +22,8 @@
     "categoryId": "games",
     "tags": ["HTML", "CSS", "JavaScript", "Quiz", "PWA", "REST API", "Chrome Extension", "i18n"],
     "addedAt": "2026-12-12",
-    "url": "works/013/"
+    "url": "works/013/",
+    "previewImage": "works/013/assets/screenshots/marquee.jpg"
   },
   {
     "id": "010",
@@ -33,7 +35,8 @@
     "categoryId": "games",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "8-bit", "Pixel Art", "Arcade"],
     "addedAt": "2026-12-13",
-    "url": "works/010/"
+    "url": "works/010/",
+    "previewImage": "works/010/assets/screenshots/marquee-1400x560.jpg"
   },
   {
     "id": "012",
@@ -45,7 +48,8 @@
     "categoryId": "games",
     "tags": ["HTML", "CSS", "JavaScript", "Canvas", "Game", "Physics", "AI", "2D", "Volleyball", "PWA"],
     "addedAt": "2026-12-12",
-    "url": "works/012/"
+    "url": "works/012/",
+    "previewImage": "works/012/assets/screenshots/marquee-1400x560.jpg"
   },
   {
     "id": "011",

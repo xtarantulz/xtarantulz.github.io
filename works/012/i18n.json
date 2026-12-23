@@ -9,7 +9,15 @@
     "ogImage": "./assets/icons/icon512.png",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI", "PWA"],
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Пляжний волейбол з гелевими гравцями: широке поле, сітка, подача, 3 торкання й матч до 15.",
     "menuTitle": "Gel Volley",
@@ -95,7 +103,148 @@
     "ready": "Подача! Торкни м'яч",
     "readyWatch": "AI vs AI — дивись матч",
     "winLeft": "Переміг лівий гравець!",
-    "winRight": "Переміг правий гравець!"
+    "winRight": "Переміг правий гравець!",
+    "landing": {
+      "badge": "Аркада · Волейбол",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1-1280x800.jpg",
+          "alt": "Gel Volley — скріншот 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2-1280x800.jpg",
+          "alt": "Gel Volley — скріншот 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3-1280x800.jpg",
+          "alt": "Gel Volley — скріншот 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4-1280x800.jpg",
+          "alt": "Gel Volley — скріншот 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5-1280x800.jpg",
+          "alt": "Gel Volley — скріншот 5"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Особливості",
+          "title": "Чому в Gel Volley цікаво грати",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏐",
+              "title": "Класичні правила",
+              "body": "Подача, до 3 торкань на сторону, перехід подачі та матч до 15 очок."
+            },
+            {
+              "icon": "✨",
+              "title": "Желейна фізика",
+              "body": "Пружні персонажі, жива реакція м’яча та відчутний імпульс удару."
+            },
+            {
+              "icon": "🗺️",
+              "title": "4 тематичні карти",
+              "body": "Перемикайте майданчики просто під час матчу кнопкою карти або клавішею M."
+            },
+            {
+              "icon": "⌨️",
+              "title": "ПК і мобільні",
+              "body": "Зручна клавіатура для 1–2 гравців на ПК та сенсорні зони на смартфоні."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Режими",
+          "title": "Оберіть формат матчу",
+          "cols": 3,
+          "items": [
+            {
+              "icon": "🤖",
+              "title": "1 гравець vs AI",
+              "body": "Змагайтесь проти комп’ютера з перемикачем складності AI."
+            },
+            {
+              "icon": "👥",
+              "title": "2 гравці локально",
+              "body": "Грайте удвох на одній клавіатурі — ідеально для швидкого реваншу."
+            },
+            {
+              "icon": "⚡",
+              "title": "AI vs AI",
+              "body": "Режим спостереження, де два боти грають видовищний матч між собою."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Арени",
+          "title": "Локації майданчика",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏖️",
+              "title": "Море",
+              "body": "Сонячний пляж, хвилі на горизонті та легкий морський настрій."
+            },
+            {
+              "icon": "🌲",
+              "title": "Ліс",
+              "body": "Зелена галявина з тінню дерев і свіжою атмосферою."
+            },
+            {
+              "icon": "🗼",
+              "title": "Франція",
+              "body": "Романтична арена в пастельних тонах під відкритим небом."
+            },
+            {
+              "icon": "🛣️",
+              "title": "Траса",
+              "body": "Несподівана вулична локація з драйвовим міським ритмом."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Поради",
+          "title": "Як перемагати частіше",
+          "cols": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Контролюйте висоту стрибка",
+              "body": "Бийте м’яч у верхній точці стрибка для різкішої траєкторії через сітку."
+            },
+            {
+              "num": "02",
+              "title": "Використовуйте всі 3 торкання",
+              "body": "Не поспішайте відбивати одразу — вирівняйте м’яч і підготуйте точний удар."
+            },
+            {
+              "num": "03",
+              "title": "Слідкуйте за кутом контакту",
+              "body": "Зміщення відносно центру м’яча визначає силу та напрямок подачі чи атаки."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/gel-volley/albajpkjhfkccoccnfadnadoccbbhcoj"
+        },
+        {
+          "icon": "play",
+          "label": "Google Play · Скоро"
+        }
+      ],
+      "video": {
+        "src": "../../resume/img/portfolio/19/video.mp4",
+        "poster": "./assets/screenshots/marquee-1400x560.jpg"
+      }
+    }
   },
   "ru": {
     "title": "Gel Volley — пляжный волейбол на Canvas | xCanvaz Studio",
@@ -107,7 +256,15 @@
     "ogImage": "./assets/icons/icon512.png",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI", "PWA"],
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Пляжный волейбол с гелевыми игроками: широкое поле, сетка, подача, 3 касания и матч до 15.",
     "menuTitle": "Gel Volley",
@@ -193,7 +350,148 @@
     "ready": "Подача! Коснись мяча",
     "readyWatch": "AI vs AI — смотри матч",
     "winLeft": "Победил левый игрок!",
-    "winRight": "Победил правый игрок!"
+    "winRight": "Победил правый игрок!",
+    "landing": {
+      "badge": "Аркада · Волейбол",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1-1280x800.jpg",
+          "alt": "Gel Volley — скриншот 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2-1280x800.jpg",
+          "alt": "Gel Volley — скриншот 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3-1280x800.jpg",
+          "alt": "Gel Volley — скриншот 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4-1280x800.jpg",
+          "alt": "Gel Volley — скриншот 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5-1280x800.jpg",
+          "alt": "Gel Volley — скриншот 5"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Особенности",
+          "title": "Почему в Gel Volley интересно играть",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏐",
+              "title": "Классические правила",
+              "body": "Подача, до 3 касаний на сторону, переход подачи и матч до 15 очков."
+            },
+            {
+              "icon": "✨",
+              "title": "Желейная физика",
+              "body": "Упругие персонажи, живая реакция мяча и ощутимый импульс удара."
+            },
+            {
+              "icon": "🗺️",
+              "title": "4 тематические карты",
+              "body": "Переключайте площадки прямо во время матча кнопкой карты или клавишей M."
+            },
+            {
+              "icon": "⌨️",
+              "title": "ПК и мобильные",
+              "body": "Удобная клавиатура для 1–2 игроков на ПК и сенсорные зоны на смартфоне."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Режимы",
+          "title": "Выберите формат матча",
+          "cols": 3,
+          "items": [
+            {
+              "icon": "🤖",
+              "title": "1 игрок vs AI",
+              "body": "Сражайтесь против компьютера с переключением уровня сложности AI."
+            },
+            {
+              "icon": "👥",
+              "title": "2 игрока локально",
+              "body": "Играйте вдвоём на одной клавиатуре — идеально для быстрого реванша."
+            },
+            {
+              "icon": "⚡",
+              "title": "AI vs AI",
+              "body": "Режим наблюдателя, где два бота проводят зрелищный матч между собой."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Арены",
+          "title": "Локации площадки",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏖️",
+              "title": "Море",
+              "body": "Солнечный пляж, волны на горизонте и лёгкое морское настроение."
+            },
+            {
+              "icon": "🌲",
+              "title": "Лес",
+              "body": "Зелёная поляна с тенью деревьев и свежей атмосферой."
+            },
+            {
+              "icon": "🗼",
+              "title": "Франция",
+              "body": "Романтичная арена в пастельных тонах под открытым небом."
+            },
+            {
+              "icon": "🛣️",
+              "title": "Трасса",
+              "body": "Неожиданная уличная локация с драйвовым городским ритмом."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Советы",
+          "title": "Как побеждать чаще",
+          "cols": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Контролируйте высоту прыжка",
+              "body": "Бейте мяч в верхней точке прыжка для более резкой траектории через сетку."
+            },
+            {
+              "num": "02",
+              "title": "Используйте все 3 касания",
+              "body": "Не спешите отбивать сразу — подправьте мяч и подготовьте точный удар."
+            },
+            {
+              "num": "03",
+              "title": "Следите за углом контакта",
+              "body": "Смещение относительно центра мяча задаёт силу и направление подачи или атаки."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/gel-volley/albajpkjhfkccoccnfadnadoccbbhcoj"
+        },
+        {
+          "icon": "play",
+          "label": "Google Play · Скоро"
+        }
+      ],
+      "video": {
+        "src": "../../resume/img/portfolio/19/video.mp4",
+        "poster": "./assets/screenshots/marquee-1400x560.jpg"
+      }
+    }
   },
   "en": {
     "title": "Gel Volley — beach volleyball on Canvas | xCanvaz Studio",
@@ -205,7 +503,15 @@
     "ogImage": "./assets/icons/icon512.png",
     "ogType": "website",
     "schemaType": "VideoGame",
-    "tech": ["HTML5", "CSS", "JavaScript", "Canvas", "Game Physics", "AI", "PWA"],
+    "tech": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Canvas",
+      "Game Physics",
+      "AI",
+      "PWA"
+    ],
     "headingHtml": "Gel <span>Volley.</span>",
     "lead": "Beach volleyball with gel players: wide court, net, serve, 3 touches, match to 15.",
     "menuTitle": "Gel Volley",
@@ -291,6 +597,147 @@
     "ready": "Serve! Touch the ball",
     "readyWatch": "AI vs AI — watch the match",
     "winLeft": "Left player wins!",
-    "winRight": "Right player wins!"
+    "winRight": "Right player wins!",
+    "landing": {
+      "badge": "Arcade · Volleyball",
+      "banner": "./assets/screenshots/marquee-1400x560.jpg",
+      "screenshots": [
+        {
+          "src": "./assets/screenshots/screenshot-1-1280x800.jpg",
+          "alt": "Gel Volley — screenshot 1"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-2-1280x800.jpg",
+          "alt": "Gel Volley — screenshot 2"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-3-1280x800.jpg",
+          "alt": "Gel Volley — screenshot 3"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-4-1280x800.jpg",
+          "alt": "Gel Volley — screenshot 4"
+        },
+        {
+          "src": "./assets/screenshots/screenshot-5-1280x800.jpg",
+          "alt": "Gel Volley — screenshot 5"
+        }
+      ],
+      "sections": [
+        {
+          "eyebrow": "Features",
+          "title": "What makes Gel Volley fun",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏐",
+              "title": "Classic rules",
+              "body": "Serve, up to 3 touches per side, side-out scoring, and matches to 15."
+            },
+            {
+              "icon": "✨",
+              "title": "Jelly physics",
+              "body": "Bouncy characters, responsive ball arcs, and punchy hit momentum."
+            },
+            {
+              "icon": "🗺️",
+              "title": "4 themed maps",
+              "body": "Switch courts anytime during a match with the map button or M key."
+            },
+            {
+              "icon": "⌨️",
+              "title": "Desktop & mobile",
+              "body": "Snappy keyboard controls for 1–2 players plus touch zones on phones."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Modes",
+          "title": "Pick your match format",
+          "cols": 3,
+          "items": [
+            {
+              "icon": "🤖",
+              "title": "1 Player vs AI",
+              "body": "Take on the computer with selectable AI difficulty."
+            },
+            {
+              "icon": "👥",
+              "title": "Local 2 Players",
+              "body": "Go head-to-head on one keyboard — perfect for quick rematches."
+            },
+            {
+              "icon": "⚡",
+              "title": "AI vs AI",
+              "body": "Spectator mode where two bots battle it out automatically."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Courts",
+          "title": "Playable arenas",
+          "cols": 4,
+          "items": [
+            {
+              "icon": "🏖️",
+              "title": "Sea",
+              "body": "Sunny beach vibes with waves on the horizon."
+            },
+            {
+              "icon": "🌲",
+              "title": "Forest",
+              "body": "Fresh green clearing surrounded by tall trees."
+            },
+            {
+              "icon": "🗼",
+              "title": "France",
+              "body": "Pastel open-air court with a classic skyline feel."
+            },
+            {
+              "icon": "🛣️",
+              "title": "Highway",
+              "body": "An unexpected roadside arena with high-energy charm."
+            }
+          ]
+        },
+        {
+          "eyebrow": "Tips",
+          "title": "How to win more rallies",
+          "cols": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Time the peak of your jump",
+              "body": "Hit the ball near the top of your jump for a sharper spike over the net."
+            },
+            {
+              "num": "02",
+              "title": "Use all 3 touches",
+              "body": "Set up the ball instead of rushing a return from a bad angle."
+            },
+            {
+              "num": "03",
+              "title": "Watch the contact angle",
+              "body": "Where your player meets the ball controls both power and direction."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "icon": "chrome",
+          "label": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/gel-volley/albajpkjhfkccoccnfadnadoccbbhcoj"
+        },
+        {
+          "icon": "play",
+          "label": "Google Play · Soon"
+        }
+      ],
+      "video": {
+        "src": "../../resume/img/portfolio/19/video.mp4",
+        "poster": "./assets/screenshots/marquee-1400x560.jpg"
+      }
+    }
   }
 }
