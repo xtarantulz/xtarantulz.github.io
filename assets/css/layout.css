@@ -537,6 +537,40 @@ html.is-fullscreen main {
     text-decoration: underline;
 }
 
+/* --- Game frame (shared across works) --- */
+
+html:not(.preview-mode) #game-root {
+    width: min(1140px, calc(100% - 32px));
+    max-width: 1140px;
+    margin: 16px auto;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+}
+
+html.is-fullscreen:not(.preview-mode) #game-root {
+    width: 100%;
+    max-width: none;
+    height: calc(100vh - 54px);
+    height: calc(100dvh - 54px);
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+html:not(.preview-mode) #game-root:fullscreen,
+html:not(.preview-mode) #game-root:-webkit-full-screen {
+    width: 100vw;
+    max-width: none;
+    height: 100vh;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
 /* --- Preview mode --- */
 
 html.preview-mode,
