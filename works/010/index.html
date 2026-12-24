@@ -1,38 +1,40 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Redirecting to Pixel Tanks 8bit — HappyVials Studio</title>
-  <link rel="canonical" href="https://studio.happyvials.com/uk/game/pixel-tanks-8bit">
-  <link rel="alternate" hreflang="uk" href="https://studio.happyvials.com/uk/game/pixel-tanks-8bit">
+  <link rel="canonical" href="https://studio.happyvials.com/game/pixel-tanks-8bit">
+  <link rel="alternate" hreflang="en" href="https://studio.happyvials.com/game/pixel-tanks-8bit">
   <link rel="alternate" hreflang="ru" href="https://studio.happyvials.com/ru/game/pixel-tanks-8bit">
-  <link rel="alternate" hreflang="en" href="https://studio.happyvials.com/en/game/pixel-tanks-8bit">
-  <link rel="alternate" hreflang="x-default" href="https://studio.happyvials.com/uk/game/pixel-tanks-8bit">
+  <link rel="alternate" hreflang="es" href="https://studio.happyvials.com/es/game/pixel-tanks-8bit">
+  <link rel="alternate" hreflang="de" href="https://studio.happyvials.com/de/game/pixel-tanks-8bit">
+  <link rel="alternate" hreflang="x-default" href="https://studio.happyvials.com/game/pixel-tanks-8bit">
   <script>
     (function () {
       var slug = 'pixel-tanks-8bit';
       var params = new URLSearchParams(window.location.search);
       var rawLang = (params.get('lang') || '').toLowerCase();
-      var lang = 'uk';
-      if (rawLang === 'ru') lang = 'ru';
-      else if (rawLang === 'en') lang = 'en';
-      else if (rawLang === 'uk' || rawLang === 'ua') lang = 'uk';
+      var prefix = '';
+      if (rawLang === 'ru' || rawLang === 'uk' || rawLang === 'ua') prefix = '/ru';
+      else if (rawLang === 'es') prefix = '/es';
+      else if (rawLang === 'de') prefix = '/de';
 
       params.delete('lang');
       var qs = params.toString();
-      var target = 'https://studio.happyvials.com/' + lang + '/game/' + slug + (qs ? '?' + qs : '') + window.location.hash;
+      var target = 'https://studio.happyvials.com' + prefix + '/game/' + slug + (qs ? '?' + qs : '') + window.location.hash;
       window.location.replace(target);
     })();
   </script>
-  <meta http-equiv="refresh" content="0; url=https://studio.happyvials.com/uk/game/pixel-tanks-8bit">
+  <meta http-equiv="refresh" content="0; url=https://studio.happyvials.com/game/pixel-tanks-8bit">
 </head>
 <body>
   <p>Moved to HappyVials Studio:</p>
   <ul>
-    <li><a href="https://studio.happyvials.com/uk/game/pixel-tanks-8bit">Українська (UK)</a></li>
+    <li><a href="https://studio.happyvials.com/game/pixel-tanks-8bit">English (EN)</a></li>
     <li><a href="https://studio.happyvials.com/ru/game/pixel-tanks-8bit">Русский (RU)</a></li>
-    <li><a href="https://studio.happyvials.com/en/game/pixel-tanks-8bit">English (EN)</a></li>
+    <li><a href="https://studio.happyvials.com/es/game/pixel-tanks-8bit">Español (ES)</a></li>
+    <li><a href="https://studio.happyvials.com/de/game/pixel-tanks-8bit">Deutsch (DE)</a></li>
   </ul>
 </body>
 </html>

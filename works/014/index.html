@@ -1,38 +1,40 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Redirecting to Moleclash — HappyVials Studio</title>
-  <link rel="canonical" href="https://studio.happyvials.com/uk/game/moleclash">
-  <link rel="alternate" hreflang="uk" href="https://studio.happyvials.com/uk/game/moleclash">
+  <link rel="canonical" href="https://studio.happyvials.com/game/moleclash">
+  <link rel="alternate" hreflang="en" href="https://studio.happyvials.com/game/moleclash">
   <link rel="alternate" hreflang="ru" href="https://studio.happyvials.com/ru/game/moleclash">
-  <link rel="alternate" hreflang="en" href="https://studio.happyvials.com/en/game/moleclash">
-  <link rel="alternate" hreflang="x-default" href="https://studio.happyvials.com/uk/game/moleclash">
+  <link rel="alternate" hreflang="es" href="https://studio.happyvials.com/es/game/moleclash">
+  <link rel="alternate" hreflang="de" href="https://studio.happyvials.com/de/game/moleclash">
+  <link rel="alternate" hreflang="x-default" href="https://studio.happyvials.com/game/moleclash">
   <script>
     (function () {
       var slug = 'moleclash';
       var params = new URLSearchParams(window.location.search);
       var rawLang = (params.get('lang') || '').toLowerCase();
-      var lang = 'uk';
-      if (rawLang === 'ru') lang = 'ru';
-      else if (rawLang === 'en') lang = 'en';
-      else if (rawLang === 'uk' || rawLang === 'ua') lang = 'uk';
+      var prefix = '';
+      if (rawLang === 'ru' || rawLang === 'uk' || rawLang === 'ua') prefix = '/ru';
+      else if (rawLang === 'es') prefix = '/es';
+      else if (rawLang === 'de') prefix = '/de';
 
       params.delete('lang');
       var qs = params.toString();
-      var target = 'https://studio.happyvials.com/' + lang + '/game/' + slug + (qs ? '?' + qs : '') + window.location.hash;
+      var target = 'https://studio.happyvials.com' + prefix + '/game/' + slug + (qs ? '?' + qs : '') + window.location.hash;
       window.location.replace(target);
     })();
   </script>
-  <meta http-equiv="refresh" content="0; url=https://studio.happyvials.com/uk/game/moleclash">
+  <meta http-equiv="refresh" content="0; url=https://studio.happyvials.com/game/moleclash">
 </head>
 <body>
   <p>Moved to HappyVials Studio:</p>
   <ul>
-    <li><a href="https://studio.happyvials.com/uk/game/moleclash">Українська (UK)</a></li>
+    <li><a href="https://studio.happyvials.com/game/moleclash">English (EN)</a></li>
     <li><a href="https://studio.happyvials.com/ru/game/moleclash">Русский (RU)</a></li>
-    <li><a href="https://studio.happyvials.com/en/game/moleclash">English (EN)</a></li>
+    <li><a href="https://studio.happyvials.com/es/game/moleclash">Español (ES)</a></li>
+    <li><a href="https://studio.happyvials.com/de/game/moleclash">Deutsch (DE)</a></li>
   </ul>
 </body>
 </html>
