@@ -79,6 +79,12 @@ $(document).ready(function() {
     }
 
     const screenshotHashes = {
+        'portfolio-cineblip-1': { group: 'portfolio-cineblip', index: 0 },
+        'portfolio-drimvex-1': { group: 'portfolio-drimvex', index: 0 },
+        'portfolio-zorvolta-1': { group: 'portfolio-zorvolta', index: 0 },
+        'portfolio-meme-bomb-1': { group: 'portfolio-meme-bomb', index: 0 },
+        'portfolio-sleep-safe-1': { group: 'portfolio-sleep-safe', index: 0 },
+        'portfolio-moleclash-1': { group: 'portfolio-moleclash', index: 0 },
         'portfolio-omaster-1': { group: 'portfolio-omaster', index: 0 },
         'portfolio-volley-1': { group: 'portfolio-volley', index: 1 },
         'portfolio-tanks-1': { group: 'portfolio-tanks', index: 1 },
