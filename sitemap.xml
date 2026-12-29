@@ -10,28 +10,28 @@
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/en/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/"/>
     </url>
     <url>
-        <loc>https://xtarantulz.github.io/?lang=ru</loc>
+        <loc>https://xtarantulz.github.io/ru/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/en/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/"/>
     </url>
     <url>
-        <loc>https://xtarantulz.github.io/?lang=en</loc>
+        <loc>https://xtarantulz.github.io/en/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <xhtml:link rel="alternate" hreflang="uk" href="https://xtarantulz.github.io/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/?lang=ru"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://xtarantulz.github.io/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xtarantulz.github.io/en/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://xtarantulz.github.io/"/>
     </url>
 

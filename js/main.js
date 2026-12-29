@@ -33,13 +33,38 @@ $(document).ready(function() {
         }
     }
 
+    function getLangFromPath() {
+        const match = window.location.pathname.match(/\/(ru|en)(\/|$)/);
+        return match ? match[1] : null;
+    }
+
+    function getLangUrl(lang) {
+        const normalized = normalizeLang(lang);
+        const onSubPage = Boolean(getLangFromPath());
+        const root = onSubPage ? '../' : './';
+        if (normalized === 'ru') return root + 'ru/';
+        if (normalized === 'en') return root + 'en/';
+        return root;
+    }
+
     function readInitialLang() {
+        const fromPath = getLangFromPath();
+        if (fromPath) {
+            return saveLang(fromPath);
+        }
+
         const params = new URLSearchParams(window.location.search);
         const fromQuery = params.get('lang');
         if (fromQuery) {
-            return saveLang(fromQuery);
+            const normalized = normalizeLang(fromQuery);
+            if (normalized === 'ru' || normalized === 'en') {
+                window.location.replace(getLangUrl(normalized) + window.location.hash);
+                return normalized;
+            }
+            return saveLang('uk');
         }
-        return readStoredLang();
+
+        return saveLang('uk');
     }
 
     function activateLangTab(lang) {
@@ -263,10 +288,12 @@ $(document).ready(function() {
     loadBlocks(initialLang);
 
     $('.tab').on('click', function () {
-        const lang = saveLang($(this).data('lang'));
-        $('.tab').removeClass('active');
-        $(this).addClass('active');
-        loadBlocks(lang);
+        const lang = normalizeLang($(this).data('lang'));
+        if (lang === getLangFromPath() || (!getLangFromPath() && lang === 'uk')) {
+            return;
+        }
+        saveLang(lang);
+        window.location.href = getLangUrl(lang);
     });
 
     if (typeof startStudioBackground === 'function') {
