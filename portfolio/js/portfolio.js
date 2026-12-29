@@ -21,7 +21,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const backBtn = document.querySelector('.back-btn');
     if (backBtn) {
-        backBtn.setAttribute('href', `../?lang=${lang}`);
+        const backHref = lang === 'uk' ? '../' : `../${lang}/`;
+        backBtn.setAttribute('href', backHref);
     }
 
     fetch(`../blocks/${lang}/portfolio.html`, { cache: 'no-store' })
