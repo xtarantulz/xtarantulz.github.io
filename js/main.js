@@ -128,8 +128,32 @@ $(document).ready(function() {
         return true;
     }
 
+    const seoMetaByLang = {
+        uk: {
+            title: 'Резюме Батраков Володимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
+            description: 'Резюме Володимира Батракова (xtarantulz). Понад 10 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.'
+        },
+        ru: {
+            title: 'Резюме Батраков Владимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
+            description: 'Резюме Владимира Батракова (xtarantulz). Более 10 лет создаю сложную backend-архитектуру, высоконагруженные API и интегрирую любые платежные системы.'
+        },
+        en: {
+            title: 'Resume Volodymyr Batrakov - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
+            description: 'Resume of Volodymyr Batrakov (xtarantulz). Over 10 years of experience building complex backend architecture, high-load APIs, and integrating payment systems.'
+        }
+    };
+
     function setDocumentLang(lang) {
-        document.documentElement.lang = htmlLangByTab[lang] || 'uk';
+        const normalized = normalizeLang(lang);
+        document.documentElement.lang = htmlLangByTab[normalized] || 'uk';
+        const seo = seoMetaByLang[normalized];
+        if (seo) {
+            document.title = seo.title;
+            const desc = document.querySelector('meta[name="description"]');
+            if (desc) {
+                desc.setAttribute('content', seo.description);
+            }
+        }
     }
 
     function preparePortfolioBlock($block) {

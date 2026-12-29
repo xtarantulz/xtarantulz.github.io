@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /blocks/
 
 Sitemap: https://xtarantulz.github.io/sitemap.xml
