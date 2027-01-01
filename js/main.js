@@ -162,15 +162,15 @@ $(document).ready(function() {
     const seoMetaByLang = {
         uk: {
             title: 'Резюме Батраков Володимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
-            description: 'Резюме Володимира Батракова (xtarantulz). Понад 10 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.'
+            description: 'Резюме Володимира Батракова (xtarantulz). Понад 15 років створюю складну backend-архітектуру, високонавантажені API та інтегрую будь-які платіжні системи.'
         },
         ru: {
             title: 'Резюме Батраков Владимир - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
-            description: 'Резюме Владимира Батракова (xtarantulz). Более 10 лет создаю сложную backend-архитектуру, высоконагруженные API и интегрирую любые платежные системы.'
+            description: 'Резюме Владимира Батракова (xtarantulz). Более 15 лет создаю сложную backend-архитектуру, высоконагруженные API и интегрирую любые платежные системы.'
         },
         en: {
             title: 'Resume Volodymyr Batrakov - Senior Web Engineer / Architect | PHP (Laravel, Yii2) • Node.js',
-            description: 'Resume of Volodymyr Batrakov (xtarantulz). Over 10 years of experience building complex backend architecture, high-load APIs, and integrating payment systems.'
+            description: 'Resume of Volodymyr Batrakov (xtarantulz). Over 15 years of experience building complex backend architecture, high-load APIs, and integrating payment systems.'
         }
     };
 
